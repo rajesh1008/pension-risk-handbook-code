@@ -1,0 +1,512 @@
+{
+ "fixture_id": "CH12-1.0.0",
+ "created": "2026-12-12",
+ "description": "SYNTHETIC liability roll-forward from 31 March 2025 to 31 March 2026 for Plan A (IAS 19 and technical provisions), MLDB, Aurelia AUK/ACE and the Northbridge DC refusal; consumes CH10-1.0.0 closing liabilities and the CH11-1.0.0 benefit ledger.",
+ "evidence_label": "derived under stated assumptions",
+ "synthetic_label": "SYNTHETIC (teaching values; no actuarial report, member, market or regulator figure)",
+ "consumes": {
+  "ch10": {
+   "fixture": "CH10-1.0.0",
+   "path": "code/ch10_measurement_bases/fixture_ch10.json",
+   "closing": {
+    "PLAN_A": {
+     "ACCOUNTING_IAS19": "4309847.59",
+     "TECHNICAL_PROVISIONS": "4784238.86"
+    },
+    "MLDB": {
+     "ACCOUNTING_IAS19": "846647.12",
+     "TECHNICAL_PROVISIONS": "911833.76"
+    }
+   }
+  },
+  "ch11": {
+   "fixture": "CH11-1.0.0",
+   "path": "code/ch11_asset_data/fixture_ch11.json",
+   "benefit_codes": {
+    "PENSION": "BENEFITS_PAID",
+    "LUMPSUM": "BENEFITS_PAID",
+    "TRANSFER_OUT": "SETTLEMENT_PAYMENT"
+   },
+   "control_total": "216300"
+  }
+ },
+ "period": {
+  "start": "2025-03-31",
+  "end": "2026-03-31",
+  "day_count": "ACT/365F",
+  "interest_convention": "compound at the opening single equivalent rate: full year on the opening DBO and on the service cost (measured at the start of the year); each payment, settlement reserve and past service cost from its own date to 31 March 2026"
+ },
+ "opening_assumptions": {
+  "nominal_shift": "-0.0040",
+  "inflation_shift": "0.0010",
+  "note": "opening (31 March 2025) curves = closing curves + shifts: nominal gilt curve 40 bp lower and CPI curve 10 bp higher (SYNTHETIC market history); credit spread and TP margin unchanged",
+  "mortality": {
+   "ACCOUNTING_IAS19": "TECHNICAL_PROVISIONS",
+   "TECHNICAL_PROVISIONS": null
+  },
+  "mortality_note": "IAS 19: the 2025 best estimate carried a one-year age setback (SB1) from the plan's own experience study; the 2026 study removed it (DASHBOARD). TP: one-year setback retained (no change)."
+ },
+ "line_order": [
+  "OPENING",
+  "SERVICE_COST",
+  "INTEREST_COST",
+  "BENEFITS_PAID",
+  "SETTLEMENT_PAYMENT",
+  "SETTLEMENT_GAIN_LOSS",
+  "PAST_SERVICE_COST",
+  "EXPERIENCE",
+  "DEMOGRAPHIC_ASSUMPTION",
+  "FINANCIAL_ASSUMPTION_DISCOUNT",
+  "FINANCIAL_ASSUMPTION_INFLATION",
+  "FX_TRANSLATION",
+  "CLOSING"
+ ],
+ "plan_a": {
+  "label": "Mercia Staff Plan A (MSPA)",
+  "currency": "GBP",
+  "status": "closed to new entrants; open to accrual (9 actives)",
+  "benefit_ledger_refs": [
+   "A-001c",
+   "A-002c",
+   "A-003c",
+   "A-004c",
+   "A-005c",
+   "A-006c",
+   "A-007c",
+   "A-008c",
+   "A-009c",
+   "A-010c",
+   "A-011c",
+   "A-012c",
+   "A-LS01",
+   "A-TO01"
+  ],
+  "bases": {
+   "ACCOUNTING_IAS19": {
+    "label": "IAS 19 DBO",
+    "opening_dbo": "4647598.62",
+    "opening_label": "SOLVED so that the bridge foots exactly to the CH10 closing figure; read as the SYNTHETIC 31 March 2025 figure from the prior formal valuation / prior-year report",
+    "discount_rate_opening": "0.0555",
+    "discount_rate_note": "single equivalent rate of the closing cash flows on the opening assumptions, rounded to 4 dp (SYNTHETIC opening assumption)",
+    "service_cost": "104860",
+    "past_service_cost": [],
+    "settlement": {
+     "ledger_ref": "A-TO01",
+     "date": "2025-08-31",
+     "cash": "45000",
+     "reserve_released": "52360",
+     "treatment": "settlement (IAS 19 para 111: transfer exercise not anticipated in the actuarial assumptions)"
+    },
+    "experience_items": [
+     {
+      "code": "EXP_SALARY",
+      "kind": "OBSERVED_DATA",
+      "amount": "-19186.79",
+      "label": "pay review 1 July 2025: actual pensionable salary growth 2.50% against 3.60% assumed (gain)",
+      "formula": "closing active liability x (1 - 1.036/1.025)",
+      "basis_value": "1787860.30"
+     },
+     {
+      "code": "EXP_MORTALITY",
+      "kind": "OBSERVED_DATA",
+      "amount": "6140",
+      "label": "no member died in the year: the expected mortality release did not occur (loss)"
+     },
+     {
+      "code": "EXP_COMMUTATION",
+      "kind": "OBSERVED_DATA",
+      "amount": "2270.21",
+      "label": "lump sum 60,000.00 paid 30 June 2025 against a reserve of 57,820.00 on this basis, rolled to 31 March 2026",
+      "formula": "(cash - reserve at payment) x (1 + r)^tau",
+      "reserve_at_payment": "57820"
+     }
+    ],
+    "revaluation": {
+     "L0_closing_data_opening_assumptions": "4774836.00",
+     "L1_after_demographic": "4659574.47",
+     "L2_after_discount": "4323372.99",
+     "L3_closing": "4309847.59",
+     "opening_assumption_sedr_exact": "0.055530281642222070040735510826254252264528588579499",
+     "pv01_opening_assumptions": "9233.29",
+     "ie01_opening_assumptions": "1537.01",
+     "convexity_bump_up": "4765615.76",
+     "convexity_bump_dn": "4784082.34",
+     "centre": "4774836.00"
+    }
+   },
+   "TECHNICAL_PROVISIONS": {
+    "label": "Technical provisions",
+    "opening_dbo": "5066309.60",
+    "opening_label": "SOLVED so that the bridge foots exactly to the CH10 closing figure; read as the SYNTHETIC 31 March 2025 figure from the prior formal valuation / prior-year report",
+    "discount_rate_opening": "0.0513",
+    "discount_rate_note": "single equivalent rate of the closing cash flows on the opening assumptions, rounded to 4 dp (SYNTHETIC opening assumption)",
+    "service_cost": "121390",
+    "past_service_cost": [],
+    "settlement": {
+     "ledger_ref": "A-TO01",
+     "date": "2025-08-31",
+     "cash": "45000",
+     "reserve_released": "58910",
+     "treatment": "transfer-out release (analysis of surplus: membership movement)"
+    },
+    "experience_items": [
+     {
+      "code": "EXP_SALARY",
+      "kind": "OBSERVED_DATA",
+      "amount": "-22131.34",
+      "label": "pay review 1 July 2025: actual pensionable salary growth 2.50% against 3.60% assumed (gain)",
+      "formula": "closing active liability x (1 - 1.036/1.025)",
+      "basis_value": "2062238.82"
+     },
+     {
+      "code": "EXP_MORTALITY",
+      "kind": "OBSERVED_DATA",
+      "amount": "5210",
+      "label": "no member died in the year: the expected mortality release did not occur (loss)"
+     },
+     {
+      "code": "EXP_COMMUTATION",
+      "kind": "OBSERVED_DATA",
+      "amount": "-4101.16",
+      "label": "lump sum 60,000.00 paid 30 June 2025 against a reserve of 63,950.00 on this basis, rolled to 31 March 2026",
+      "formula": "(cash - reserve at payment) x (1 + r)^tau",
+      "reserve_at_payment": "63950"
+     }
+    ],
+    "revaluation": {
+     "L0_closing_data_opening_assumptions": "5195976.89",
+     "L1_after_demographic": "5195976.89",
+     "L2_after_discount": "4799943.68",
+     "L3_closing": "4784238.86",
+     "opening_assumption_sedr_exact": "0.051272928309582350850607077541471699898499413828008",
+     "pv01_opening_assumptions": "10483.29",
+     "ie01_opening_assumptions": "1700.82",
+     "convexity_bump_up": "5185508.84",
+     "convexity_bump_dn": "5206475.42",
+     "centre": "5195976.89"
+    }
+   }
+  }
+ },
+ "mldb": {
+  "label": "Mercia Legacy DB Plan (MLDB) five-member extract",
+  "currency": "GBP",
+  "status": "closed to accrual: service cost must be nil",
+  "benefit_flows": [
+   {
+    "ref": "MLDB-B1",
+    "date": "2025-06-30",
+    "amount": "7125"
+   },
+   {
+    "ref": "MLDB-B2",
+    "date": "2025-09-30",
+    "amount": "7125"
+   },
+   {
+    "ref": "MLDB-B3",
+    "date": "2025-12-31",
+    "amount": "7125"
+   },
+   {
+    "ref": "MLDB-B4",
+    "date": "2026-03-31",
+    "amount": "7125"
+   }
+  ],
+  "bases": {
+   "ACCOUNTING_IAS19": {
+    "label": "ACCOUNTING_IAS19",
+    "opening_dbo": "892056.42",
+    "opening_label": "SOLVED so that the bridge foots exactly to the CH10 closing figure; read as the SYNTHETIC 31 March 2025 figure from the prior formal valuation / prior-year report",
+    "discount_rate_opening": "0.0546",
+    "discount_rate_note": "single equivalent rate of the closing cash flows on the opening assumptions, rounded to 4 dp (SYNTHETIC opening assumption)",
+    "service_cost": "0",
+    "past_service_cost": [
+     {
+      "date": "2025-10-01",
+      "amount": "3200",
+      "label": "SYNTHETIC guaranteed minimum pension equalisation uplift (plan amendment recognised 1 October 2025)"
+     }
+    ],
+    "settlement": null,
+    "experience_items": [
+     {
+      "code": "EXP_MORTALITY",
+      "kind": "OBSERVED_DATA",
+      "amount": "1280",
+      "label": "no death among the five members (loss of the expected release)"
+     }
+    ],
+    "revaluation": {
+     "L0_closing_data_opening_assumptions": "916252.68",
+     "L1_after_demographic": "894381.09",
+     "L2_after_discount": "850125.59",
+     "L3_closing": "846647.12",
+     "opening_assumption_sedr_exact": "0.054597557964995176847765077908393867472161629128427",
+     "pv01_opening_assumptions": "1203.33",
+     "ie01_opening_assumptions": "399.91",
+     "convexity_bump_up": "915050.59",
+     "convexity_bump_dn": "917457.25",
+     "centre": "916252.68"
+    }
+   },
+   "TECHNICAL_PROVISIONS": {
+    "label": "TECHNICAL_PROVISIONS",
+    "opening_dbo": "942914.85",
+    "opening_label": "SOLVED so that the bridge foots exactly to the CH10 closing figure; read as the SYNTHETIC 31 March 2025 figure from the prior formal valuation / prior-year report",
+    "discount_rate_opening": "0.0507",
+    "discount_rate_note": "single equivalent rate of the closing cash flows on the opening assumptions, rounded to 4 dp (SYNTHETIC opening assumption)",
+    "service_cost": "0",
+    "past_service_cost": [
+     {
+      "date": "2025-10-01",
+      "amount": "3450",
+      "label": "SYNTHETIC guaranteed minimum pension equalisation uplift (plan amendment recognised 1 October 2025)"
+     }
+    ],
+    "settlement": null,
+    "experience_items": [
+     {
+      "code": "EXP_MORTALITY",
+      "kind": "OBSERVED_DATA",
+      "amount": "1090",
+      "label": "no death among the five members (loss of the expected release)"
+     }
+    ],
+    "revaluation": {
+     "L0_closing_data_opening_assumptions": "966311.48",
+     "L1_after_demographic": "966311.48",
+     "L2_after_discount": "915829.19",
+     "L3_closing": "911833.76",
+     "opening_assumption_sedr_exact": "0.050712620565182906872661974222276020583723009634508",
+     "pv01_opening_assumptions": "1315.84",
+     "ie01_opening_assumptions": "438.18",
+     "convexity_bump_up": "964997.04",
+     "convexity_bump_dn": "967628.71",
+     "centre": "966311.48"
+    }
+   }
+  }
+ },
+ "aurelia": {
+  "label": "Aurelia Holdings: AUK (GBP, UK trust) and ACE (EUR); SYNTHETIC IAS 19 obligations (no member data)",
+  "AUK": {
+   "currency": "GBP",
+   "opening_dbo": "41549788.83",
+   "closing_dbo": "41350000.00",
+   "discount_rate_opening": "0.0540",
+   "service_cost": "620000",
+   "benefit_flows": [
+    {
+     "ref": "AUK-B1",
+     "date": "2025-06-30",
+     "amount": "400000"
+    },
+    {
+     "ref": "AUK-B2",
+     "date": "2025-09-30",
+     "amount": "400000"
+    },
+    {
+     "ref": "AUK-B3",
+     "date": "2025-12-31",
+     "amount": "400000"
+    },
+    {
+     "ref": "AUK-B4",
+     "date": "2026-03-31",
+     "amount": "400000"
+    }
+   ],
+   "experience_items": [
+    {
+     "code": "EXP_AGGREGATE",
+     "kind": "OBSERVED_DATA",
+     "amount": "85000",
+     "label": "SYNTHETIC aggregate membership experience"
+    }
+   ],
+   "demographic": "-310000",
+   "financial": "-1240000",
+   "past_service_cost": [],
+   "settlement": null
+  },
+  "ACE": {
+   "currency": "EUR",
+   "opening_dbo": "67088171.89",
+   "closing_dbo": "68900000.00",
+   "discount_rate_opening": "0.0360",
+   "service_cost": "1150000",
+   "benefit_flows": [
+    {
+     "ref": "ACE-B1",
+     "date": "2025-06-30",
+     "amount": "650000"
+    },
+    {
+     "ref": "ACE-B2",
+     "date": "2025-09-30",
+     "amount": "650000"
+    },
+    {
+     "ref": "ACE-B3",
+     "date": "2025-12-31",
+     "amount": "650000"
+    },
+    {
+     "ref": "ACE-B4",
+     "date": "2026-03-31",
+     "amount": "650000"
+    }
+   ],
+   "experience_items": [
+    {
+     "code": "EXP_AGGREGATE",
+     "kind": "OBSERVED_DATA",
+     "amount": "-120000",
+     "label": "SYNTHETIC aggregate membership experience"
+    }
+   ],
+   "demographic": "0",
+   "financial": "960000",
+   "past_service_cost": [],
+   "settlement": null
+  },
+  "fx": {
+   "pair": "EUR per GBP",
+   "rates": {
+    "2025-03-31": "1.1950",
+    "2025-06-30": "1.1800",
+    "2025-09-30": "1.1700",
+    "2025-12-31": "1.1600",
+    "2026-03-31": "1.1500"
+   },
+   "average_rate": "1.1710",
+   "average_note": "arithmetic mean of the five quarter-end rates (SYNTHETIC policy)",
+   "policy": {
+    "OPENING": "opening rate",
+    "SERVICE_COST": "average rate",
+    "INTEREST_COST": "average rate",
+    "BENEFITS_PAID": "rate on payment date",
+    "EXPERIENCE": "closing rate",
+    "DEMOGRAPHIC_ASSUMPTION": "closing rate",
+    "FINANCIAL_ASSUMPTION": "closing rate",
+    "CLOSING": "closing rate"
+   }
+  }
+ },
+ "northbridge": {
+  "rule": "NB-DC is defined contribution: there is no defined benefit obligation to roll forward; the bridge is refused with INAPPLICABLE_DC_PLAN"
+ },
+ "drift_study": {
+  "plan": "PLAN_A",
+  "basis": "ACCOUNTING_IAS19",
+  "cash_flow_times": "time t in years after 31 March 2026 (CH9 annuity-due year y paid at t = y - 1)",
+  "cash_flows": {
+   "0": "112818.26991136194748603305275516121400720467502874",
+   "1": "113688.01732941630460059466516299244680827331316402",
+   "2": "114323.82804230432983369422294138384437581541569601",
+   "3": "114778.67333913041759843271344008892276100504972604",
+   "4": "131516.28130386223267102924046752172734345577962348",
+   "5": "132385.17692947191832805011678433196712456623307416",
+   "6": "133163.11201686851073443867529051947453140351180113",
+   "7": "153035.79209478833920392393521500956632800371450646",
+   "8": "153978.06102386370362061849524254825558959489570977",
+   "9": "205348.32196934065237207448398569551364474063317557",
+   "10": "207088.58378953371614227294166074386178377663202230",
+   "11": "242794.39093437520666453165674105446855624288886093",
+   "12": "244891.69997904812344135368929362081128346826496973",
+   "13": "258748.48418760669119610816322981745379916913421191",
+   "14": "292967.85071319657965262844772551561207744081983997",
+   "15": "308026.81980728165794562974802685063893741971576309",
+   "16": "310164.67024515157065222813141422869211517682987544",
+   "17": "345706.35529341381887202427116411655619360018129143",
+   "18": "347780.22397648171326898543256763786156311147773447",
+   "19": "378163.03101764427495732156526478264549608638604708",
+   "20": "389298.18497285660878541739477303535509089689041614",
+   "21": "412194.29265102171986867008507131882700505547674634",
+   "22": "438442.03797012520053999334314322015454087033507847",
+   "23": "439422.46756075523694891278395354822320300201419736",
+   "24": "459006.88491186894700656768541300700880606210008756",
+   "25": "459068.62031853087602824776863779858033364335464732",
+   "26": "458425.62427469856990715986977900655046853315241050",
+   "27": "457063.39010966428164928367589735453093929768981497",
+   "28": "454972.84094661663144050113880014650158045000513074",
+   "29": "469655.88672457879277285045119060420359335221546500",
+   "30": "466456.56010426287988604718088365448749211309459756",
+   "31": "462481.53056638353351073104840934114100684786106372",
+   "32": "457726.80474131610257257787821954614805692806718365",
+   "33": "452170.72719499384505171212305950985172073433390219",
+   "34": "445805.07058836953277476392998860030560908369643856",
+   "35": "438621.22202709270107812386397039450947404427900698",
+   "36": "430588.43756216187000735704593381041900375114243573",
+   "37": "421688.01156330829131593595741118359733065178710302",
+   "38": "411905.01341160932997979878158107276150551505568478",
+   "39": "401192.52559369906919967184821720907645856929705184",
+   "40": "389525.87915971598774842373217609416825515701969142",
+   "41": "376865.78582949747361083530305794303724265146507753",
+   "42": "363189.64522292844591050268819728648692803367011830",
+   "43": "348490.84430990829559927428788215444285578255153086",
+   "44": "332782.56439457885736143530388630186447717161908921",
+   "45": "316135.19074183784475785090621867333468631424669055",
+   "46": "298613.06157999469207376885593923479232498207537272",
+   "47": "280344.06173319227777072342456321794291065175411047",
+   "48": "261515.07669542891068209116867189507032996458183343",
+   "49": "242331.68262824724644219827951790740811042746206501",
+   "50": "223009.06271898899731199451004898900077272529762992",
+   "51": "204017.86455111707992391744941073792940776408544441",
+   "52": "185246.17041660955752894760178130744152715244698253",
+   "53": "166863.34793217771810565119405298524347459154558026",
+   "54": "149020.21509068519107016338325034088150891385414721",
+   "55": "131853.94062812230449444816960714572704951593680093",
+   "56": "115497.29938431060700019603280951155374301064564632",
+   "57": "100070.77473550264623376002089796722929145273851800",
+   "58": "85693.266463188712556929630397147676037637407894709",
+   "59": "72468.914830631221902186812617214876473155886813560",
+   "60": "60483.572360455708630914126653366652754394745158220",
+   "61": "49798.364345343470571304840550761993628497961082141",
+   "62": "40432.637821366307753034243864058208427757306261361",
+   "63": "32368.812000108282673785958571864301765602151366078",
+   "64": "25551.841769539832519683839761278770987544576969857",
+   "65": "19881.264298448261923486207229325404026941017169956",
+   "66": "15237.878391119802280848573827679766276798890612455",
+   "67": "11486.435632220697549860309470059738452433397042391",
+   "68": "8492.4817163897295315108770224255423490210963982530",
+   "69": "6134.6874043898232844537930835685980120268248064570",
+   "70": "4303.3914066514202766540851274889119840026358505635",
+   "71": "2914.1118648991949705116935143068996373614854991567",
+   "72": "1889.4359318515909942428349899667271327342438062877",
+   "73": "1162.1194276588970093958372228178999551552980547574",
+   "74": "672.53471585738992988633724622444884990361488109272",
+   "75": "361.97419523617158182975877597353691800994760962314",
+   "76": "180.69988141909375783719423733851653808130766771543",
+   "77": "81.576541885526794720817200321688361266264979106693",
+   "78": "32.209230137662096019012544895589865136916152059413",
+   "79": "11.541694281863256141968187157740929492897087787062",
+   "80": "3.7181145933868370279435567006437777288981018359916",
+   "81": "1.0613641068108160309680933427761888664040258325004",
+   "82": "0.26470573948632167242508532776834109584636043108936",
+   "83": "0.056796982458601150935841780569450732818283592861695"
+  },
+  "flat_rate": "0.059492836835330800325819182644972509035644710446561",
+  "flat_rate_note": "single equivalent rate that reproduces the closing IAS 19 PV on the curve",
+  "rate_moves_bp": [
+   100,
+   -100,
+   50
+  ],
+  "years": [
+   1,
+   2,
+   3
+  ],
+  "demographic_drift_per_year": "0.0030",
+  "demographic_note": "SYNTHETIC: cumulative longevity drift a cash-flow roll-forward cannot see (experience and table updates), 0.30% of the liability a year"
+ },
+ "planted_bugs": {
+  "a": "interest cost on the opening DBO alone (no interest on service cost, no deduction for benefit outflows or the settlement)",
+  "b": "benefits paid and the transfer-out booked inside the financial-assumption remeasurement so the bridge still foots",
+  "c": "linear duration roll-forward with a stale duration over a 3-year gap and a 100 bp move; no convexity, no demographic drift"
+ }
+}

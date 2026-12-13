@@ -1,0 +1,1494 @@
+{
+ "fixture_id": "CH11-1.0.0",
+ "created": "2026-12-12",
+ "description": "SYNTHETIC asset data for Chapter 11 (asset bridge, custodian-manager reconciliation, TWR/MWR/Modified Dietz, fees, freshness) for Plan A, MLDB, Aurelia and Northbridge.",
+ "evidence_label": "derived under stated assumptions",
+ "synthetic_label": "SYNTHETIC (teaching values; no custodian, manager, market or member data)",
+ "consumes": {
+  "fixture": "CH10-1.0.0",
+  "path": "code/ch10_measurement_bases/fixture_ch10.json",
+  "assets": {
+   "PLAN_A": "4650000",
+   "MLDB": "820000"
+  },
+  "valuation_date": "2026-03-31"
+ },
+ "plan_a": {
+  "label": "Mercia Staff Plan A \u2014 SYNTHETIC scheme-year asset data, 1 April 2025 to 31 March 2026",
+  "currency": "GBP",
+  "period_start": "2025-03-31",
+  "period_end": "2026-03-31",
+  "policy": {
+   "flow_timing": "END_OF_DAY",
+   "flow_timing_note": "a valuation dated d includes every external cash flow dated d; the flow is removed before measuring the sub-period ending on d",
+   "large_cash_flow_threshold": "0.05",
+   "large_cash_flow_note": "SYNTHETIC total-fund policy: an external flow of 5% or more of the opening value of its sub-period requires a valuation on its date (cf. GIPS for Asset Owners 22.A.20(c))",
+   "day_count": "ACT/365F",
+   "admin_expenses": "external outflow (not investment-related)",
+   "segregated_fees": "internal: deducted inside the portfolio; net-of-fee return includes them, gross-of-fee return adds them back",
+   "pooled_fund_fees": "embedded in pooled-fund NAVs; cannot be added back (GIPS for Asset Owners 22.A.14)"
+  },
+  "valuations": [
+   {
+    "date": "2025-03-31",
+    "value": "4176894"
+   },
+   {
+    "date": "2025-04-30",
+    "value": "4228241.73"
+   },
+   {
+    "date": "2025-05-31",
+    "value": "4263292.66"
+   },
+   {
+    "date": "2025-06-30",
+    "value": "4175051.20"
+   },
+   {
+    "date": "2025-07-31",
+    "value": "4238901.97"
+   },
+   {
+    "date": "2025-08-31",
+    "value": "4220560.38"
+   },
+   {
+    "date": "2025-09-30",
+    "value": "4175650.34"
+   },
+   {
+    "date": "2025-10-31",
+    "value": "4222807.49"
+   },
+   {
+    "date": "2025-11-30",
+    "value": "4283151.79"
+   },
+   {
+    "date": "2025-12-15",
+    "value": "4663133.85"
+   },
+   {
+    "date": "2025-12-31",
+    "value": "4674861.39"
+   },
+   {
+    "date": "2026-01-31",
+    "value": "4591938.88"
+   },
+   {
+    "date": "2026-02-28",
+    "value": "4565612.25"
+   },
+   {
+    "date": "2026-03-31",
+    "value": "4650000"
+   }
+  ],
+  "gross_returns_used_to_generate": [
+   "0.0120",
+   "0.0080",
+   "-0.0050",
+   "0.0150",
+   "0.0060",
+   "-0.0090",
+   "0.0110",
+   "0.0140",
+   "0.0070",
+   "0.0040",
+   "-0.0180",
+   "-0.0060",
+   "0.0200"
+  ],
+  "segregated_fees": [
+   {
+    "date": "2025-06-30",
+    "amount": "3650"
+   },
+   {
+    "date": "2025-09-30",
+    "amount": "3650"
+   },
+   {
+    "date": "2025-12-31",
+    "amount": "3650"
+   },
+   {
+    "date": "2026-03-31",
+    "amount": "3650"
+   }
+  ],
+  "ledger": [
+   {
+    "id": "A-001a",
+    "date": "2025-04-30",
+    "account": "TRUSTEE_BANK",
+    "code": "CONTRIB_ER",
+    "counterparty": "MERCIA-CB",
+    "amount": "8000",
+    "narrative": "Employer regular contribution (schedule of contributions)"
+   },
+   {
+    "id": "A-001b",
+    "date": "2025-04-30",
+    "account": "TRUSTEE_BANK",
+    "code": "CONTRIB_EE",
+    "counterparty": "MERCIA-PAYROLL",
+    "amount": "2500",
+    "narrative": "Member contributions remitted by employer payroll"
+   },
+   {
+    "id": "A-001c",
+    "date": "2025-04-30",
+    "account": "TRUSTEE_BANK",
+    "code": "PENSION",
+    "counterparty": "MEMBERS-PAYROLL",
+    "amount": "-9275",
+    "narrative": "Monthly pensions payroll (8 accepted pensioners; 111,300 a year, as in the CH6-CH7 census)"
+   },
+   {
+    "id": "A-002a",
+    "date": "2025-05-31",
+    "account": "TRUSTEE_BANK",
+    "code": "CONTRIB_ER",
+    "counterparty": "MERCIA-CB",
+    "amount": "8000",
+    "narrative": "Employer regular contribution (schedule of contributions)"
+   },
+   {
+    "id": "A-002b",
+    "date": "2025-05-31",
+    "account": "TRUSTEE_BANK",
+    "code": "CONTRIB_EE",
+    "counterparty": "MERCIA-PAYROLL",
+    "amount": "2500",
+    "narrative": "Member contributions remitted by employer payroll"
+   },
+   {
+    "id": "A-002c",
+    "date": "2025-05-31",
+    "account": "TRUSTEE_BANK",
+    "code": "PENSION",
+    "counterparty": "MEMBERS-PAYROLL",
+    "amount": "-9275",
+    "narrative": "Monthly pensions payroll (8 accepted pensioners; 111,300 a year, as in the CH6-CH7 census)"
+   },
+   {
+    "id": "A-003a",
+    "date": "2025-06-30",
+    "account": "TRUSTEE_BANK",
+    "code": "CONTRIB_ER",
+    "counterparty": "MERCIA-CB",
+    "amount": "8000",
+    "narrative": "Employer regular contribution (schedule of contributions)"
+   },
+   {
+    "id": "A-003b",
+    "date": "2025-06-30",
+    "account": "TRUSTEE_BANK",
+    "code": "CONTRIB_EE",
+    "counterparty": "MERCIA-PAYROLL",
+    "amount": "2500",
+    "narrative": "Member contributions remitted by employer payroll"
+   },
+   {
+    "id": "A-003c",
+    "date": "2025-06-30",
+    "account": "TRUSTEE_BANK",
+    "code": "PENSION",
+    "counterparty": "MEMBERS-PAYROLL",
+    "amount": "-9275",
+    "narrative": "Monthly pensions payroll (8 accepted pensioners; 111,300 a year, as in the CH6-CH7 census)"
+   },
+   {
+    "id": "A-004a",
+    "date": "2025-07-31",
+    "account": "TRUSTEE_BANK",
+    "code": "CONTRIB_ER",
+    "counterparty": "MERCIA-CB",
+    "amount": "8000",
+    "narrative": "Employer regular contribution (schedule of contributions)"
+   },
+   {
+    "id": "A-004b",
+    "date": "2025-07-31",
+    "account": "TRUSTEE_BANK",
+    "code": "CONTRIB_EE",
+    "counterparty": "MERCIA-PAYROLL",
+    "amount": "2500",
+    "narrative": "Member contributions remitted by employer payroll"
+   },
+   {
+    "id": "A-004c",
+    "date": "2025-07-31",
+    "account": "TRUSTEE_BANK",
+    "code": "PENSION",
+    "counterparty": "MEMBERS-PAYROLL",
+    "amount": "-9275",
+    "narrative": "Monthly pensions payroll (8 accepted pensioners; 111,300 a year, as in the CH6-CH7 census)"
+   },
+   {
+    "id": "A-005a",
+    "date": "2025-08-31",
+    "account": "TRUSTEE_BANK",
+    "code": "CONTRIB_ER",
+    "counterparty": "MERCIA-CB",
+    "amount": "8000",
+    "narrative": "Employer regular contribution (schedule of contributions)"
+   },
+   {
+    "id": "A-005b",
+    "date": "2025-08-31",
+    "account": "TRUSTEE_BANK",
+    "code": "CONTRIB_EE",
+    "counterparty": "MERCIA-PAYROLL",
+    "amount": "2500",
+    "narrative": "Member contributions remitted by employer payroll"
+   },
+   {
+    "id": "A-005c",
+    "date": "2025-08-31",
+    "account": "TRUSTEE_BANK",
+    "code": "PENSION",
+    "counterparty": "MEMBERS-PAYROLL",
+    "amount": "-9275",
+    "narrative": "Monthly pensions payroll (8 accepted pensioners; 111,300 a year, as in the CH6-CH7 census)"
+   },
+   {
+    "id": "A-006a",
+    "date": "2025-09-30",
+    "account": "TRUSTEE_BANK",
+    "code": "CONTRIB_ER",
+    "counterparty": "MERCIA-CB",
+    "amount": "8000",
+    "narrative": "Employer regular contribution (schedule of contributions)"
+   },
+   {
+    "id": "A-006b",
+    "date": "2025-09-30",
+    "account": "TRUSTEE_BANK",
+    "code": "CONTRIB_EE",
+    "counterparty": "MERCIA-PAYROLL",
+    "amount": "2500",
+    "narrative": "Member contributions remitted by employer payroll"
+   },
+   {
+    "id": "A-006c",
+    "date": "2025-09-30",
+    "account": "TRUSTEE_BANK",
+    "code": "PENSION",
+    "counterparty": "MEMBERS-PAYROLL",
+    "amount": "-9275",
+    "narrative": "Monthly pensions payroll (8 accepted pensioners; 111,300 a year, as in the CH6-CH7 census)"
+   },
+   {
+    "id": "A-007a",
+    "date": "2025-10-31",
+    "account": "TRUSTEE_BANK",
+    "code": "CONTRIB_ER",
+    "counterparty": "MERCIA-CB",
+    "amount": "8000",
+    "narrative": "Employer regular contribution (schedule of contributions)"
+   },
+   {
+    "id": "A-007b",
+    "date": "2025-10-31",
+    "account": "TRUSTEE_BANK",
+    "code": "CONTRIB_EE",
+    "counterparty": "MERCIA-PAYROLL",
+    "amount": "2500",
+    "narrative": "Member contributions remitted by employer payroll"
+   },
+   {
+    "id": "A-007c",
+    "date": "2025-10-31",
+    "account": "TRUSTEE_BANK",
+    "code": "PENSION",
+    "counterparty": "MEMBERS-PAYROLL",
+    "amount": "-9275",
+    "narrative": "Monthly pensions payroll (8 accepted pensioners; 111,300 a year, as in the CH6-CH7 census)"
+   },
+   {
+    "id": "A-008a",
+    "date": "2025-11-30",
+    "account": "TRUSTEE_BANK",
+    "code": "CONTRIB_ER",
+    "counterparty": "MERCIA-CB",
+    "amount": "8000",
+    "narrative": "Employer regular contribution (schedule of contributions)"
+   },
+   {
+    "id": "A-008b",
+    "date": "2025-11-30",
+    "account": "TRUSTEE_BANK",
+    "code": "CONTRIB_EE",
+    "counterparty": "MERCIA-PAYROLL",
+    "amount": "2500",
+    "narrative": "Member contributions remitted by employer payroll"
+   },
+   {
+    "id": "A-008c",
+    "date": "2025-11-30",
+    "account": "TRUSTEE_BANK",
+    "code": "PENSION",
+    "counterparty": "MEMBERS-PAYROLL",
+    "amount": "-9275",
+    "narrative": "Monthly pensions payroll (8 accepted pensioners; 111,300 a year, as in the CH6-CH7 census)"
+   },
+   {
+    "id": "A-009a",
+    "date": "2025-12-31",
+    "account": "TRUSTEE_BANK",
+    "code": "CONTRIB_ER",
+    "counterparty": "MERCIA-CB",
+    "amount": "8000",
+    "narrative": "Employer regular contribution (schedule of contributions)"
+   },
+   {
+    "id": "A-009b",
+    "date": "2025-12-31",
+    "account": "TRUSTEE_BANK",
+    "code": "CONTRIB_EE",
+    "counterparty": "MERCIA-PAYROLL",
+    "amount": "2500",
+    "narrative": "Member contributions remitted by employer payroll"
+   },
+   {
+    "id": "A-009c",
+    "date": "2025-12-31",
+    "account": "TRUSTEE_BANK",
+    "code": "PENSION",
+    "counterparty": "MEMBERS-PAYROLL",
+    "amount": "-9275",
+    "narrative": "Monthly pensions payroll (8 accepted pensioners; 111,300 a year, as in the CH6-CH7 census)"
+   },
+   {
+    "id": "A-010a",
+    "date": "2026-01-31",
+    "account": "TRUSTEE_BANK",
+    "code": "CONTRIB_ER",
+    "counterparty": "MERCIA-CB",
+    "amount": "8000",
+    "narrative": "Employer regular contribution (schedule of contributions)"
+   },
+   {
+    "id": "A-010b",
+    "date": "2026-01-31",
+    "account": "TRUSTEE_BANK",
+    "code": "CONTRIB_EE",
+    "counterparty": "MERCIA-PAYROLL",
+    "amount": "2500",
+    "narrative": "Member contributions remitted by employer payroll"
+   },
+   {
+    "id": "A-010c",
+    "date": "2026-01-31",
+    "account": "TRUSTEE_BANK",
+    "code": "PENSION",
+    "counterparty": "MEMBERS-PAYROLL",
+    "amount": "-9275",
+    "narrative": "Monthly pensions payroll (8 accepted pensioners; 111,300 a year, as in the CH6-CH7 census)"
+   },
+   {
+    "id": "A-011a",
+    "date": "2026-02-28",
+    "account": "TRUSTEE_BANK",
+    "code": "CONTRIB_ER",
+    "counterparty": "MERCIA-CB",
+    "amount": "8000",
+    "narrative": "Employer regular contribution (schedule of contributions)"
+   },
+   {
+    "id": "A-011b",
+    "date": "2026-02-28",
+    "account": "TRUSTEE_BANK",
+    "code": "CONTRIB_EE",
+    "counterparty": "MERCIA-PAYROLL",
+    "amount": "2500",
+    "narrative": "Member contributions remitted by employer payroll"
+   },
+   {
+    "id": "A-011c",
+    "date": "2026-02-28",
+    "account": "TRUSTEE_BANK",
+    "code": "PENSION",
+    "counterparty": "MEMBERS-PAYROLL",
+    "amount": "-9275",
+    "narrative": "Monthly pensions payroll (8 accepted pensioners; 111,300 a year, as in the CH6-CH7 census)"
+   },
+   {
+    "id": "A-012a",
+    "date": "2026-03-31",
+    "account": "ACCRUAL",
+    "code": "CONTRIB_ER_ACCRUED",
+    "counterparty": "MERCIA-CB",
+    "amount": "8000",
+    "narrative": "March 2026 employer contribution due; received 14 April 2026"
+   },
+   {
+    "id": "A-012b",
+    "date": "2026-03-31",
+    "account": "ACCRUAL",
+    "code": "CONTRIB_EE_ACCRUED",
+    "counterparty": "MERCIA-PAYROLL",
+    "amount": "2500",
+    "narrative": "March 2026 member contributions deducted from pay; received 14 April 2026"
+   },
+   {
+    "id": "A-012c",
+    "date": "2026-03-31",
+    "account": "TRUSTEE_BANK",
+    "code": "PENSION",
+    "counterparty": "MEMBERS-PAYROLL",
+    "amount": "-9275",
+    "narrative": "Monthly pensions payroll (8 accepted pensioners; 111,300 a year, as in the CH6-CH7 census)"
+   },
+   {
+    "id": "A-X2506",
+    "date": "2025-06-30",
+    "account": "TRUSTEE_BANK",
+    "code": "ADMIN_EXP",
+    "counterparty": "ADMINISTRATOR",
+    "amount": "-4500",
+    "narrative": "Scheme administration expenses (quarter)"
+   },
+   {
+    "id": "A-X2509",
+    "date": "2025-09-30",
+    "account": "TRUSTEE_BANK",
+    "code": "ADMIN_EXP",
+    "counterparty": "ADMINISTRATOR",
+    "amount": "-4500",
+    "narrative": "Scheme administration expenses (quarter)"
+   },
+   {
+    "id": "A-X2512",
+    "date": "2025-12-31",
+    "account": "TRUSTEE_BANK",
+    "code": "ADMIN_EXP",
+    "counterparty": "ADMINISTRATOR",
+    "amount": "-4500",
+    "narrative": "Scheme administration expenses (quarter)"
+   },
+   {
+    "id": "A-X2603",
+    "date": "2026-03-31",
+    "account": "ACCRUAL",
+    "code": "ADMIN_EXP_ACCRUED",
+    "counterparty": "ADMINISTRATOR",
+    "amount": "-4500",
+    "narrative": "Scheme administration expenses (quarter)"
+   },
+   {
+    "id": "A-LS01",
+    "date": "2025-06-30",
+    "account": "TRUSTEE_BANK",
+    "code": "LUMPSUM",
+    "counterparty": "FORMER-DEFERRED-MEMBER",
+    "amount": "-60000",
+    "narrative": "Commutation lump sum extinguishing a deferred benefit (member not in the 31 March 2026 census)"
+   },
+   {
+    "id": "A-TO01",
+    "date": "2025-08-31",
+    "account": "TRUSTEE_BANK",
+    "code": "TRANSFER_OUT",
+    "counterparty": "RECEIVING-SCHEME",
+    "amount": "-45000",
+    "narrative": "Cash equivalent transfer value paid (deferred member; benefit extinguished; not in the 31 March 2026 census)"
+   },
+   {
+    "id": "A-DC01",
+    "date": "2025-12-15",
+    "account": "TRUSTEE_BANK",
+    "code": "CONTRIB_DEFICIT",
+    "counterparty": "MERCIA-CB",
+    "amount": "350000",
+    "narrative": "Deficit repair contribution (recovery plan)"
+   },
+   {
+    "id": "A-DC01-T1",
+    "date": "2025-12-15",
+    "account": "TRUSTEE_BANK",
+    "code": "INTERNAL_TFR",
+    "counterparty": "CUSTODIAN",
+    "amount": "-350000",
+    "narrative": "Transfer to custodian for investment"
+   },
+   {
+    "id": "A-DC01-T2",
+    "date": "2025-12-15",
+    "account": "CUSTODIAN",
+    "code": "INTERNAL_TFR",
+    "counterparty": "TRUSTEE_BANK",
+    "amount": "350000",
+    "narrative": "Receipt from trustee bank account"
+   },
+   {
+    "id": "A-F2506",
+    "date": "2025-06-30",
+    "account": "CUSTODIAN",
+    "code": "MGMT_FEE",
+    "counterparty": "SEGREGATED-MANAGERS",
+    "amount": "-3650",
+    "narrative": "Segregated investment management fees (quarter)"
+   },
+   {
+    "id": "A-F2509",
+    "date": "2025-09-30",
+    "account": "CUSTODIAN",
+    "code": "MGMT_FEE",
+    "counterparty": "SEGREGATED-MANAGERS",
+    "amount": "-3650",
+    "narrative": "Segregated investment management fees (quarter)"
+   },
+   {
+    "id": "A-F2512",
+    "date": "2025-12-31",
+    "account": "CUSTODIAN",
+    "code": "MGMT_FEE",
+    "counterparty": "SEGREGATED-MANAGERS",
+    "amount": "-3650",
+    "narrative": "Segregated investment management fees (quarter)"
+   },
+   {
+    "id": "A-F2603",
+    "date": "2026-03-31",
+    "account": "ACCRUAL",
+    "code": "MGMT_FEE_ACCRUED",
+    "counterparty": "SEGREGATED-MANAGERS",
+    "amount": "-3650",
+    "narrative": "Segregated investment management fees (quarter)"
+   },
+   {
+    "id": "A-PC01",
+    "date": "2025-07-30",
+    "account": "CUSTODIAN",
+    "code": "CAPITAL_CALL",
+    "counterparty": "PM-FUND-I",
+    "amount": "-20000",
+    "narrative": "Private markets capital call"
+   },
+   {
+    "id": "A-PD01",
+    "date": "2025-10-30",
+    "account": "CUSTODIAN",
+    "code": "DISTRIBUTION",
+    "counterparty": "PM-FUND-I",
+    "amount": "10000",
+    "narrative": "Private markets distribution"
+   },
+   {
+    "id": "A-PC02",
+    "date": "2026-02-15",
+    "account": "CUSTODIAN",
+    "code": "CAPITAL_CALL",
+    "counterparty": "PM-FUND-I",
+    "amount": "-30000",
+    "narrative": "Private markets capital call"
+   },
+   {
+    "id": "A-PD02",
+    "date": "2026-03-12",
+    "account": "CUSTODIAN",
+    "code": "DISTRIBUTION",
+    "counterparty": "PM-FUND-I",
+    "amount": "8000",
+    "narrative": "Private markets distribution"
+   },
+   {
+    "id": "A-INC",
+    "date": "2026-03-31",
+    "account": "CUSTODIAN",
+    "code": "INCOME_SUMMARY",
+    "counterparty": "VARIOUS-ISSUERS",
+    "amount": "96400",
+    "narrative": "Dividends and coupons for the year (accrual basis; summary line)"
+   }
+  ],
+  "sponsor_register": [
+   "MERCIA-CB",
+   "MERCIA-PAYROLL"
+  ],
+  "own_accounts": [
+   "TRUSTEE_BANK",
+   "CUSTODIAN",
+   "ACCRUAL",
+   "LDI-MANAGER"
+  ],
+  "fund_account": {
+   "investment_income": "96400",
+   "segregated_fees": "14600"
+  },
+  "investment_reconciliation": [
+   {
+    "class": "EQUITIES",
+    "opening": "1130000",
+    "purchases": "210000",
+    "sales": "190000",
+    "closing": "1200000"
+   },
+   {
+    "class": "GILTS",
+    "opening": "1000000",
+    "purchases": "150000",
+    "sales": "160000",
+    "closing": "1020000"
+   },
+   {
+    "class": "LDI",
+    "opening": "700000",
+    "purchases": "154100",
+    "sales": "60000",
+    "closing": "820000"
+   },
+   {
+    "class": "CREDIT",
+    "opening": "756894",
+    "purchases": "250000",
+    "sales": "90000",
+    "closing": "945600"
+   },
+   {
+    "class": "PRIVATE",
+    "opening": "495000",
+    "purchases": "50000",
+    "sales": "18000",
+    "closing": "542000"
+   }
+  ],
+  "cash_other": {
+   "opening": "95000",
+   "closing": "122400"
+  },
+  "liability_reference": {
+   "ACCOUNTING_IAS19": "4309847.59",
+   "TECHNICAL_PROVISIONS": "4784238.86",
+   "LOW_DEPENDENCY": "5025436.00",
+   "BUYOUT_SYN": "6105112.00",
+   "source": "CH10-1.0.0 crosswalk (code/ch10_measurement_bases), rounded to pence"
+  },
+  "closing_holdings": {
+   "valuation_date": "2026-03-31",
+   "pack_date": "2026-04-24",
+   "fx": {
+    "pair": "USD per GBP",
+    "custodian_rate": "1.2500",
+    "custodian_source": "SYNTHETIC WM/Reuters-style 4pm London closing spot (custodian book of record)",
+    "manager_rate": "1.2480",
+    "manager_source": "SYNTHETIC equity manager's own noon rate"
+   },
+   "custodian_statement": [
+    {
+     "id": "C-EQ-UK",
+     "class": "EQUITIES",
+     "level": 1,
+     "basis": "SETTLEMENT",
+     "value": "820000",
+     "currency": "GBP",
+     "price_date": "2026-03-31",
+     "label": "UK listed equities (bid)"
+    },
+    {
+     "id": "C-EQ-US",
+     "class": "EQUITIES",
+     "level": 1,
+     "basis": "SETTLEMENT",
+     "value": "400000",
+     "currency": "USD",
+     "price_date": "2026-03-31",
+     "label": "US listed equities (bid), translated at the custodian rate"
+    },
+    {
+     "id": "C-GILT",
+     "class": "GILTS",
+     "level": 1,
+     "basis": "SETTLEMENT",
+     "value": "1060000",
+     "currency": "GBP",
+     "price_date": "2026-03-31",
+     "label": "UK gilts (bid, clean)"
+    },
+    {
+     "id": "C-LDI",
+     "class": "LDI",
+     "level": 2,
+     "basis": "SETTLEMENT",
+     "value": "820000",
+     "currency": "GBP",
+     "price_date": "2026-03-31",
+     "label": "LDI pooled fund units x daily NAV"
+    },
+    {
+     "id": "C-CRED",
+     "class": "CREDIT",
+     "level": 2,
+     "basis": "SETTLEMENT",
+     "value": "945600",
+     "currency": "GBP",
+     "price_date": "2026-03-31",
+     "label": "Sterling investment-grade corporate bonds (bid, clean)"
+    },
+    {
+     "id": "C-PM",
+     "class": "PRIVATE",
+     "level": 3,
+     "basis": "SETTLEMENT",
+     "value": "520000",
+     "currency": "GBP",
+     "price_date": "2025-12-31",
+     "label": "Private markets fund I: last NAV statement held by the custodian"
+    },
+    {
+     "id": "C-CASH",
+     "class": "CASH",
+     "level": 1,
+     "basis": "SETTLEMENT",
+     "value": "85000",
+     "currency": "GBP",
+     "price_date": "2026-03-31",
+     "label": "Custody cash"
+    }
+   ],
+   "pending_trades": [
+    {
+     "id": "T-EQ-BUY",
+     "class": "EQUITIES",
+     "trade_date": "2026-03-30",
+     "settle_date": "2026-04-01",
+     "side": "BUY",
+     "consideration": "60000",
+     "label": "UK equity purchase traded, not settled"
+    },
+    {
+     "id": "T-GILT-SELL",
+     "class": "GILTS",
+     "trade_date": "2026-03-31",
+     "settle_date": "2026-04-01",
+     "side": "SELL",
+     "consideration": "40000",
+     "label": "Gilt sale traded, not settled"
+    }
+   ],
+   "accruals": [
+    {
+     "id": "AC-CRED",
+     "kind": "ACCRUED_INTEREST",
+     "class": "CREDIT",
+     "value": "9850",
+     "label": "Accrued coupon on corporate bonds (custodian income-accrual report)"
+    },
+    {
+     "id": "AC-DIV",
+     "kind": "DIVIDEND_RECEIVABLE",
+     "class": "EQUITIES",
+     "value": "3200",
+     "label": "Dividends declared, ex-date passed, unpaid"
+    }
+   ],
+   "private_markets": {
+    "fund": "PM-FUND-I (SYNTHETIC infrastructure and private credit fund)",
+    "level": 3,
+    "nav_statements": [
+     {
+      "nav_date": "2025-12-31",
+      "nav": "520000",
+      "received": "2026-02-25"
+     },
+     {
+      "nav_date": "2026-03-31",
+      "nav": "529700",
+      "received": "2026-06-20",
+      "late": true
+     }
+    ],
+    "cash_since_last_nav": [
+     {
+      "date": "2026-02-15",
+      "kind": "CAPITAL_CALL",
+      "amount": "30000"
+     },
+     {
+      "date": "2026-03-12",
+      "kind": "DISTRIBUTION",
+      "amount": "8000"
+     }
+    ],
+    "policy": "latest NAV adjusted for capital calls and distributions since the NAV date (SYNTHETIC valuation policy; cf. GIPS 22.A.18; Pensions SORP NAV practice)"
+   },
+   "outside_custodian": [
+    {
+     "id": "O-BANK",
+     "kind": "TRUSTEE_BANK",
+     "value": "42000",
+     "label": "Trustee bank account (benefit payments)"
+    },
+    {
+     "id": "O-CONTRIB-REC",
+     "kind": "CONTRIBUTIONS_RECEIVABLE",
+     "value": "10500",
+     "label": "March 2026 employer 8,000 and member 2,500 contributions due, received 14 April 2026"
+    },
+    {
+     "id": "O-ACCR-EXP",
+     "kind": "CURRENT_LIABILITY",
+     "value": "-8150",
+     "label": "Accrued administration 4,500 and segregated management fee 3,650"
+    }
+   ],
+   "manager_statements": {
+    "EQ": {
+     "manager": "SYNTHETIC equity manager",
+     "basis": "TRADE",
+     "fx_rate": "1.2480",
+     "lines": [
+      {
+       "id": "M-EQ-UK",
+       "value": "880000",
+       "currency": "GBP"
+      },
+      {
+       "id": "M-EQ-US",
+       "value": "400000",
+       "currency": "USD"
+      }
+     ]
+    },
+    "FI": {
+     "manager": "SYNTHETIC bond manager",
+     "basis": "TRADE",
+     "price_basis": "MID",
+     "lines": [
+      {
+       "id": "M-GILT",
+       "value": "1020408",
+       "currency": "GBP",
+       "note": "mid price; bid equivalent 1,020,000"
+      },
+      {
+       "id": "M-CRED",
+       "value": "955450",
+       "currency": "GBP",
+       "note": "dirty: clean 945,600 + accrued 9,850"
+      }
+     ]
+    },
+    "LDI": {
+     "manager": "SYNTHETIC LDI manager",
+     "basis": "TRADE",
+     "lines": [
+      {
+       "id": "M-LDI",
+       "value": "820000",
+       "currency": "GBP"
+      }
+     ]
+    },
+    "PM": {
+     "manager": "SYNTHETIC private markets manager",
+     "basis": "NAV",
+     "lines": [
+      {
+       "id": "M-PM",
+       "value": "520000",
+       "currency": "GBP",
+       "nav_date": "2025-12-31"
+      }
+     ]
+    }
+   },
+   "tolerance": {
+    "absolute": "50",
+    "label": "SYNTHETIC: any unexplained custodian-manager residual above 50 pounds per mandate is a BREAK"
+   },
+   "freshness": {
+    "fresh_max_days": 1,
+    "lagged_max_days": 31,
+    "label": "SYNTHETIC freshness policy measured as valuation date minus price date"
+   }
+  },
+  "acceptance_scenarios": [
+   {
+    "id": "A01",
+    "label": "baseline: trustee bank receipt, then internal transfer to custodian",
+    "replace": []
+   },
+   {
+    "id": "A02",
+    "label": "custodian receives the deficit contribution directly",
+    "replace": [
+     {
+      "remove": [
+       "A-DC01",
+       "A-DC01-T1",
+       "A-DC01-T2"
+      ]
+     },
+     {
+      "add": {
+       "id": "A02-1",
+       "date": "2025-12-15",
+       "account": "CUSTODIAN",
+       "code": "CONTRIB_DEFICIT",
+       "counterparty": "MERCIA-CB",
+       "amount": "350000",
+       "narrative": "Deficit contribution received at custodian"
+      }
+     }
+    ]
+   },
+   {
+    "id": "A03",
+    "label": "custodian codes the receipt SUNDRY_CREDIT; counterparty is the sponsor",
+    "replace": [
+     {
+      "remove": [
+       "A-DC01",
+       "A-DC01-T1",
+       "A-DC01-T2"
+      ]
+     },
+     {
+      "add": {
+       "id": "A03-1",
+       "date": "2025-12-15",
+       "account": "CUSTODIAN",
+       "code": "SUNDRY_CREDIT",
+       "counterparty": "MERCIA-CB",
+       "amount": "350000",
+       "narrative": "SUNDRY CREDIT MERCIA CLEARING BANK"
+      }
+     }
+    ]
+   },
+   {
+    "id": "A04",
+    "label": "custodian codes its leg of the internal transfer as a contribution",
+    "replace": [
+     {
+      "remove": [
+       "A-DC01-T2"
+      ]
+     },
+     {
+      "add": {
+       "id": "A04-1",
+       "date": "2025-12-15",
+       "account": "CUSTODIAN",
+       "code": "CONTRIB_DEFICIT",
+       "counterparty": "TRUSTEE_BANK",
+       "amount": "350000",
+       "narrative": "DEFICIT CONTRIBUTION RECEIVED FROM TRUSTEE A/C"
+      }
+     }
+    ]
+   },
+   {
+    "id": "A05",
+    "label": "sponsor subscribes directly into the LDI pooled fund",
+    "replace": [
+     {
+      "remove": [
+       "A-DC01",
+       "A-DC01-T1",
+       "A-DC01-T2"
+      ]
+     },
+     {
+      "add": {
+       "id": "A05-1",
+       "date": "2025-12-15",
+       "account": "LDI-MANAGER",
+       "code": "SUBSCRIPTION",
+       "counterparty": "MERCIA-CB",
+       "amount": "350000",
+       "narrative": "Units issued against cash from Mercia Clearing Bank"
+      }
+     }
+    ]
+   },
+   {
+    "id": "A06",
+    "label": "deficit contribution in two same-day tranches",
+    "replace": [
+     {
+      "remove": [
+       "A-DC01",
+       "A-DC01-T1",
+       "A-DC01-T2"
+      ]
+     },
+     {
+      "add": {
+       "id": "A06-1",
+       "date": "2025-12-15",
+       "account": "CUSTODIAN",
+       "code": "CONTRIB_DEFICIT",
+       "counterparty": "MERCIA-CB",
+       "amount": "200000",
+       "narrative": "Deficit contribution tranche 1"
+      }
+     },
+     {
+      "add": {
+       "id": "A06-2",
+       "date": "2025-12-15",
+       "account": "CUSTODIAN",
+       "code": "CONTRIB_DEFICIT",
+       "counterparty": "MERCIA-CB",
+       "amount": "150000",
+       "narrative": "Deficit contribution tranche 2"
+      }
+     }
+    ]
+   },
+   {
+    "id": "A07",
+    "label": "custodian codes the receipt CAPITAL_ADDITION",
+    "replace": [
+     {
+      "remove": [
+       "A-DC01",
+       "A-DC01-T1",
+       "A-DC01-T2"
+      ]
+     },
+     {
+      "add": {
+       "id": "A07-1",
+       "date": "2025-12-15",
+       "account": "CUSTODIAN",
+       "code": "CAPITAL_ADDITION",
+       "counterparty": "MERCIA-CB",
+       "amount": "350000",
+       "narrative": "CAPITAL ADDITION"
+      }
+     }
+    ]
+   },
+   {
+    "id": "A08",
+    "label": "sponsor pays the actuary's fee directly (memo line; no scheme cash)",
+    "replace": [
+     {
+      "add": {
+       "id": "A08-1",
+       "date": "2025-09-30",
+       "account": "MEMO",
+       "code": "SPONSOR_PAID_EXPENSE",
+       "counterparty": "MERCIA-CB",
+       "amount": "12000",
+       "narrative": "Actuarial fee met directly by sponsor"
+      }
+     }
+    ]
+   },
+   {
+    "id": "A09",
+    "label": "March contributions shown only as cash received on 14 April 2026",
+    "replace": [
+     {
+      "remove_codes": [
+       "CONTRIB_ER_ACCRUED",
+       "CONTRIB_EE_ACCRUED"
+      ]
+     },
+     {
+      "add": {
+       "id": "A09-1",
+       "date": "2026-04-14",
+       "account": "TRUSTEE_BANK",
+       "code": "CONTRIB_ER",
+       "counterparty": "MERCIA-CB",
+       "amount": "8000",
+       "narrative": "March 2026 employer contribution (late)",
+       "relates_to": "2026-03-31"
+      }
+     },
+     {
+      "add": {
+       "id": "A09-2",
+       "date": "2026-04-14",
+       "account": "TRUSTEE_BANK",
+       "code": "CONTRIB_EE",
+       "counterparty": "MERCIA-PAYROLL",
+       "amount": "2500",
+       "narrative": "March 2026 member contributions (late)",
+       "relates_to": "2026-03-31"
+      }
+     }
+    ]
+   },
+   {
+    "id": "A10",
+    "label": "salary-sacrifice contributions coded by payroll as employer money",
+    "replace": [
+     {
+      "recode": {
+       "from": "CONTRIB_EE",
+       "to": "CONTRIB_ER",
+       "narrative_suffix": " (salary sacrifice)"
+      }
+     }
+    ]
+   }
+  ],
+  "blocked_probes": [
+   {
+    "id": "B01",
+    "label": "SUNDRY_CREDIT 350,000 from an unknown counterparty",
+    "add": {
+     "id": "B01-1",
+     "date": "2025-12-15",
+     "account": "CUSTODIAN",
+     "code": "SUNDRY_CREDIT",
+     "counterparty": "UNKNOWN-REF-7741",
+     "amount": "350000",
+     "narrative": "SUNDRY CREDIT REF 7741"
+    },
+    "remove": [
+     "A-DC01",
+     "A-DC01-T1",
+     "A-DC01-T2"
+    ],
+    "expect": "UnclassifiedCashFlowError"
+   },
+   {
+    "id": "B02",
+    "label": "sponsor money coded as a dividend",
+    "add": {
+     "id": "B02-1",
+     "date": "2025-12-15",
+     "account": "CUSTODIAN",
+     "code": "DIVIDEND",
+     "counterparty": "MERCIA-CB",
+     "amount": "350000",
+     "narrative": "DIVIDEND MERCIA CLEARING BANK"
+    },
+    "remove": [
+     "A-DC01",
+     "A-DC01-T1",
+     "A-DC01-T2"
+    ],
+    "expect": "ContributionInReturnError"
+   },
+   {
+    "id": "B03",
+    "label": "deficit contribution dated 16 December (no valuation on that date)",
+    "add": {
+     "id": "B03-1",
+     "date": "2025-12-16",
+     "account": "TRUSTEE_BANK",
+     "code": "CONTRIB_DEFICIT",
+     "counterparty": "MERCIA-CB",
+     "amount": "350000",
+     "narrative": "Deficit contribution"
+    },
+    "remove": [
+     "A-DC01",
+     "A-DC01-T1",
+     "A-DC01-T2"
+    ],
+    "expect": "MissingValuationAtFlowError"
+   },
+   {
+    "id": "B04",
+    "label": "internal transfer legs that do not net to zero",
+    "add": {
+     "id": "B04-1",
+     "date": "2025-12-15",
+     "account": "CUSTODIAN",
+     "code": "INTERNAL_TFR",
+     "counterparty": "TRUSTEE_BANK",
+     "amount": "345000",
+     "narrative": "Receipt from trustee bank account"
+    },
+    "remove": [
+     "A-DC01-T2"
+    ],
+    "expect": "InternalTransferMismatchError"
+   }
+  ]
+ },
+ "mldb": {
+  "label": "Mercia Legacy DB Plan five-member teaching extract \u2014 SYNTHETIC quarterly asset data",
+  "currency": "GBP",
+  "valuations": [
+   {
+    "date": "2025-03-31",
+    "value": "790638"
+   },
+   {
+    "date": "2025-06-30",
+    "value": "799325.76"
+   },
+   {
+    "date": "2025-09-30",
+    "value": "825194.02"
+   },
+   {
+    "date": "2025-12-31",
+    "value": "830446.93"
+   },
+   {
+    "date": "2026-03-31",
+    "value": "820000"
+   }
+  ],
+  "flows": [
+   {
+    "date": "2025-06-30",
+    "amount": "-7125",
+    "category": "BENEFIT"
+   },
+   {
+    "date": "2025-09-30",
+    "amount": "25000",
+    "category": "SPONSOR_CONTRIBUTION"
+   },
+   {
+    "date": "2025-09-30",
+    "amount": "-7125",
+    "category": "BENEFIT"
+   },
+   {
+    "date": "2025-12-31",
+    "amount": "-7125",
+    "category": "BENEFIT"
+   },
+   {
+    "date": "2026-03-31",
+    "amount": "-7125",
+    "category": "BENEFIT"
+   }
+  ],
+  "benefit_note": "pensions of M-2004 (15,600) and M-2005 (12,900) a year, paid quarterly, as in the CH6-CH9 MLDB extract",
+  "gross_returns_used_to_generate": [
+   "0.0200",
+   "0.0100",
+   "0.0150",
+   "-0.0040"
+  ]
+ },
+ "aurelia": {
+  "label": "Aurelia Holdings \u2014 SYNTHETIC quarterly asset data for AUK (GBP) and ACE (EUR)",
+  "fx": {
+   "pair": "EUR per GBP",
+   "rates": {
+    "2025-03-31": "1.1950",
+    "2025-06-30": "1.1800",
+    "2025-09-30": "1.1700",
+    "2025-12-31": "1.1600",
+    "2026-03-31": "1.1500"
+   },
+   "source": "SYNTHETIC group treasury 4pm closing reference rates"
+  },
+  "AUK": {
+   "currency": "GBP",
+   "valuations": [
+    {
+     "date": "2025-03-31",
+     "value": "38182316"
+    },
+    {
+     "date": "2025-06-30",
+     "value": "38355050.74"
+    },
+    {
+     "date": "2025-09-30",
+     "value": "39761891.15"
+    },
+    {
+     "date": "2025-12-31",
+     "value": "39839033.84"
+    },
+    {
+     "date": "2026-03-31",
+     "value": "39200000"
+    }
+   ],
+   "flows": [
+    {
+     "date": "2025-06-30",
+     "amount": "-400000",
+     "category": "BENEFIT"
+    },
+    {
+     "date": "2025-09-30",
+     "amount": "1500000",
+     "category": "SPONSOR_CONTRIBUTION"
+    },
+    {
+     "date": "2025-09-30",
+     "amount": "-400000",
+     "category": "BENEFIT"
+    },
+    {
+     "date": "2025-12-31",
+     "amount": "-400000",
+     "category": "BENEFIT"
+    },
+    {
+     "date": "2026-03-31",
+     "amount": "-400000",
+     "category": "BENEFIT"
+    }
+   ]
+  },
+  "ACE": {
+   "currency": "EUR",
+   "valuations": [
+    {
+     "date": "2025-03-31",
+     "value": "70771213"
+    },
+    {
+     "date": "2025-06-30",
+     "value": "70828925.13"
+    },
+    {
+     "date": "2025-09-30",
+     "value": "70533069.76"
+    },
+    {
+     "date": "2025-12-31",
+     "value": "72800000"
+    },
+    {
+     "date": "2026-03-31",
+     "value": "72295600"
+    }
+   ],
+   "flows": [
+    {
+     "date": "2025-06-30",
+     "amount": "-650000",
+     "category": "BENEFIT"
+    },
+    {
+     "date": "2025-09-30",
+     "amount": "-650000",
+     "category": "BENEFIT"
+    },
+    {
+     "date": "2025-12-31",
+     "amount": "2000000",
+     "category": "SPONSOR_CONTRIBUTION"
+    },
+    {
+     "date": "2025-12-31",
+     "amount": "-650000",
+     "category": "BENEFIT"
+    },
+    {
+     "date": "2026-03-31",
+     "amount": "-650000",
+     "category": "BENEFIT"
+    }
+   ],
+   "note": "31 December 2025 value pinned to the 72.8m euro asset figure of the CH4 Aurelia card (TP-AUR-EU-2025)"
+  },
+  "rule": "a group asset total in one currency requires a declared rate, source and date; liability bases are never added across GBP and EUR (CH10 rule)"
+ },
+ "northbridge": {
+  "label": "Northbridge Retail Bank DC arrangement \u2014 SYNTHETIC unitised member pots",
+  "funds": {
+   "GEF": {
+    "name": "NB Global Equity Fund",
+    "prices": {
+     "2025-03-31": "2.4000",
+     "2025-06-30": "2.4600",
+     "2025-09-30": "2.3800",
+     "2025-12-31": "2.5500",
+     "2026-03-31": "2.5200"
+    }
+   },
+   "PRF": {
+    "name": "NB Pre-Retirement Gilt Fund",
+    "prices": {
+     "2025-03-31": "1.5000",
+     "2025-06-30": "1.4850",
+     "2025-09-30": "1.5100",
+     "2025-12-31": "1.5200",
+     "2026-03-31": "1.4950"
+    }
+   }
+  },
+  "unit_rounding": "4 dp, ROUND_DOWN (SYNTHETIC administrator rule)",
+  "members": [
+   {
+    "id": "NB-M01",
+    "age": 25,
+    "alloc": {
+     "GEF": "1"
+    },
+    "opening_units": {
+     "GEF": "1250.0000"
+    },
+    "contrib": "450"
+   },
+   {
+    "id": "NB-M02",
+    "age": 45,
+    "alloc": {
+     "GEF": "1"
+    },
+    "opening_units": {
+     "GEF": "18400.0000"
+    },
+    "contrib": "1200"
+   },
+   {
+    "id": "NB-M03",
+    "age": 55,
+    "alloc": {
+     "GEF": "0.6",
+     "PRF": "0.4"
+    },
+    "opening_units": {
+     "GEF": "21000.0000",
+     "PRF": "16000.0000"
+    },
+    "contrib": "1500"
+   },
+   {
+    "id": "NB-M04",
+    "age": 61,
+    "alloc": {
+     "GEF": "0.25",
+     "PRF": "0.75"
+    },
+    "opening_units": {
+     "GEF": "9000.0000",
+     "PRF": "30000.0000"
+    },
+    "contrib": "900",
+    "extra": [
+     {
+      "date": "2025-12-31",
+      "amount": "6000",
+      "label": "one-off employer contribution (bonus sacrifice)"
+     }
+    ]
+   }
+  ],
+  "contribution_dates": [
+   "2025-06-30",
+   "2025-09-30",
+   "2025-12-31",
+   "2026-03-31"
+  ],
+  "in_transit": [
+   {
+    "member": "NB-M01",
+    "amount": "450",
+    "received": "2026-03-31",
+    "invested": "2026-04-02",
+    "label": "March 2026 contribution received by the scheme, invested on 2 April 2026",
+    "replaces_dealing": "2026-03-31"
+   }
+  ],
+  "rule": "no promise: no liability, no funding ratio and no surplus; pots are units times price, member by member"
+ }
+}

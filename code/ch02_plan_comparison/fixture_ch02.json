@@ -1,0 +1,255 @@
+{
+  "fixture_version": "CH2-1.0.0",
+  "evidence_label": "derived under stated assumptions (synthetic teaching fixture)",
+  "employee": {
+    "name": "Daniel Osei",
+    "employer": "Mercia Clearing Bank plc (synthetic)",
+    "service_years_in_plan": 5,
+    "salaries_gbp": [
+      "40000",
+      "42000",
+      "44000",
+      "46000",
+      "48000"
+    ],
+    "retirement_age": 65,
+    "note": "Salary for plan years 1-5; contributions paid at the end of each plan year."
+  },
+  "dc_plan": {
+    "plan_id": "TINY-DC",
+    "contribution_rate": "0.10"
+  },
+  "db_plan": {
+    "plan_id": "TINY-DB",
+    "accrual_fraction": "1/200",
+    "salary_definition": "final plan-year salary",
+    "funding_contribution_rate": "0.10",
+    "note": "Accrual fraction chosen so that the expected cost is close to expected contributions; isolates risk from generosity."
+  },
+  "longevity": {
+    "expected_payment_years": 20,
+    "longer_life_payment_years": 25,
+    "annuity_rates": [
+      "0",
+      "0.03"
+    ]
+  },
+  "return_scenarios": {
+    "baseline": [
+      "0.05",
+      "0.05",
+      "0.05",
+      "0.05",
+      "0.05"
+    ],
+    "up": [
+      "0.08",
+      "0.08",
+      "0.08",
+      "0.08",
+      "0.08"
+    ],
+    "down": [
+      "-0.02",
+      "-0.02",
+      "-0.02",
+      "-0.02",
+      "-0.02"
+    ],
+    "early_good": [
+      "0.10",
+      "0.10",
+      "0.05",
+      "0.00",
+      "-0.10"
+    ],
+    "late_good": [
+      "-0.10",
+      "0.00",
+      "0.05",
+      "0.10",
+      "0.10"
+    ],
+    "volatile": [
+      "0.05",
+      "0.25",
+      "-0.15",
+      "0.25",
+      "-0.15"
+    ]
+  },
+  "hybrid_plan": {
+    "plan_id": "TINY-CB",
+    "pay_credit_rate": "0.10",
+    "minimum_return": "0.02",
+    "readings": [
+      "ANNUAL_RATCHET",
+      "MATURITY_UNDERPIN"
+    ]
+  },
+  "northbridge": {
+    "institution": "Northbridge Retail Bank plc (synthetic)",
+    "plan_id": "NB-DC",
+    "plan_type": "DC",
+    "contribution_month": "2026-06",
+    "employer_rate": "0.08",
+    "employee_rate": "0.04",
+    "due_date": "2026-07-22",
+    "due_date_note": "Synthetic payment-schedule due date. The statutory prescribed period for employee deductions (Pensions Act 1995 s.49(8)) is set by regulations not opened for this checkpoint: owner confirmation needed.",
+    "material_significance_review_days": 90,
+    "members": [
+      {
+        "member_id": "M001",
+        "pensionable_pay": "3000",
+        "fund": "DEF",
+        "balance": "41200"
+      },
+      {
+        "member_id": "M002",
+        "pensionable_pay": "2500",
+        "fund": "DEF",
+        "balance": "18350"
+      },
+      {
+        "member_id": "M003",
+        "pensionable_pay": "4000",
+        "fund": "EQ",
+        "balance": "77400"
+      },
+      {
+        "member_id": "M004",
+        "pensionable_pay": "3500",
+        "fund": "DEF",
+        "balance": "52900"
+      },
+      {
+        "member_id": "M005",
+        "pensionable_pay": "2800",
+        "fund": "DEF",
+        "balance": "23650"
+      },
+      {
+        "member_id": "M006",
+        "pensionable_pay": "5000",
+        "fund": "EQ",
+        "balance": "96100"
+      },
+      {
+        "member_id": "M007",
+        "pensionable_pay": "3200",
+        "fund": "DEF",
+        "balance": "30800"
+      },
+      {
+        "member_id": "M008",
+        "pensionable_pay": "2600",
+        "fund": "CASH",
+        "balance": "12700"
+      },
+      {
+        "member_id": "M009",
+        "pensionable_pay": "4500",
+        "fund": "DEF",
+        "balance": "64300"
+      },
+      {
+        "member_id": "M010",
+        "pensionable_pay": "3900",
+        "fund": "DEF",
+        "balance": "45600"
+      }
+    ],
+    "payroll_extract_missing": [
+      "M007"
+    ],
+    "receipts": [
+      {
+        "receipt_id": "R01",
+        "member_id": "M001",
+        "amount": "360",
+        "received": "2026-07-20"
+      },
+      {
+        "receipt_id": "R02",
+        "member_id": "M002",
+        "amount": "330",
+        "received": "2026-07-20"
+      },
+      {
+        "receipt_id": "R03",
+        "member_id": "M003",
+        "amount": "480",
+        "received": "2026-07-20"
+      },
+      {
+        "receipt_id": "R04",
+        "member_id": "M004",
+        "amount": "420",
+        "received": "2026-08-05"
+      },
+      {
+        "receipt_id": "R05",
+        "member_id": "M005",
+        "amount": "306",
+        "received": "2026-07-20"
+      },
+      {
+        "receipt_id": "R06",
+        "member_id": "M006",
+        "amount": "600",
+        "received": "2026-07-20"
+      },
+      {
+        "receipt_id": "R07",
+        "member_id": null,
+        "amount": "384",
+        "received": "2026-07-25",
+        "reference": "NB PAYROLL ADJ"
+      },
+      {
+        "receipt_id": "R08",
+        "member_id": "M008",
+        "amount": "312",
+        "received": "2026-07-20"
+      },
+      {
+        "receipt_id": "R09",
+        "member_id": "M009",
+        "amount": "540",
+        "received": "2026-07-20"
+      },
+      {
+        "receipt_id": "R10",
+        "member_id": "M010",
+        "amount": "468",
+        "received": "2026-07-20"
+      }
+    ],
+    "funds": {
+      "DEF": {
+        "name": "Default lifestyle fund",
+        "gross_return_q": "0.0210",
+        "charge_q": "0.00075",
+        "objective_q": "0.0180"
+      },
+      "EQ": {
+        "name": "Global equity fund",
+        "gross_return_q": "0.0440",
+        "charge_q": "0.0010",
+        "objective_q": "0.0400"
+      },
+      "CASH": {
+        "name": "Cash fund",
+        "gross_return_q": "0.0110",
+        "charge_q": "0.0005",
+        "objective_q": "0.0100"
+      }
+    },
+    "min_cell_size": 5,
+    "as_of_dates": [
+      "2026-07-31",
+      "2026-08-05",
+      "2026-10-20"
+    ]
+  }
+}

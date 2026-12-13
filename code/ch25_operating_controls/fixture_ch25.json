@@ -1,0 +1,5194 @@
+{
+ "fixture_id": "CH25-1.0.0",
+ "created": "2026-12-13",
+ "synthetic_label": "SYNTHETIC: all people, plans, files, feeds, figures, dates and decisions are invented for teaching",
+ "description": "Operating controls for an assisted pension reporting process: revision ledger, versioned registry and change control, feed and SLA monitoring, performance drift, overrides and escalation, circuit breakers and kill switch, hash-chained audit log, retention; Applied Examination 5 cycle scenarios",
+ "consumes": {
+  "CH24": "eee5fda31ccd40b5",
+  "CH20": "3662351c9593d32c"
+ },
+ "holidays": [
+  "2026-05-04",
+  "2026-05-25",
+  "2026-08-31",
+  "2026-12-25",
+  "2026-12-28"
+ ],
+ "people": {
+  "R. Iyer": "HEAD_OF_PENSIONS_FINANCE",
+  "D. Varga": "INDEPENDENT_VALIDATOR",
+  "N. Brennan": "OPERATIONAL_RISK",
+  "E. Marsh": "COMMITTEE_SECRETARY",
+  "H. Lindqvist": "COMMITTEE_CHAIR",
+  "A. Okafor": "SCHEME_ACTUARY",
+  "M. Okonjo": "TRUSTEE_CHAIR_PLAN_A",
+  "G. Harlow": "TRUSTEE_CHAIR_MLDB",
+  "D. Harcourt": "EMPLOYER_FINANCE_DIRECTOR",
+  "S. Patel": "GROUP_FINANCIAL_CONTROLLER_MERCIA",
+  "K. Brandt": "GROUP_FINANCIAL_CONTROLLER_AURELIA",
+  "J. Whitfield": "SPONSOR_ACTUARIAL_ADVISER",
+  "P. Novak": "DASHBOARD_LEAD",
+  "T. Reyes": "DASHBOARD_DEVELOPER",
+  "T. Achebe": "GOVERNANCE_SECRETARY_NB",
+  "L. Osei": "DC_COMMITTEE_CHAIR_NB",
+  "P. Adeyemi": "PENSIONS_ADMINISTRATION"
+ },
+ "titles": {
+  "R. Iyer": "Head of Pensions Finance, Mercia Clearing Bank",
+  "D. Varga": "independent model validation, Mercia Clearing Bank",
+  "N. Brennan": "Head of Operational Risk, Mercia Clearing Bank",
+  "E. Marsh": "Committee Secretary, Mercia Group Pensions Committee",
+  "H. Lindqvist": "Chair, Mercia Group Pensions Committee",
+  "A. Okafor": "Scheme Actuary, Plan A and Mercia Legacy DB Plan",
+  "M. Okonjo": "Chair of Trustees, Plan A",
+  "G. Harlow": "Chair of Trustees, Mercia Legacy DB Plan",
+  "D. Harcourt": "Group Finance Director, Mercia Clearing Bank (for the employer)",
+  "S. Patel": "Group Financial Controller, Mercia Clearing Bank",
+  "K. Brandt": "Group Financial Controller, Aurelia Holdings",
+  "J. Whitfield": "Sponsor actuarial adviser (IAS 19)",
+  "P. Novak": "Dashboard lead",
+  "T. Reyes": "Dashboard developer",
+  "T. Achebe": "Governance Secretary, Northbridge Retail Bank",
+  "L. Osei": "Chair, DC Governance Committee, Northbridge Retail Bank",
+  "P. Adeyemi": "Pensions administration manager"
+ },
+ "records": [
+  {
+   "id": "ACE.A.IAS_19",
+   "plan": "ACE",
+   "institution": "Aurelia Holdings",
+   "measure": "ASSETS",
+   "basis": "IAS_19",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "72295600.00",
+   "unit": "EUR",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "SIGNED",
+   "version": "ACE-IAS_19-2026-03-31-v1",
+   "signed_by": "Aurelia sponsor finance (IAS 19), actuarial adviser",
+   "signed_on": "2026-04-01",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-01",
+   "ch21_record_hash": "1b93aed9fa383ff8fb2c1810e1c562b2544f8062b935547b925cfa76d1a69986",
+   "source": "CH13/CH18 Aurelia IAS 19 ledger (local currency)",
+   "origin": "CH21"
+  },
+  {
+   "id": "ACE.A.IAS_19.DEC2025",
+   "plan": "ACE",
+   "institution": "Aurelia Holdings",
+   "measure": "ASSETS",
+   "basis": "IAS_19",
+   "period_start": null,
+   "period_end": "2025-12-31",
+   "kind": "STOCK",
+   "value": "71840000.00",
+   "unit": "EUR",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "SIGNED",
+   "version": "ACE-IAS_19-2025-12-31-v1",
+   "signed_by": "Aurelia sponsor finance (IAS 19), actuarial adviser",
+   "signed_on": "2026-04-01",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-01-20",
+   "ch21_record_hash": "2c3f9172927d80b77bc06ba3196576629ae37c8e5ec37b7d8b853ed260916aae",
+   "source": "CH13/CH18 Aurelia IAS 19 ledger (local currency)",
+   "origin": "CH21"
+  },
+  {
+   "id": "ACE.FX",
+   "plan": "ACE",
+   "institution": "Aurelia Holdings",
+   "measure": "FX_RATE",
+   "basis": "MARKET",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "1.1500",
+   "unit": "RATE",
+   "tag": "OBSERVED_MARKET",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "a6ba6214c576e7ac78cf05b091393d658fa91e19408b3b183cd715507edbabf2",
+   "source": "CH18 FX EUR per GBP at 31 March 2026",
+   "origin": "CH21"
+  },
+  {
+   "id": "ACE.IAS19.NET",
+   "plan": "ACE",
+   "institution": "Aurelia Holdings",
+   "measure": "NET_POSITION",
+   "basis": "IAS_19",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "2952695.65",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "2e0825d2006e5494296b2b151ddf8635f3b500650dd06e8e021e5857ff509538",
+   "source": "CH16/CH18 ledger (translated at 1.1500)",
+   "origin": "CH21"
+  },
+  {
+   "id": "ACE.L.IAS_19",
+   "plan": "ACE",
+   "institution": "Aurelia Holdings",
+   "measure": "LIABILITY",
+   "basis": "IAS_19",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "68900000.00",
+   "unit": "EUR",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "SIGNED",
+   "version": "ACE-IAS_19-2026-03-31-v1",
+   "signed_by": "Aurelia sponsor finance (IAS 19), actuarial adviser",
+   "signed_on": "2026-04-01",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-01",
+   "ch21_record_hash": "fa1f072b120a86b414db7730a200508fb3eef136e89b8ba27a931f4e750ea778",
+   "source": "CH13/CH18 Aurelia IAS 19 ledger (local currency)",
+   "origin": "CH21"
+  },
+  {
+   "id": "ACE.L.IAS_19.DEC2025",
+   "plan": "ACE",
+   "institution": "Aurelia Holdings",
+   "measure": "LIABILITY",
+   "basis": "IAS_19",
+   "period_start": null,
+   "period_end": "2025-12-31",
+   "kind": "STOCK",
+   "value": "68150000.00",
+   "unit": "EUR",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "SIGNED",
+   "version": "ACE-IAS_19-2025-12-31-v1",
+   "signed_by": "Aurelia sponsor finance (IAS 19), actuarial adviser",
+   "signed_on": "2026-04-01",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-01-20",
+   "ch21_record_hash": "c84edba19d2d32694079079fd7148402ac7da6f014882ab1cff10452ab440835",
+   "source": "CH13/CH18 Aurelia IAS 19 ledger (local currency)",
+   "origin": "CH21"
+  },
+  {
+   "id": "AUK.A.IAS_19",
+   "plan": "AUK",
+   "institution": "Aurelia Holdings",
+   "measure": "ASSETS",
+   "basis": "IAS_19",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "39200000.00",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "SIGNED",
+   "version": "AUK-IAS_19-2026-03-31-v1",
+   "signed_by": "Aurelia sponsor finance (IAS 19), actuarial adviser",
+   "signed_on": "2026-04-01",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-01",
+   "ch21_record_hash": "fcdca4fd94b255bd802697fb924f38f84d67faf0bce9cea159ac20f1fc93074b",
+   "source": "CH13/CH18 Aurelia IAS 19 ledger (local currency)",
+   "origin": "CH21"
+  },
+  {
+   "id": "AUK.DEFICIT_PCT",
+   "plan": "AUK",
+   "institution": "Aurelia Holdings",
+   "measure": "DEFICIT_SHARE_OF_DBO",
+   "basis": "IAS_19",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "5.199516",
+   "unit": "PCT",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "3a0138e6ce0acc0608223f87147b7aa162f0d49d99f586b797424809a5b1e5b4",
+   "source": "CH19 boundary metric DEFICIT_PCT_DBO",
+   "origin": "CH21"
+  },
+  {
+   "id": "AUK.IAS19.NET",
+   "plan": "AUK",
+   "institution": "Aurelia Holdings",
+   "measure": "NET_POSITION",
+   "basis": "IAS_19",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "-2150000.00",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "70802c214a12565258304d3f2cc0e89f0d1f0b00e83a25e9f35f0c50fbceddb9",
+   "source": "CH16/CH18 ledger",
+   "origin": "CH21"
+  },
+  {
+   "id": "AUK.L.IAS_19",
+   "plan": "AUK",
+   "institution": "Aurelia Holdings",
+   "measure": "LIABILITY",
+   "basis": "IAS_19",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "41350000.00",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "SIGNED",
+   "version": "AUK-IAS_19-2026-03-31-v1",
+   "signed_by": "Aurelia sponsor finance (IAS 19), actuarial adviser",
+   "signed_on": "2026-04-01",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-01",
+   "ch21_record_hash": "b8c0a289ea0681c0393c4e079e225f4f256bfb069defd0d5408502ba3c924339",
+   "source": "CH13/CH18 Aurelia IAS 19 ledger (local currency)",
+   "origin": "CH21"
+  },
+  {
+   "id": "AUK.Q1.ASSET_MOVE",
+   "plan": "AUK",
+   "institution": "Aurelia Holdings",
+   "measure": "ASSET_MOVEMENT",
+   "basis": "MARKET_VALUE",
+   "period_start": "2026-01-01",
+   "period_end": "2026-03-31",
+   "kind": "FLOW",
+   "value": "230000.00",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "ab08d272c2de17fd7dc09153d6bd051ce508fe33f5dd09173a553593f6743e2a",
+   "source": "CH19 AUK-Q1-IAS19",
+   "origin": "CH21"
+  },
+  {
+   "id": "AUK.Q1.BENEFITS",
+   "plan": "AUK",
+   "institution": "Aurelia Holdings",
+   "measure": "BENEFITS_PAID",
+   "basis": "CASH",
+   "period_start": "2026-01-01",
+   "period_end": "2026-03-31",
+   "kind": "FLOW",
+   "value": "580000.00",
+   "unit": "GBP",
+   "tag": "OBSERVED_CASH",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "022a4b6d17dbdcd6a0db6579ff6dc06b29baeaa4d63d41b03e23f8085c2cf4a0",
+   "source": "CH19 AUK-Q1-IAS19",
+   "origin": "CH21"
+  },
+  {
+   "id": "AUK.Q1.CONTRIB",
+   "plan": "AUK",
+   "institution": "Aurelia Holdings",
+   "measure": "EMPLOYER_CONTRIBUTIONS",
+   "basis": "CASH",
+   "period_start": "2026-01-01",
+   "period_end": "2026-03-31",
+   "kind": "FLOW",
+   "value": "400000.00",
+   "unit": "GBP",
+   "tag": "OBSERVED_CASH",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "06f4ff2287606e45032d8d52c989ebf1466df63f8479a8748c0d31a8f01e6e6c",
+   "source": "CH19 AUK-Q1-IAS19",
+   "origin": "CH21"
+  },
+  {
+   "id": "AUK.Q1.DBO_MOVE",
+   "plan": "AUK",
+   "institution": "Aurelia Holdings",
+   "measure": "DBO_MOVEMENT",
+   "basis": "IAS_19",
+   "period_start": "2026-01-01",
+   "period_end": "2026-03-31",
+   "kind": "FLOW",
+   "value": "350000.00",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "95ffb13f6da53d95e9b5dad24a041ad1060fc303d4f7f1b0b105137346cf657e",
+   "source": "CH19 AUK-Q1-IAS19",
+   "origin": "CH21"
+  },
+  {
+   "id": "AUK.Q1.DEFICIT_GROWTH",
+   "plan": "AUK",
+   "institution": "Aurelia Holdings",
+   "measure": "DEFICIT_GROWTH",
+   "basis": "IAS_19",
+   "period_start": "2026-01-01",
+   "period_end": "2026-03-31",
+   "kind": "FLOW",
+   "value": "120000.00",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "7e00b11dff9e193abf73eb40f56c1af026fce1ec219e57e20918fe368b42b883",
+   "source": "CH19 AUK-Q1-IAS19",
+   "origin": "CH21"
+  },
+  {
+   "id": "AUK.Q1.FIN_ASSUMPTIONS",
+   "plan": "AUK",
+   "institution": "Aurelia Holdings",
+   "measure": "FINANCIAL_ASSUMPTIONS_EFFECT",
+   "basis": "IAS_19",
+   "period_start": "2026-01-01",
+   "period_end": "2026-03-31",
+   "kind": "FLOW",
+   "value": "280000.00",
+   "unit": "GBP",
+   "tag": "ESTIMATED_CONTRIBUTION",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "d743446677de429448aaeff3f1c5f09c74280a5340ab2db8af5f77c28255db55",
+   "source": "CH19 AUK-Q1-IAS19 liability attribution",
+   "origin": "CH21"
+  },
+  {
+   "id": "AUK.Q1.INTEREST",
+   "plan": "AUK",
+   "institution": "Aurelia Holdings",
+   "measure": "INTEREST_COST",
+   "basis": "IAS_19",
+   "period_start": "2026-01-01",
+   "period_end": "2026-03-31",
+   "kind": "FLOW",
+   "value": "530000.00",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "8c084e6b02ca3d2a54a4faccfbc3d7540dd40e448bad2fa70b169a5ff729a02d",
+   "source": "CH19 AUK-Q1-IAS19 liability attribution",
+   "origin": "CH21"
+  },
+  {
+   "id": "AUK.Q1.RETURN",
+   "plan": "AUK",
+   "institution": "Aurelia Holdings",
+   "measure": "ASSET_RETURN",
+   "basis": "MARKET",
+   "period_start": "2026-01-01",
+   "period_end": "2026-03-31",
+   "kind": "FLOW",
+   "value": "410000.00",
+   "unit": "GBP",
+   "tag": "OBSERVED_MARKET",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "8d7ffed33c3ead61f2c9ea5326d9bb27e303da4ff1c3735984149809d6ba2251",
+   "source": "CH19 AUK-Q1-IAS19 asset return",
+   "origin": "CH21"
+  },
+  {
+   "id": "AUK.Q1.SERVICE",
+   "plan": "AUK",
+   "institution": "Aurelia Holdings",
+   "measure": "SERVICE_COST",
+   "basis": "IAS_19",
+   "period_start": "2026-01-01",
+   "period_end": "2026-03-31",
+   "kind": "FLOW",
+   "value": "120000.00",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "ba94c1b487eebb563d50a1a5903a964b1146949223bf3cc0394c7ba0a790eaa9",
+   "source": "CH19 AUK-Q1-IAS19 liability attribution",
+   "origin": "CH21"
+  },
+  {
+   "id": "AURELIA.NET_MEMO",
+   "plan": "AURELIA",
+   "institution": "Aurelia Holdings",
+   "measure": "MEMO_NET",
+   "basis": "IAS_19",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "802695.65",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "e1ab2317f547c891e93af0a4e07f73eb6694984c21a993146c0bdc38bd91ae82",
+   "source": "CH18 group memo (no offset right)",
+   "origin": "CH21"
+  },
+  {
+   "id": "FX.EURGBP.2025-12-31",
+   "plan": "GROUP",
+   "institution": "Aurelia Holdings",
+   "measure": "FX_RATE",
+   "basis": "FX",
+   "period_start": null,
+   "period_end": "2025-12-31",
+   "kind": "STOCK",
+   "value": "1.1600",
+   "unit": "RATE",
+   "tag": "OBSERVED_MARKET",
+   "freshness": "FRESH",
+   "source_status": "OBSERVED",
+   "version": "FX-2025-12-31",
+   "signed_by": "Group treasury closing rate",
+   "signed_on": "2025-12-31",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2025-12-31",
+   "ch21_record_hash": "db8684f9fe0ffcd31783eef3c8c56191f10aca14a3b4d50821ff0387d68c00d3",
+   "source": "CH18 FX EUR per GBP at quarter end",
+   "origin": "CH21"
+  },
+  {
+   "id": "FX.EURGBP.2026-03-31",
+   "plan": "GROUP",
+   "institution": "Aurelia Holdings",
+   "measure": "FX_RATE",
+   "basis": "FX",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "1.1500",
+   "unit": "RATE",
+   "tag": "OBSERVED_MARKET",
+   "freshness": "FRESH",
+   "source_status": "OBSERVED",
+   "version": "FX-2026-03-31",
+   "signed_by": "Group treasury closing rate",
+   "signed_on": "2026-03-31",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-03-31",
+   "ch21_record_hash": "346bba87b15679f1d328a973cc9553172c9e6e0d7661d0b04e3679d084c35dce",
+   "source": "CH18 FX EUR per GBP at quarter end",
+   "origin": "CH21"
+  },
+  {
+   "id": "MLDB.A.BUYOUT",
+   "plan": "MLDB",
+   "institution": "Mercia Clearing Bank",
+   "measure": "ASSETS",
+   "basis": "BUYOUT",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "820000.00",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "OBSERVED",
+   "version": "MLDB-ASSETS-2026-03-31",
+   "signed_by": "Custodian statement, bid basis",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "69f85fa0add13356ef34724625504b5fd841162b93e03566583a4b815be139cc",
+   "source": "CH10 assets pinned to BUYOUT_SYN (same market value on every basis, assembled for that basis)",
+   "origin": "CH21"
+  },
+  {
+   "id": "MLDB.A.IAS_19",
+   "plan": "MLDB",
+   "institution": "Mercia Clearing Bank",
+   "measure": "ASSETS",
+   "basis": "IAS_19",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "820000.00",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "OBSERVED",
+   "version": "MLDB-ASSETS-2026-03-31",
+   "signed_by": "Custodian statement, bid basis",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "4d671d0225e825c8d14ae08ccf05e73f602b4a1bafb3be74dde607fe36f1ad13",
+   "source": "CH10 assets pinned to ACCOUNTING_IAS19 (same market value on every basis, assembled for that basis)",
+   "origin": "CH21"
+  },
+  {
+   "id": "MLDB.A.LOW_DEPENDENCY",
+   "plan": "MLDB",
+   "institution": "Mercia Clearing Bank",
+   "measure": "ASSETS",
+   "basis": "LOW_DEPENDENCY",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "820000.00",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "OBSERVED",
+   "version": "MLDB-ASSETS-2026-03-31",
+   "signed_by": "Custodian statement, bid basis",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "45464affda5670a456580739bd2515b4f72dd24ff16c30c4297d4012ae3b4b00",
+   "source": "CH10 assets pinned to LOW_DEPENDENCY (same market value on every basis, assembled for that basis)",
+   "origin": "CH21"
+  },
+  {
+   "id": "MLDB.A.PPF_S179",
+   "plan": "MLDB",
+   "institution": "Mercia Clearing Bank",
+   "measure": "ASSETS",
+   "basis": "PPF_S179",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "820000.00",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "OBSERVED",
+   "version": "MLDB-ASSETS-2026-03-31",
+   "signed_by": "Custodian statement, bid basis",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "e8706479e4a894a41cced0f9947cf2f40f2c57995396d4f9776e0cd431d6b652",
+   "source": "CH10 assets pinned to PPF_S179_SYN (same market value on every basis, assembled for that basis)",
+   "origin": "CH21"
+  },
+  {
+   "id": "MLDB.A.TECHNICAL_PROVISIONS",
+   "plan": "MLDB",
+   "institution": "Mercia Clearing Bank",
+   "measure": "ASSETS",
+   "basis": "TECHNICAL_PROVISIONS",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "820000.00",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "OBSERVED",
+   "version": "MLDB-ASSETS-2026-03-31",
+   "signed_by": "Custodian statement, bid basis",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "f235fee5931bbaf1c80c00d29ab3bfbfc20b9a5e971c58522b6011f5aa1a33a3",
+   "source": "CH10 assets pinned to TECHNICAL_PROVISIONS (same market value on every basis, assembled for that basis)",
+   "origin": "CH21"
+  },
+  {
+   "id": "MLDB.HEDGE.RATIO",
+   "plan": "MLDB",
+   "institution": "Mercia Clearing Bank",
+   "measure": "HEDGE_RATIO",
+   "basis": "TECHNICAL_PROVISIONS",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "89.929236",
+   "unit": "PCT",
+   "tag": "ESTIMATED_CONTRIBUTION",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "b4c4043ce2ef387b012f86a683c722584db195c2d352c9f8f73c55ae8083e00c",
+   "source": "CH14 PV01 hedge ratio",
+   "origin": "CH21"
+  },
+  {
+   "id": "MLDB.IAS19.NET",
+   "plan": "MLDB",
+   "institution": "Mercia Clearing Bank",
+   "measure": "NET_POSITION",
+   "basis": "IAS_19",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "-26647.12",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "29632df418f51e41a80509fb63c0cd52fe3a068f48ed7edd677efb84db1a299b",
+   "source": "CH18 ledger",
+   "origin": "CH21"
+  },
+  {
+   "id": "MLDB.IAS19.RATIO",
+   "plan": "MLDB",
+   "institution": "Mercia Clearing Bank",
+   "measure": "FUNDING_LEVEL",
+   "basis": "IAS_19",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "96.852629",
+   "unit": "PCT",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "SIGNED",
+   "version": "MLDB-IAS_19-2026-03-31-v1",
+   "signed_by": "Sponsor actuarial adviser (IAS 19)",
+   "signed_on": "2026-04-01",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "6c2f79e7279f296175fa1eaf68fba948454f765e3b1a788beafa3d6157487a05",
+   "source": "CH10 crosswalk ACCOUNTING_IAS19 funding ratio",
+   "origin": "CH21"
+  },
+  {
+   "id": "MLDB.L.BUYOUT",
+   "plan": "MLDB",
+   "institution": "Mercia Clearing Bank",
+   "measure": "LIABILITY",
+   "basis": "BUYOUT",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "1091950.07",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "INDICATIVE",
+   "version": "MLDB-BUYOUT-2026-03-31-v1",
+   "signed_by": "Scheme Actuary",
+   "signed_on": "2026-04-01",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "4b56df573f133ffff2620cdd9471bc52e059e285a2633ad9bc7f744aa9788e23",
+   "source": "CH10 crosswalk BUYOUT_SYN (Buyout / solvency (synthetic insurer pricing))",
+   "origin": "CH21"
+  },
+  {
+   "id": "MLDB.L.IAS_19",
+   "plan": "MLDB",
+   "institution": "Mercia Clearing Bank",
+   "measure": "LIABILITY",
+   "basis": "IAS_19",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "846647.12",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "SIGNED",
+   "version": "MLDB-IAS_19-2026-03-31-v1",
+   "signed_by": "Sponsor actuarial adviser (IAS 19)",
+   "signed_on": "2026-04-01",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "c786f5f4efa487c9c6aad7c694460b575d5d0ddaef76abc4ad2b8d5155270763",
+   "source": "CH10 crosswalk ACCOUNTING_IAS19 (IAS 19 (sponsor accounts))",
+   "origin": "CH21"
+  },
+  {
+   "id": "MLDB.L.LOW_DEPENDENCY",
+   "plan": "MLDB",
+   "institution": "Mercia Clearing Bank",
+   "measure": "LIABILITY",
+   "basis": "LOW_DEPENDENCY",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "942672.10",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "SIGNED",
+   "version": "MLDB-LOW_DEPENDENCY-2026-03-31-v1",
+   "signed_by": "Scheme Actuary",
+   "signed_on": "2026-04-01",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "f59f012517aa15bed8a8ef81c915fde802ceaf0703873533bbcecf49df45061d",
+   "source": "CH10 crosswalk LOW_DEPENDENCY (Low dependency funding basis)",
+   "origin": "CH21"
+  },
+  {
+   "id": "MLDB.L.PPF_S179",
+   "plan": "MLDB",
+   "institution": "Mercia Clearing Bank",
+   "measure": "LIABILITY",
+   "basis": "PPF_S179",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "943421.27",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "INDICATIVE",
+   "version": "MLDB-PPF_S179-2026-03-31-v1",
+   "signed_by": "Scheme Actuary",
+   "signed_on": "2026-04-01",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "798edd171b9f0c940bb9ac363c9a233345b8e96909414b34ddf85197519f6f84",
+   "source": "CH10 crosswalk PPF_S179_SYN (PPF s.179-style (synthetic))",
+   "origin": "CH21"
+  },
+  {
+   "id": "MLDB.L.TECHNICAL_PROVISIONS",
+   "plan": "MLDB",
+   "institution": "Mercia Clearing Bank",
+   "measure": "LIABILITY",
+   "basis": "TECHNICAL_PROVISIONS",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "911833.76",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "SIGNED",
+   "version": "MLDB-TECHNICAL_PROVISIONS-2026-03-31-v2",
+   "signed_by": "Scheme Actuary",
+   "signed_on": "2026-04-01",
+   "superseded_versions": [
+    "MLDB-TECHNICAL_PROVISIONS-2026-03-31-v1"
+   ],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "971038590acf9505e1ada2095f9d938d498b048ccd8936471630668e1f6ad8d7",
+   "source": "CH10 crosswalk TECHNICAL_PROVISIONS (Technical provisions (scheme funding))",
+   "origin": "CH21"
+  },
+  {
+   "id": "MLDB.L.TECHNICAL_PROVISIONS.V1",
+   "plan": "MLDB",
+   "institution": "Mercia Clearing Bank",
+   "measure": "LIABILITY",
+   "basis": "TECHNICAL_PROVISIONS",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "915402.18",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "SIGNED",
+   "version": "MLDB-TECHNICAL_PROVISIONS-2026-03-31-v1",
+   "signed_by": "Scheme Actuary",
+   "signed_on": "2026-04-01",
+   "superseded_versions": [],
+   "superseded_by": "MLDB-TECHNICAL_PROVISIONS-2026-03-31-v2",
+   "known_from": "2026-04-01",
+   "ch21_record_hash": null,
+   "source": "CH24 overlay: superseded v1 (curve construction: long-end extrapolation re-anchored to the 30-year point (SYNTHETIC))",
+   "origin": "CH24"
+  },
+  {
+   "id": "MLDB.TP.NET",
+   "plan": "MLDB",
+   "institution": "Mercia Clearing Bank",
+   "measure": "NET_POSITION",
+   "basis": "TECHNICAL_PROVISIONS",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "-91833.76",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "c934aaca07eff9e5efa9f5c940019e887a79790d2a4a306c6b1ae3b99a2a6b42",
+   "source": "CH18 ledger",
+   "origin": "CH21"
+  },
+  {
+   "id": "MLDB.TP.NET_OPEN",
+   "plan": "MLDB",
+   "institution": "Mercia Clearing Bank",
+   "measure": "NET_POSITION",
+   "basis": "TECHNICAL_PROVISIONS",
+   "period_start": null,
+   "period_end": "2025-03-31",
+   "kind": "STOCK",
+   "value": "-86000.00",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2025-06-27",
+   "ch21_record_hash": "1aa69674a1143f54c0d3d2d65b102b40172087dfbf3f2271c92f3e141ce087e1",
+   "source": "CH19 MLDB-Q1-TP",
+   "origin": "CH21"
+  },
+  {
+   "id": "MLDB.TP.RATIO",
+   "plan": "MLDB",
+   "institution": "Mercia Clearing Bank",
+   "measure": "FUNDING_LEVEL",
+   "basis": "TECHNICAL_PROVISIONS",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "89.928673",
+   "unit": "PCT",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "f52cd65d801267843c73984575190bf701b642009b8a4ff1fccd81f4abeccddc",
+   "source": "CH18 ledger",
+   "origin": "CH21"
+  },
+  {
+   "id": "MLDB.TP.RATIO_OPEN",
+   "plan": "MLDB",
+   "institution": "Mercia Clearing Bank",
+   "measure": "FUNDING_LEVEL",
+   "basis": "TECHNICAL_PROVISIONS",
+   "period_start": null,
+   "period_end": "2025-03-31",
+   "kind": "STOCK",
+   "value": "90.423163",
+   "unit": "PCT",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2025-06-27",
+   "ch21_record_hash": "9917b82f99fcd44323979a8a507384441bcbbd50e8107c5cf603ccb0d0decd4c",
+   "source": "CH19 MLDB-Q1-TP",
+   "origin": "CH21"
+  },
+  {
+   "id": "NB.DC.MEMBER_FUNDS",
+   "plan": "NB_DC",
+   "institution": "Northbridge Retail Bank",
+   "measure": "DC_MEMBER_FUNDS",
+   "basis": "DC_POTS",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "18600000.00",
+   "unit": "GBP",
+   "tag": "OBSERVED_CASH",
+   "freshness": "FRESH",
+   "source_status": "OBSERVED",
+   "version": "NB-DC-2026-03-31",
+   "signed_by": "DC platform provider statement",
+   "signed_on": "2026-04-01",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "179445a61711749c86e42d10ab08f1e58420e44cd76afd150bfe3914fb454bad",
+   "source": "CH18 DC dashboard",
+   "origin": "CH21"
+  },
+  {
+   "id": "NB.FUNDS",
+   "plan": "NB_DC",
+   "institution": "Northbridge Retail Bank",
+   "measure": "DC_MEMBER_FUNDS",
+   "basis": "DC_POTS",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "18600000.00",
+   "unit": "GBP",
+   "tag": "OBSERVED_CASH",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "49db90d165ed82613dc98f6f460489849f8df5296f24ef6bb4bd0c3afaed1488",
+   "source": "CH18 DC dashboard",
+   "origin": "CH21"
+  },
+  {
+   "id": "NB.REMIT.SHORT",
+   "plan": "NB_DC",
+   "institution": "Northbridge Retail Bank",
+   "measure": "REMITTANCE_SHORTFALL",
+   "basis": "CASH",
+   "period_start": "2026-01-01",
+   "period_end": "2026-03-31",
+   "kind": "FLOW",
+   "value": "5350.00",
+   "unit": "GBP",
+   "tag": "OBSERVED_CASH",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "ccfae0843c82bde92e0c9650f2b41fb3f2755bf8164c377872721a7f14895e9b",
+   "source": "CH19 NB-DC-REMIT",
+   "origin": "CH21"
+  },
+  {
+   "id": "NB.REMIT.SHORT_PCT",
+   "plan": "NB_DC",
+   "institution": "Northbridge Retail Bank",
+   "measure": "REMITTANCE_SHORTFALL_SHARE",
+   "basis": "CASH",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "5.00",
+   "unit": "PCT",
+   "tag": "OBSERVED_CASH",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "5f669ff69da15fc3925dc8d725fdffee9b39d0a1b22d434ab3dca65b27508b82",
+   "source": "CH19 NB-DC-REMIT",
+   "origin": "CH21"
+  },
+  {
+   "id": "NB.UNIT.MOVE_BP",
+   "plan": "NB_DC",
+   "institution": "Northbridge Retail Bank",
+   "measure": "UNIT_PRICE_MOVE",
+   "basis": "MARKET",
+   "period_start": "2026-01-01",
+   "period_end": "2026-03-31",
+   "kind": "FLOW",
+   "value": "380.00",
+   "unit": "BP",
+   "tag": "OBSERVED_MARKET",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "45051a54303aafe63a0014d0eb5b33e643887adc36f050884b9472338a20fea5",
+   "source": "CH19 NB-DC-UNITPRICE (robust z -128.16)",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.A.BUYOUT",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "ASSETS",
+   "basis": "BUYOUT",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "4650000.00",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "STALE",
+   "source_status": "OBSERVED",
+   "version": "PA-ASSETS-2026-03-31",
+   "signed_by": "Custodian statement, bid basis",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "7a6bbb3fc5794de9e671df0f91f17cc3fbe4daa60d7a3c711658fcb4e15ac7d2",
+   "source": "CH10 assets pinned to BUYOUT_SYN (same market value on every basis, assembled for that basis)",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.A.IAS_19",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "ASSETS",
+   "basis": "IAS_19",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "4650000.00",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "STALE",
+   "source_status": "OBSERVED",
+   "version": "PA-ASSETS-2026-03-31",
+   "signed_by": "Custodian statement, bid basis",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "290a37dbad96b4c4bde60c27ae2a887377bc460cb30e4aaafbaeccbed7357edc",
+   "source": "CH10 assets pinned to ACCOUNTING_IAS19 (same market value on every basis, assembled for that basis)",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.A.LOW_DEPENDENCY",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "ASSETS",
+   "basis": "LOW_DEPENDENCY",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "4650000.00",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "STALE",
+   "source_status": "OBSERVED",
+   "version": "PA-ASSETS-2026-03-31",
+   "signed_by": "Custodian statement, bid basis",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "ec55b8ce878b271a1d00f36ee502500dfda2f48f00eff1d949b730f2dca545e9",
+   "source": "CH10 assets pinned to LOW_DEPENDENCY (same market value on every basis, assembled for that basis)",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.A.PPF_S179",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "ASSETS",
+   "basis": "PPF_S179",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "4650000.00",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "STALE",
+   "source_status": "OBSERVED",
+   "version": "PA-ASSETS-2026-03-31",
+   "signed_by": "Custodian statement, bid basis",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "dd7f8d078fd1b0578689956eae987010af0271a8d37b1c3ce6a4406bb1d6283c",
+   "source": "CH10 assets pinned to PPF_S179_SYN (same market value on every basis, assembled for that basis)",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.A.TECHNICAL_PROVISIONS",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "ASSETS",
+   "basis": "TECHNICAL_PROVISIONS",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "4650000.00",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "STALE",
+   "source_status": "OBSERVED",
+   "version": "PA-ASSETS-2026-03-31",
+   "signed_by": "Custodian statement, bid basis",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "3112a66c574a4d679ad112f59286ba8333b03347cc7c33b3790f79ddb10cd27e",
+   "source": "CH10 assets pinned to TECHNICAL_PROVISIONS (same market value on every basis, assembled for that basis)",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.ASSETS",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "ASSETS",
+   "basis": "MARKET_VALUE",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "4650000.00",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "STALE",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "6fe373977a3cc38b9127fe416e098c6054c8865d940b63209d1f91109c1e91ea",
+   "source": "CH18 ledger (includes the stale private-markets sleeve)",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.CASH.BENEFITS",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "BENEFITS_PAID",
+   "basis": "CASH",
+   "period_start": "2025-04-01",
+   "period_end": "2026-03-31",
+   "kind": "FLOW",
+   "value": "216300.00",
+   "unit": "GBP",
+   "tag": "OBSERVED_CASH",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "8a9be180ab8f4a3a174f9b951eb186e5a7fe55de9e457fabf51c7fc332709f17",
+   "source": "CH12/CH17 benefit and transfer cash",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.CASH.EMPLOYER",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "EMPLOYER_CONTRIBUTIONS",
+   "basis": "CASH",
+   "period_start": "2025-04-01",
+   "period_end": "2026-03-31",
+   "kind": "FLOW",
+   "value": "446000.00",
+   "unit": "GBP",
+   "tag": "OBSERVED_CASH",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "c5f3586ed36a1b2fb221c7d7368708c17b3d0d425db477731e0cbae95224b07e",
+   "source": "CH16/CH17 FY2025/26 cash reconciliation",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.EST.CONTRIB_PP",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "CONTRIBUTIONS_SHARE",
+   "basis": "TECHNICAL_PROVISIONS",
+   "period_start": "2025-04-01",
+   "period_end": "2026-03-31",
+   "kind": "FLOW",
+   "value": "9.685193",
+   "unit": "PP",
+   "tag": "ESTIMATED_CONTRIBUTION",
+   "freshness": "STALE",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "49e8097d212a1762d790f020d4f1cc55428e41be94976c97e8bf356f242e2a9a",
+   "source": "CH13 Shapley ratio attribution",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.EST.DISCOUNT_GBP",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "DISCOUNT_RATE_EFFECT",
+   "basis": "TECHNICAL_PROVISIONS",
+   "period_start": "2025-04-01",
+   "period_end": "2026-03-31",
+   "kind": "FLOW",
+   "value": "396033.21",
+   "unit": "GBP",
+   "tag": "ESTIMATED_CONTRIBUTION",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "09a36f5936cc2ed5a69a6b8bb71248c9fd87bba41daba3cf7a170f02f35e0464",
+   "source": "CH13 bridge line FINANCIAL_ASSUMPTION_DISCOUNT (discount change taken before the inflation change)",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.EST.DISCOUNT_PP",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "DISCOUNT_RATE_SHARE",
+   "basis": "TECHNICAL_PROVISIONS",
+   "period_start": "2025-04-01",
+   "period_end": "2026-03-31",
+   "kind": "FLOW",
+   "value": "7.222297",
+   "unit": "PP",
+   "tag": "ESTIMATED_CONTRIBUTION",
+   "freshness": "STALE",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "ecca03ae9b0fe5149fc179abadc2199fb5fb7c4b1cc90221f17c686c0d3e2238",
+   "source": "CH13 Shapley ratio attribution",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.HEDGE.RATIO",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "HEDGE_RATIO",
+   "basis": "TECHNICAL_PROVISIONS",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "73.309755",
+   "unit": "PCT",
+   "tag": "ESTIMATED_CONTRIBUTION",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "df350cc7ade8f8d2d01c5a77e5b1d181352ce4eb1097004d44d3591c048556f9",
+   "source": "CH14 PV01 hedge ratio (parallel shift)",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.IAS19.NET",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "NET_POSITION",
+   "basis": "IAS_19",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "340152.41",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "STALE",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "5ef57f2191fee69f752e86161aba1103465210d71a031c9cd43638e3b5845233",
+   "source": "CH16 worksheet / CH18 ledger",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.IAS19.PL",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "PL_CHARGE",
+   "basis": "IAS_19",
+   "period_start": "2025-04-01",
+   "period_end": "2026-03-31",
+   "kind": "FLOW",
+   "value": "108879.96",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "1d7353963ac9ac11eddf3b885f5478e02dc0862a7e88138a15dac715d36cb1ec",
+   "source": "CH16 profit or loss charge",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.IAS19.RATIO",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "FUNDING_LEVEL",
+   "basis": "IAS_19",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "107.892446",
+   "unit": "PCT",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "STALE",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "ef03e4caf02e4c8ae0a05ded3825eac3670da3a493aa25d657c21493617ff25a",
+   "source": "CH18 ledger",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.L.BUYOUT",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "LIABILITY",
+   "basis": "BUYOUT",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "6105112.00",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "INDICATIVE",
+   "version": "PA-BUYOUT-2026-03-31-v1",
+   "signed_by": "Scheme Actuary",
+   "signed_on": "2026-04-01",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "d05a6825f15302419fad510440c7e61d5db2dd306ff7e0a2671291861030ac5e",
+   "source": "CH10 crosswalk BUYOUT_SYN (Buyout / solvency (synthetic insurer pricing))",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.L.IAS_19",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "LIABILITY",
+   "basis": "IAS_19",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "4309847.59",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "SIGNED",
+   "version": "PA-IAS_19-2026-03-31-v1",
+   "signed_by": "Sponsor actuarial adviser (IAS 19)",
+   "signed_on": "2026-04-01",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "5854a1ad10c09d17fa3a7bcf474908bb30f046c8384daa8b7fd55d3d21d68500",
+   "source": "CH10 crosswalk ACCOUNTING_IAS19 (IAS 19 (sponsor accounts))",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.L.LOW_DEPENDENCY",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "LIABILITY",
+   "basis": "LOW_DEPENDENCY",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "5025436.00",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "SIGNED",
+   "version": "PA-LOW_DEPENDENCY-2026-03-31-v1",
+   "signed_by": "Scheme Actuary",
+   "signed_on": "2026-04-01",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "dd0210e9b83b4c06f8ad132316fd7fd7c98d908f4e3b1119100def65ac1dd10e",
+   "source": "CH10 crosswalk LOW_DEPENDENCY (Low dependency funding basis)",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.L.PPF_S179",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "LIABILITY",
+   "basis": "PPF_S179",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "5052660.94",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "INDICATIVE",
+   "version": "PA-PPF_S179-2026-03-31-v1",
+   "signed_by": "Scheme Actuary",
+   "signed_on": "2026-04-01",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "6fbe8ecb6016b796d5f72c35be8b716c146dd55519149503161eae08750567a1",
+   "source": "CH10 crosswalk PPF_S179_SYN (PPF s.179-style (synthetic))",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.L.TECHNICAL_PROVISIONS",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "LIABILITY",
+   "basis": "TECHNICAL_PROVISIONS",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "4784238.86",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "SIGNED",
+   "version": "PA-TECHNICAL_PROVISIONS-2026-03-31-v2",
+   "signed_by": "Scheme Actuary",
+   "signed_on": "2026-04-01",
+   "superseded_versions": [
+    "PA-TECHNICAL_PROVISIONS-2026-03-31-v1"
+   ],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "ff12056341a7fd44d60296240ae555cf1321525faf4e4afc7bbde6ca2331dd62",
+   "source": "CH10 crosswalk TECHNICAL_PROVISIONS (Technical provisions (scheme funding))",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.L.TECHNICAL_PROVISIONS.ANCHOR_2025",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "LIABILITY",
+   "basis": "TECHNICAL_PROVISIONS",
+   "period_start": null,
+   "period_end": "2025-03-31",
+   "kind": "STOCK",
+   "value": "5066309.60",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "AGING",
+   "source_status": "SIGNED",
+   "version": "PA-TP-2025-03-31-v1",
+   "signed_by": "Scheme Actuary",
+   "signed_on": "2025-06-27",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2025-06-27",
+   "ch21_record_hash": "498d792d2d8aa2db132eb327f7b30553d7ea41c6bab4222f2895f84e6533417a",
+   "source": "CH12/CH15 L-ANCHOR: technical provisions at 31 March 2025",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.L.TECHNICAL_PROVISIONS.V1",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "LIABILITY",
+   "basis": "TECHNICAL_PROVISIONS",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "4801512.30",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "SIGNED",
+   "version": "PA-TECHNICAL_PROVISIONS-2026-03-31-v1",
+   "signed_by": "Scheme Actuary",
+   "signed_on": "2026-04-01",
+   "superseded_versions": [],
+   "superseded_by": "PA-TECHNICAL_PROVISIONS-2026-03-31-v2",
+   "known_from": "2026-04-01",
+   "ch21_record_hash": null,
+   "source": "CH24 overlay: superseded v1 (membership correction: three deferred records re-matched to their marital status (SYNTHETIC))",
+   "origin": "CH24"
+  },
+  {
+   "id": "PA.LDI.HEADROOM",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "LDI_HEADROOM",
+   "basis": "LDI_FUND",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "381.90",
+   "unit": "BP",
+   "tag": "SCENARIO_RESULT",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "a028725965e996715051d68cf6524126d01ab5b03dc9e57978849c926f8e1d7f",
+   "source": "CH14 headroom (yield rise absorbable)",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.MKT.INFLATION_BP",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "INFLATION_MOVE",
+   "basis": "MARKET",
+   "period_start": "2025-04-01",
+   "period_end": "2026-03-31",
+   "kind": "FLOW",
+   "value": "-10.00",
+   "unit": "BP",
+   "tag": "OBSERVED_MARKET",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "962a66b10f533047de901f970b95702f41f6239acfda9cd7088b79662968e449",
+   "source": "CH12 approximate_roll_forward (L-CURVE, FRESH)",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.MKT.NOMINAL_BP",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "NOMINAL_YIELD_MOVE",
+   "basis": "MARKET",
+   "period_start": "2025-04-01",
+   "period_end": "2026-03-31",
+   "kind": "FLOW",
+   "value": "40.00",
+   "unit": "BP",
+   "tag": "OBSERVED_MARKET",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "e9ad6da6cc00447c64157b3eb35427a2ad0a5a82cee6c92f77daa83ec858c569",
+   "source": "CH12 approximate_roll_forward (L-CURVE, FRESH)",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.PM.NAV_DEC",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "PM_NAV",
+   "basis": "MARKET_VALUE",
+   "period_start": null,
+   "period_end": "2025-12-31",
+   "kind": "STOCK",
+   "value": "520000.00",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "STALE",
+   "source_status": "OBSERVED",
+   "version": "PM-NAV-2025-12-31",
+   "signed_by": "Private-markets manager NAV statement",
+   "signed_on": "2026-02-25",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-02-25",
+   "ch21_record_hash": "b9b5e9ff12ccd4d986fe0c0c0c1698ae54f46f2d622ac6d63924b683fabc9798",
+   "source": "CH15 F-PM: 31 Dec 2025 NAV rolled forward for cash flows",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.PM.NAV_MAR_FINAL",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "PM_NAV",
+   "basis": "MARKET_VALUE",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "529700.00",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "OBSERVED",
+   "version": "PM-NAV-2026-03-31",
+   "signed_by": "Private-markets manager NAV statement",
+   "signed_on": "2026-06-20",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-06-20",
+   "ch21_record_hash": "d9529758de81a1fcb9af92e3daaa2a7fc272b1a68e2373dcea58f766bd146ee0",
+   "source": "CH15 final 31 Mar 2026 NAV, received 20 June 2026",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.PM.PROXY",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "PM_NAV_PROXY",
+   "basis": "MARKET_VALUE",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "531431.00",
+   "unit": "GBP",
+   "tag": "ESTIMATED_CONTRIBUTION",
+   "freshness": "FRESH",
+   "source_status": "UNREVIEWED",
+   "version": "PM-PROXY-2026-03-31",
+   "signed_by": "Dashboard team proxy (beta 0.65, index -3.00%)",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "eab9e3b753c6a181bb4f11b149747ea32d7d77e00cf3c5e16943ba41381f6ec4",
+   "source": "CH15 proxy NAV (not a valuation)",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.PM.ROLLED",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "PM_NAV_ROLLED",
+   "basis": "MARKET_VALUE",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "542000.00",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "STALE",
+   "source_status": "ROLLED_ESTIMATE",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-02-25",
+   "ch21_record_hash": "ada7f769e4ce5e4e81ec61f7f5956798ec1f7c5373c4bf48398650dcde793f9d",
+   "source": "CH15 31 Dec 2025 NAV rolled forward for cash flows",
+   "origin": "CH21",
+   "pack_note": "CH21 dates this record by its 31 December 2025 base observation; the pack dates it by the value it estimates"
+  },
+  {
+   "id": "PA.SCN.TP_SURPLUS_100",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "SCENARIO_NET",
+   "basis": "TECHNICAL_PROVISIONS",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "74007.92",
+   "unit": "GBP",
+   "tag": "SCENARIO_RESULT",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "274c7af69f43853ef422b614f313b4e890dce707238fb2902b9853408879e9b2",
+   "source": "CH17 funded position after a 100 bp rise",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.TP.NET",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "NET_POSITION",
+   "basis": "TECHNICAL_PROVISIONS",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "-134238.86",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "STALE",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "ae022771aae89566f7fc6345e30087e982614b8b1cac6a020be4a7a5e2fbe4de",
+   "source": "CH18 ledger",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.TP.NET_OPEN",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "NET_POSITION",
+   "basis": "TECHNICAL_PROVISIONS",
+   "period_start": null,
+   "period_end": "2025-03-31",
+   "kind": "STOCK",
+   "value": "-889415.60",
+   "unit": "GBP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2025-06-27",
+   "ch21_record_hash": null,
+   "source": "CH23 overlay row PA.TP.NET_OPEN (CH20 plan_a_tp_bridge A0 - L0)",
+   "origin": "CH23"
+  },
+  {
+   "id": "PA.TP.RATIO",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "FUNDING_LEVEL",
+   "basis": "TECHNICAL_PROVISIONS",
+   "period_start": null,
+   "period_end": "2026-03-31",
+   "kind": "STOCK",
+   "value": "97.194144",
+   "unit": "PCT",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "STALE",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "4e25f4ce9f07d550d3f550178d411356d78757d7b9e497ae59b7961b81b21d21",
+   "source": "CH18 ledger",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.TP.RATIO_CHANGE",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "FUNDING_LEVEL_CHANGE",
+   "basis": "TECHNICAL_PROVISIONS",
+   "period_start": "2025-04-01",
+   "period_end": "2026-03-31",
+   "kind": "FLOW",
+   "value": "14.749636",
+   "unit": "PP",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "STALE",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2026-04-02",
+   "ch21_record_hash": "c18e605bf49dcdc4454a7db577de9b4d76d4741639b723cae3312af49d5116ba",
+   "source": "CH13/CH19 PA-FY-TP",
+   "origin": "CH21"
+  },
+  {
+   "id": "PA.TP.RATIO_OPEN",
+   "plan": "PLAN_A",
+   "institution": "Mercia Clearing Bank",
+   "measure": "FUNDING_LEVEL",
+   "basis": "TECHNICAL_PROVISIONS",
+   "period_start": null,
+   "period_end": "2025-03-31",
+   "kind": "STOCK",
+   "value": "82.444508",
+   "unit": "PCT",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "freshness": "FRESH",
+   "source_status": "PUBLISHED",
+   "version": "CH20-1.0.0",
+   "signed_by": "Group Pensions Steering Committee ledger",
+   "signed_on": "2026-04-02",
+   "superseded_versions": [],
+   "superseded_by": null,
+   "known_from": "2025-06-27",
+   "ch21_record_hash": "a9c10fe8d605f217cfd3f58c95b726ed50b5cd554a8abb6db3b045063969c3a8",
+   "source": "CH13/CH19 PA-FY-TP",
+   "origin": "CH21"
+  }
+ ],
+ "files": [
+  {
+   "file_id": "AF-PA-TP-2026-03-31-v1",
+   "plan": "PLAN_A",
+   "basis": "TECHNICAL_PROVISIONS",
+   "as_at": "2026-03-31",
+   "version": "v1",
+   "total": "4801512.30",
+   "content": "file_id,AF-PA-TP-2026-03-31-v1\nplan,PLAN_A\nbasis,TECHNICAL_PROVISIONS\nvaluation_date,2026-03-31\nversion,v1\nassumption_set,TP-2026-A\ncomponent,ACTIVES,1012406.20\ncomponent,DEFERREDS,1149106.10\ncomponent,PENSIONERS,2640000.00\ntotal,4801512.30\nsigned_by,A. Okafor\nsigned_on,2026-04-01\nnote,first issue\n",
+   "sha256": "41f079c929d4ba1f9b98b561eb153a2cd87c5f522bd5c3ddde49553291be4a93",
+   "signed_by": "A. Okafor",
+   "signed_on": "2026-04-01"
+  },
+  {
+   "file_id": "AF-PA-TP-2026-03-31-v2",
+   "plan": "PLAN_A",
+   "basis": "TECHNICAL_PROVISIONS",
+   "as_at": "2026-03-31",
+   "version": "v2",
+   "total": "4784238.86",
+   "content": "file_id,AF-PA-TP-2026-03-31-v2\nplan,PLAN_A\nbasis,TECHNICAL_PROVISIONS\nvaluation_date,2026-03-31\nversion,v2\nassumption_set,TP-2026-A\ncomponent,ACTIVES,1012406.20\ncomponent,DEFERREDS,1131832.66\ncomponent,PENSIONERS,2640000.00\ntotal,4784238.86\nsigned_by,A. Okafor\nsigned_on,2026-04-02\nnote,deferred revaluation tranche corrected before sign-off\n",
+   "sha256": "c79e7a59355742c115477969f815d4ac6f28af3c41cfd5887bba2299aae4f7c7",
+   "signed_by": "A. Okafor",
+   "signed_on": "2026-04-02"
+  },
+  {
+   "file_id": "AF-PA-TP-2026-03-31-v3",
+   "plan": "PLAN_A",
+   "basis": "TECHNICAL_PROVISIONS",
+   "as_at": "2026-03-31",
+   "version": "v3",
+   "total": "4762598.86",
+   "content": "file_id,AF-PA-TP-2026-03-31-v3\nplan,PLAN_A\nbasis,TECHNICAL_PROVISIONS\nvaluation_date,2026-03-31\nversion,v3\nassumption_set,TP-2026-A\ncomponent,ACTIVES,1012406.20\ncomponent,DEFERREDS,1110192.66\ncomponent,PENSIONERS,2640000.00\ntotal,4762598.86\nsigned_by,A. Okafor\nsigned_on,2026-06-22\nnote,data error: 14 deferred members double-counted after the 2025 bulk transfer; corrected deferreds\n",
+   "sha256": "56a949d5276050db00af4e4f413431d1d81eeb90afdf8553a6a5ebc7b8110c79",
+   "signed_by": "A. Okafor",
+   "signed_on": "2026-06-22"
+  },
+  {
+   "file_id": "AF-MLDB-TP-2026-03-31-v1",
+   "plan": "MLDB",
+   "basis": "TECHNICAL_PROVISIONS",
+   "as_at": "2026-03-31",
+   "version": "v1",
+   "total": "915402.18",
+   "content": "file_id,AF-MLDB-TP-2026-03-31-v1\nplan,MLDB\nbasis,TECHNICAL_PROVISIONS\nvaluation_date,2026-03-31\nversion,v1\nassumption_set,TP-2026-M\ncomponent,DEFERREDS,301402.18\ncomponent,PENSIONERS,614000.00\ntotal,915402.18\nsigned_by,A. Okafor\nsigned_on,2026-04-01\nnote,first issue\n",
+   "sha256": "28254a80562f8bf692eea61dd4da5a1bcc131ea17c07d4e5967b0805e2cf7b28",
+   "signed_by": "A. Okafor",
+   "signed_on": "2026-04-01"
+  },
+  {
+   "file_id": "AF-MLDB-TP-2026-03-31-v2",
+   "plan": "MLDB",
+   "basis": "TECHNICAL_PROVISIONS",
+   "as_at": "2026-03-31",
+   "version": "v2",
+   "total": "911833.76",
+   "content": "file_id,AF-MLDB-TP-2026-03-31-v2\nplan,MLDB\nbasis,TECHNICAL_PROVISIONS\nvaluation_date,2026-03-31\nversion,v2\nassumption_set,TP-2026-M\ncomponent,DEFERREDS,297833.76\ncomponent,PENSIONERS,614000.00\ntotal,911833.76\nsigned_by,A. Okafor\nsigned_on,2026-04-02\nnote,pensioner indexation cap applied before sign-off\n",
+   "sha256": "bd089e43bd0a888fb6484c720e61ac650c7589e7980a085ecf2d738f34c2f03f",
+   "signed_by": "A. Okafor",
+   "signed_on": "2026-04-02"
+  }
+ ],
+ "revisions": [
+  {
+   "rev_id": "REV-01",
+   "plan": "PLAN_A",
+   "object": "PA.L.TECHNICAL_PROVISIONS",
+   "object_kind": "ACTUARIAL_FILE",
+   "reason": "CORRECTED_BEFORE_ISSUE",
+   "received": "2026-04-02",
+   "as_at": "2026-03-31",
+   "original": {
+    "file_id": "AF-PA-TP-2026-03-31-v1",
+    "sha256": "41f079c929d4ba1f9b98b561eb153a2cd87c5f522bd5c3ddde49553291be4a93",
+    "value": "4801512.30"
+   },
+   "corrected": {
+    "file_id": "AF-PA-TP-2026-03-31-v2",
+    "sha256": "c79e7a59355742c115477969f815d4ac6f28af3c41cfd5887bba2299aae4f7c7",
+    "value": "4784238.86"
+   },
+   "issued_before": false,
+   "decision": "REPLACE_BEFORE_ISSUE",
+   "authorised_by": [
+    "A. Okafor"
+   ],
+   "authorised_on": "2026-04-02",
+   "requested_by": "A. Okafor",
+   "effective_from": "2026-04-02",
+   "summary": "Scheme Actuary replaced the first issue before any pack used it"
+  },
+  {
+   "rev_id": "REV-02",
+   "plan": "MLDB",
+   "object": "MLDB.L.TECHNICAL_PROVISIONS",
+   "object_kind": "ACTUARIAL_FILE",
+   "reason": "CORRECTED_BEFORE_ISSUE",
+   "received": "2026-04-02",
+   "as_at": "2026-03-31",
+   "original": {
+    "file_id": "AF-MLDB-TP-2026-03-31-v1",
+    "sha256": "28254a80562f8bf692eea61dd4da5a1bcc131ea17c07d4e5967b0805e2cf7b28",
+    "value": "915402.18"
+   },
+   "corrected": {
+    "file_id": "AF-MLDB-TP-2026-03-31-v2",
+    "sha256": "bd089e43bd0a888fb6484c720e61ac650c7589e7980a085ecf2d738f34c2f03f",
+    "value": "911833.76"
+   },
+   "issued_before": false,
+   "decision": "REPLACE_BEFORE_ISSUE",
+   "authorised_by": [
+    "A. Okafor"
+   ],
+   "authorised_on": "2026-04-02",
+   "requested_by": "A. Okafor",
+   "effective_from": "2026-04-02",
+   "summary": "Scheme Actuary replaced the first issue before any pack used it"
+  },
+  {
+   "rev_id": "REV-03",
+   "plan": "ACE",
+   "object": "FX.EURGBP.2026-03-31",
+   "object_kind": "MARKET_OBSERVATION",
+   "reason": "ERROR",
+   "received": "2026-06-18",
+   "as_at": "2026-03-31",
+   "materiality": "MATERIAL_TO_FIGURE",
+   "original": {
+    "value": "1.1500",
+    "sha256": "2868af3ad4c8a9bd5ba4f547599607a5527144467746038fcaf17cb39cd5972b"
+   },
+   "corrected": {
+    "value": "1.1490",
+    "sha256": "df0e32d023d491d0d3735823ae8328bb425b0819bbdc66e43b556e2a41a55d51"
+   },
+   "issued_before": true,
+   "decision": "RESTATE",
+   "authorised_by": [
+    "K. Brandt"
+   ],
+   "authorised_on": "2026-06-19",
+   "requested_by": "P. Novak",
+   "effective_from": "2026-06-19",
+   "eur_net": "3395600.00",
+   "summary": "FX vendor republished the 31 March 2026 EUR/GBP close; Aurelia euro-plan translation restated"
+  },
+  {
+   "rev_id": "REV-04",
+   "plan": "PLAN_A",
+   "object": "PA.PM.ROLLED",
+   "object_kind": "EVIDENCE_RECORD",
+   "reason": "LATE_DATA",
+   "received": "2026-06-20",
+   "as_at": "2026-03-31",
+   "original": {
+    "value": "542000.00",
+    "sha256": "ada7f769e4ce5e4e81ec61f7f5956798ec1f7c5373c4bf48398650dcde793f9d"
+   },
+   "corrected": {
+    "value": "529700.00",
+    "sha256": "d9529758de81a1fcb9af92e3daaa2a7fc272b1a68e2373dcea58f766bd146ee0"
+   },
+   "issued_before": true,
+   "decision": "SUPERSEDE_PROVISIONAL",
+   "authorised_by": [
+    "E. Marsh",
+    "H. Lindqvist"
+   ],
+   "authorised_on": "2026-06-22",
+   "requested_by": "P. Novak",
+   "effective_from": "2026-06-22",
+   "summary": "Chapter 24 late file: private-markets NAV for 31 March 2026 replaced the rolled-forward figure; addendum issued"
+  },
+  {
+   "rev_id": "REV-05",
+   "plan": "PLAN_A",
+   "object": "PA.EST.ATTRIBUTION",
+   "object_kind": "ESTIMATE",
+   "reason": "INPUT_REVISED",
+   "received": "2026-06-22",
+   "as_at": "2026-03-31",
+   "original": {
+    "estimate": {
+     "verdict": "CONTRIBUTIONS_DOMINATES",
+     "total_pp": "14.749636",
+     "margin_pp": "0.395035",
+     "discount": [
+      "7.222297",
+      "6.296658",
+      "8.343385"
+     ],
+     "contributions": [
+      "9.685193",
+      "8.738419",
+      "10.809978"
+     ]
+    },
+    "sha256": "6ae6b91ddf938dcf01d5b46a58e0d9b497512227c40e10d61582cb6c80fb994d"
+   },
+   "corrected": {
+    "estimate": {
+     "verdict": "CONTRIBUTIONS_DOMINATES",
+     "total_pp": "14.492542",
+     "margin_pp": "0.418085",
+     "discount": [
+      "7.212293",
+      "6.296658",
+      "8.320335"
+     ],
+     "contributions": [
+      "9.685193",
+      "8.738419",
+      "10.809978"
+     ]
+    },
+    "sha256": "93e7c00618dd5b56a0984c3389b8f1a249a65d40f2d3b857de68ac1dabae4442"
+   },
+   "issued_before": true,
+   "decision": "REBASE",
+   "authorised_by": [
+    "R. Iyer",
+    "D. Varga"
+   ],
+   "authorised_on": "2026-06-23",
+   "requested_by": "R. Iyer",
+   "effective_from": "2026-06-23",
+   "summary": "Estimated attribution rerun on the final NAV for use from 23 June; the issued estimate is retained and labelled superseded"
+  },
+  {
+   "rev_id": "REV-06",
+   "plan": "PLAN_A",
+   "object": "PA.L.TECHNICAL_PROVISIONS",
+   "object_kind": "ACTUARIAL_FILE",
+   "reason": "ERROR",
+   "received": "2026-06-22",
+   "as_at": "2026-03-31",
+   "materiality": "MATERIAL_TO_FIGURE",
+   "original": {
+    "file_id": "AF-PA-TP-2026-03-31-v2",
+    "sha256": "c79e7a59355742c115477969f815d4ac6f28af3c41cfd5887bba2299aae4f7c7",
+    "value": "4784238.86"
+   },
+   "corrected": {
+    "file_id": "AF-PA-TP-2026-03-31-v3",
+    "sha256": "56a949d5276050db00af4e4f413431d1d81eeb90afdf8553a6a5ebc7b8110c79",
+    "value": "4762598.86"
+   },
+   "issued_before": true,
+   "decision": "RESTATE",
+   "authorised_by": [
+    "M. Okonjo",
+    "A. Okafor"
+   ],
+   "authorised_on": "2026-06-29",
+   "requested_by": "A. Okafor",
+   "effective_from": "2026-06-29",
+   "summary": "Scheme Actuary's corrected file after a data error; trustees authorise restatement of the 31 March 2026 technical provisions"
+  },
+  {
+   "rev_id": "REV-07",
+   "plan": "PLAN_A",
+   "object": "TP-2026-A.MORTALITY",
+   "object_kind": "ASSUMPTION",
+   "reason": "ESTIMATE_CHANGE",
+   "received": "2026-06-22",
+   "as_at": "2026-03-31",
+   "effect_at_as_at": "-38900.00",
+   "original": {
+    "assumption": "long-term rate of mortality improvement 1.50% a year",
+    "sha256": "7d7b78df81cd6795ef19e0b20dd6974a53ca73bbbb241329231df3671129150f"
+   },
+   "corrected": {
+    "assumption": "long-term rate of mortality improvement 1.25% a year",
+    "sha256": "ee6a8356ee6c57404fc4efb531bb08f1e0098961abce706efa1ded5d3fcddf25"
+   },
+   "issued_before": true,
+   "decision": "REBASE",
+   "authorised_by": [
+    "M. Okonjo",
+    "D. Harcourt"
+   ],
+   "authorised_on": "2026-07-03",
+   "requested_by": "A. Okafor",
+   "effective_from": "2026-06-30",
+   "summary": "New mortality evidence after sign-off; trustees adopt the lower improvement rate on actuarial advice with the employer's agreement, from 30 June 2026"
+  },
+  {
+   "rev_id": "REV-08",
+   "plan": "MLDB",
+   "object": "GR-MLDB",
+   "object_kind": "COMMENTARY",
+   "reason": "TEXT_ERROR",
+   "received": "2026-06-23",
+   "as_at": "2026-03-31",
+   "original": {
+    "text": "For the Mercia Legacy DB Plan, in the quarter to 31 March 2026, the funding level on the technical provisions basis fell from 90.42% to 89.93%, below the boundary in the trustees' policy, and the deficit widened from £86,000.00 to £91,833.76 at 31 March 2026; the movement scorecard found no unexplained residual above its threshold, and no input is stale. The interest-rate hedge ratio is estimated at 89.93% of the technical provisions on a parallel-shift PV01 measure, against a target of 100%; curve shape is not tested in that figure. Three items are red, the funding level, the hedge ratio and the covenant test, which requires a schedule revision, and the trustee board owns each: it will review recovery-plan adequacy by 30 June 2026, take the hedge ratio to the investment sub-committee by 20 April 2026 and agree the schedule revision with the sponsor by 30 September 2026. On the IAS 19 accounting basis the plan shows a deficit of £26,647.12 at 31 March 2026, smaller than the deficit on the technical provisions basis, which it does not replace. Our hypothesis is that the fall is consistent with the obligation growing faster than the assets over the quarter; it will be tested at the next quarter-end with the scheme actuary.",
+    "sha256": "eddf499cb61606318e582a50dfb430a01ec1fed996a9e9bbaa5837d931befe0b"
+   },
+   "corrected": {
+    "text": "For the Mercia Legacy DB Plan, in the year to 31 March 2026, the funding level on the technical provisions basis fell from 90.42% to 89.93%, below the boundary in the trustees' policy, and the deficit widened from £86,000.00 to £91,833.76 at 31 March 2026; the movement scorecard found no unexplained residual above its threshold, and no input is stale. The interest-rate hedge ratio is estimated at 89.93% of the technical provisions on a parallel-shift PV01 measure, against a target of 100%; curve shape is not tested in that figure. Three items are red, the funding level, the hedge ratio and the covenant test, which requires a schedule revision, and the trustee board owns each: it will review recovery-plan adequacy by 30 June 2026, take the hedge ratio to the investment sub-committee by 20 April 2026 and agree the schedule revision with the sponsor by 30 September 2026. On the IAS 19 accounting basis the plan shows a deficit of £26,647.12 at 31 March 2026, smaller than the deficit on the technical provisions basis, which it does not replace. Our hypothesis is that the fall is consistent with the obligation growing faster than the assets over the year; it will be tested at the next quarter-end with the scheme actuary.",
+    "sha256": "ba0bea13b3efcc68cae60c42bea4afe76fd56a4e0f9fce90271eab7fa36a5c7b"
+   },
+   "issued_before": true,
+   "decision": "CORRECT_TEXT",
+   "authorised_by": [
+    "R. Iyer"
+   ],
+   "authorised_on": "2026-06-23",
+   "requested_by": "E. Marsh",
+   "regrade": {
+    "rubric": "NGS-1.0",
+    "grader": "CH23",
+    "required": true
+   },
+   "effective_from": "2026-06-23",
+   "summary": "Commentary said 'in the quarter'; the opening record is dated 31 March 2025, so the period is the year; text corrected and regraded"
+  },
+  {
+   "rev_id": "REV-09",
+   "plan": "PLAN_A",
+   "object": "PA.L.IAS_19",
+   "object_kind": "ACCOUNTING_FIGURE",
+   "reason": "ERROR",
+   "received": "2026-06-24",
+   "as_at": "2026-03-31",
+   "materiality": "IMMATERIAL",
+   "effect": "-19480.00",
+   "materiality_threshold": "250000.00",
+   "original": {
+    "value": "4309847.59",
+    "sha256": "5854a1ad10c09d17fa3a7bcf474908bb30f046c8384daa8b7fd55d3d21d68500"
+   },
+   "corrected": null,
+   "issued_before": true,
+   "decision": "NO_RESTATEMENT",
+   "authorised_by": [
+    "S. Patel"
+   ],
+   "authorised_on": "2026-06-26",
+   "requested_by": "J. Whitfield",
+   "effective_from": "2026-06-26",
+   "summary": "Same data error in the IAS 19 obligation (-19,480.00); immaterial to the sponsor's statements; corrected in the next measurement"
+  },
+  {
+   "rev_id": "REV-10",
+   "plan": "PLAN_A",
+   "object": "FEED-PA-CUST",
+   "object_kind": "FEED_SERIES",
+   "reason": "FEED_CORRECTION",
+   "received": "2026-06-24",
+   "as_at": "2026-06-23",
+   "original": {
+    "days": 5
+   },
+   "corrected": {
+    "days": 5
+   },
+   "issued_before": false,
+   "decision": "RESTATE",
+   "authorised_by": [
+    "N. Brennan"
+   ],
+   "authorised_on": "2026-06-24",
+   "requested_by": "P. Novak",
+   "effective_from": "2026-06-24",
+   "summary": "Custodian backfilled the five frozen business days; frozen observations retained beside the backfill"
+  },
+  {
+   "rev_id": "REV-11",
+   "plan": "NB_DC",
+   "object": "NB.REMIT.SHORT",
+   "object_kind": "EVIDENCE_RECORD",
+   "reason": "POST_PERIOD_EVENT",
+   "received": "2026-06-24",
+   "as_at": "2026-03-31",
+   "original": {
+    "value": "5350.00",
+    "sha256": "ccfae0843c82bde92e0c9650f2b41fb3f2755bf8164c377872721a7f14895e9b"
+   },
+   "corrected": null,
+   "issued_before": true,
+   "decision": "NO_RESTATEMENT",
+   "authorised_by": [
+    "T. Achebe"
+   ],
+   "authorised_on": "2026-06-24",
+   "requested_by": "P. Adeyemi",
+   "effective_from": "2026-06-24",
+   "new_record": {
+    "id": "NB.REMIT.CATCHUP.2026Q2",
+    "value": "5350.00",
+    "date": "2026-06-24"
+   },
+   "summary": "Employer paid the 5,350.00 shortfall on 24 June; a quarter-two event, not an error in the first-quarter record"
+  }
+ ],
+ "roll_forward": {
+  "opening_as_at": "2026-03-31",
+  "closing_as_at": "2026-06-30",
+  "interest": "61914.00",
+  "service": "9800.00",
+  "benefits": "-54100.00",
+  "assumption_rev": "REV-07"
+ },
+ "pa_assets_final": "4637700.00",
+ "authority_rules": {
+  "TECHNICAL_PROVISIONS": {
+   "RESTATE": [
+    [
+     "TRUSTEE_CHAIR_PLAN_A",
+     "TRUSTEE_CHAIR_MLDB"
+    ],
+    [
+     "SCHEME_ACTUARY"
+    ]
+   ],
+   "REPLACE_BEFORE_ISSUE": [
+    [
+     "SCHEME_ACTUARY"
+    ]
+   ]
+  },
+  "ASSUMPTION": {
+   "REBASE": [
+    [
+     "TRUSTEE_CHAIR_PLAN_A",
+     "TRUSTEE_CHAIR_MLDB"
+    ],
+    [
+     "EMPLOYER_FINANCE_DIRECTOR"
+    ]
+   ]
+  },
+  "ACCOUNTING_FIGURE": {
+   "NO_RESTATEMENT": [
+    [
+     "GROUP_FINANCIAL_CONTROLLER_MERCIA"
+    ]
+   ],
+   "RESTATE": [
+    [
+     "GROUP_FINANCIAL_CONTROLLER_MERCIA"
+    ]
+   ]
+  },
+  "MARKET_OBSERVATION": {
+   "RESTATE": [
+    [
+     "GROUP_FINANCIAL_CONTROLLER_AURELIA",
+     "GROUP_FINANCIAL_CONTROLLER_MERCIA"
+    ]
+   ]
+  },
+  "EVIDENCE_RECORD": {
+   "SUPERSEDE_PROVISIONAL": [
+    [
+     "COMMITTEE_SECRETARY"
+    ],
+    [
+     "COMMITTEE_CHAIR"
+    ]
+   ],
+   "NO_RESTATEMENT": [
+    [
+     "GOVERNANCE_SECRETARY_NB",
+     "COMMITTEE_SECRETARY"
+    ]
+   ]
+  },
+  "ESTIMATE": {
+   "REBASE": [
+    [
+     "HEAD_OF_PENSIONS_FINANCE"
+    ],
+    [
+     "INDEPENDENT_VALIDATOR"
+    ]
+   ]
+  },
+  "COMMENTARY": {
+   "CORRECT_TEXT": [
+    [
+     "HEAD_OF_PENSIONS_FINANCE"
+    ]
+   ]
+  },
+  "FEED_SERIES": {
+   "RESTATE": [
+    [
+     "OPERATIONAL_RISK"
+    ]
+   ]
+  }
+ },
+ "issued_packs": [
+  {
+   "pack_id": "PACK-MERCIA-2026-06",
+   "issued": "2026-06-15",
+   "cutoff": "2026-06-12",
+   "meeting": "2026-06-25"
+  },
+  {
+   "pack_id": "PACK-AURELIA-2026-06",
+   "issued": "2026-06-15",
+   "cutoff": "2026-06-12",
+   "meeting": "2026-06-26"
+  },
+  {
+   "pack_id": "PACK-NORTHBRIDGE-2026-06",
+   "issued": "2026-06-15",
+   "cutoff": "2026-06-12",
+   "meeting": "2026-06-24"
+  }
+ ],
+ "pa_v2_in_pack": {
+  "pack_id": "PACK-MERCIA-2026-06",
+  "cell": "PA.L.TECHNICAL_PROVISIONS",
+  "value": "4784238.86"
+ },
+ "feeds": [
+  {
+   "feed_id": "FEED-PA-CUST",
+   "plan": "PLAN_A",
+   "description": "Custodian daily total-fund index, Plan A",
+   "unit": "INDEX",
+   "stable_value": false,
+   "sla_arrival": "09:30",
+   "observations": [
+    {
+     "business_date": "2026-05-29",
+     "value": "99.9840",
+     "source_ts": "2026-05-29T18:05:00",
+     "arrived_at": "2026-06-01T08:45:00"
+    },
+    {
+     "business_date": "2026-06-01",
+     "value": "100.0240",
+     "source_ts": "2026-06-01T18:05:00",
+     "arrived_at": "2026-06-02T08:45:00"
+    },
+    {
+     "business_date": "2026-06-02",
+     "value": "100.0320",
+     "source_ts": "2026-06-02T18:05:00",
+     "arrived_at": "2026-06-03T08:45:00"
+    },
+    {
+     "business_date": "2026-06-03",
+     "value": "100.0080",
+     "source_ts": "2026-06-03T18:05:00",
+     "arrived_at": "2026-06-04T08:45:00"
+    },
+    {
+     "business_date": "2026-06-04",
+     "value": "100.0400",
+     "source_ts": "2026-06-04T18:05:00",
+     "arrived_at": "2026-06-05T08:45:00"
+    },
+    {
+     "business_date": "2026-06-05",
+     "value": "100.0400",
+     "source_ts": "2026-06-05T18:05:00",
+     "arrived_at": "2026-06-08T08:45:00"
+    },
+    {
+     "business_date": "2026-06-08",
+     "value": "100.0080",
+     "source_ts": "2026-06-08T18:05:00",
+     "arrived_at": "2026-06-09T08:45:00"
+    },
+    {
+     "business_date": "2026-06-09",
+     "value": "100.0320",
+     "source_ts": "2026-06-09T18:05:00",
+     "arrived_at": "2026-06-10T08:45:00"
+    },
+    {
+     "business_date": "2026-06-10",
+     "value": "100.0240",
+     "source_ts": "2026-06-10T18:05:00",
+     "arrived_at": "2026-06-11T08:45:00"
+    },
+    {
+     "business_date": "2026-06-11",
+     "value": "99.9840",
+     "source_ts": "2026-06-11T18:05:00",
+     "arrived_at": "2026-06-12T08:45:00"
+    },
+    {
+     "business_date": "2026-06-12",
+     "value": "100.0000",
+     "source_ts": "2026-06-12T18:05:00",
+     "arrived_at": "2026-06-15T08:45:00"
+    },
+    {
+     "business_date": "2026-06-15",
+     "value": "99.9840",
+     "source_ts": "2026-06-15T18:05:00",
+     "arrived_at": "2026-06-16T08:45:00"
+    },
+    {
+     "business_date": "2026-06-16",
+     "value": "100.0240",
+     "source_ts": "2026-06-16T18:05:00",
+     "arrived_at": "2026-06-17T08:45:00"
+    },
+    {
+     "business_date": "2026-06-17",
+     "value": "100.0240",
+     "source_ts": "2026-06-16T18:05:00",
+     "arrived_at": "2026-06-18T08:45:00"
+    },
+    {
+     "business_date": "2026-06-18",
+     "value": "100.0240",
+     "source_ts": "2026-06-16T18:05:00",
+     "arrived_at": "2026-06-19T08:45:00"
+    },
+    {
+     "business_date": "2026-06-19",
+     "value": "100.0240",
+     "source_ts": "2026-06-16T18:05:00",
+     "arrived_at": "2026-06-22T08:45:00"
+    },
+    {
+     "business_date": "2026-06-22",
+     "value": "100.0240",
+     "source_ts": "2026-06-16T18:05:00",
+     "arrived_at": "2026-06-23T08:45:00"
+    },
+    {
+     "business_date": "2026-06-23",
+     "value": "100.0240",
+     "source_ts": "2026-06-16T18:05:00",
+     "arrived_at": "2026-06-24T08:45:00"
+    },
+    {
+     "business_date": "2026-06-24",
+     "value": "100.0320",
+     "source_ts": "2026-06-24T18:05:00",
+     "arrived_at": "2026-06-25T08:45:00"
+    }
+   ],
+   "backfill": {
+    "arrived_at": "2026-06-24T14:10:00",
+    "observations": [
+     {
+      "business_date": "2026-06-17",
+      "value": "100.0320",
+      "source_ts": "2026-06-17T18:05:00",
+      "arrived_at": "2026-06-24T14:10:00"
+     },
+     {
+      "business_date": "2026-06-18",
+      "value": "100.0080",
+      "source_ts": "2026-06-18T18:05:00",
+      "arrived_at": "2026-06-24T14:10:00"
+     },
+     {
+      "business_date": "2026-06-19",
+      "value": "100.0400",
+      "source_ts": "2026-06-19T18:05:00",
+      "arrived_at": "2026-06-24T14:10:00"
+     },
+     {
+      "business_date": "2026-06-22",
+      "value": "100.0400",
+      "source_ts": "2026-06-22T18:05:00",
+      "arrived_at": "2026-06-24T14:10:00"
+     },
+     {
+      "business_date": "2026-06-23",
+      "value": "100.0080",
+      "source_ts": "2026-06-23T18:05:00",
+      "arrived_at": "2026-06-24T14:10:00"
+     }
+    ]
+   }
+  },
+  {
+   "feed_id": "FEED-MLDB-CUST",
+   "plan": "MLDB",
+   "description": "Custodian daily total-fund index, Mercia Legacy DB Plan",
+   "unit": "INDEX",
+   "stable_value": false,
+   "sla_arrival": "09:30",
+   "observations": [
+    {
+     "business_date": "2026-05-29",
+     "value": "100.0080",
+     "source_ts": "2026-05-29T18:05:00",
+     "arrived_at": "2026-06-01T08:45:00"
+    },
+    {
+     "business_date": "2026-06-01",
+     "value": "99.9840",
+     "source_ts": "2026-06-01T18:05:00",
+     "arrived_at": "2026-06-02T08:45:00"
+    },
+    {
+     "business_date": "2026-06-02",
+     "value": "100.0160",
+     "source_ts": "2026-06-02T18:05:00",
+     "arrived_at": "2026-06-03T08:45:00"
+    },
+    {
+     "business_date": "2026-06-03",
+     "value": "100.0160",
+     "source_ts": "2026-06-03T18:05:00",
+     "arrived_at": "2026-06-04T08:45:00"
+    },
+    {
+     "business_date": "2026-06-04",
+     "value": "99.9840",
+     "source_ts": "2026-06-04T18:05:00",
+     "arrived_at": "2026-06-05T08:45:00"
+    },
+    {
+     "business_date": "2026-06-05",
+     "value": "100.0080",
+     "source_ts": "2026-06-05T18:05:00",
+     "arrived_at": "2026-06-08T08:45:00"
+    },
+    {
+     "business_date": "2026-06-08",
+     "value": "100.0000",
+     "source_ts": "2026-06-08T18:05:00",
+     "arrived_at": "2026-06-09T08:45:00"
+    },
+    {
+     "business_date": "2026-06-09",
+     "value": "99.9600",
+     "source_ts": "2026-06-09T18:05:00",
+     "arrived_at": "2026-06-10T08:45:00"
+    },
+    {
+     "business_date": "2026-06-10",
+     "value": "99.9760",
+     "source_ts": "2026-06-10T18:05:00",
+     "arrived_at": "2026-06-11T08:45:00"
+    },
+    {
+     "business_date": "2026-06-11",
+     "value": "99.9600",
+     "source_ts": "2026-06-11T18:05:00",
+     "arrived_at": "2026-06-12T08:45:00"
+    },
+    {
+     "business_date": "2026-06-12",
+     "value": "100.0000",
+     "source_ts": "2026-06-12T18:05:00",
+     "arrived_at": "2026-06-15T08:45:00"
+    },
+    {
+     "business_date": "2026-06-15",
+     "value": "100.0080",
+     "source_ts": "2026-06-15T18:05:00",
+     "arrived_at": "2026-06-16T08:45:00"
+    },
+    {
+     "business_date": "2026-06-16",
+     "value": "99.9840",
+     "source_ts": "2026-06-16T18:05:00",
+     "arrived_at": "2026-06-17T08:45:00"
+    },
+    {
+     "business_date": "2026-06-17",
+     "value": "100.0160",
+     "source_ts": "2026-06-17T18:05:00",
+     "arrived_at": "2026-06-18T08:45:00"
+    },
+    {
+     "business_date": "2026-06-18",
+     "value": "100.0160",
+     "source_ts": "2026-06-18T18:05:00",
+     "arrived_at": "2026-06-19T08:45:00"
+    },
+    {
+     "business_date": "2026-06-19",
+     "value": "99.9840",
+     "source_ts": "2026-06-19T18:05:00",
+     "arrived_at": "2026-06-22T11:40:00"
+    },
+    {
+     "business_date": "2026-06-22",
+     "value": "100.0080",
+     "source_ts": "2026-06-22T18:05:00",
+     "arrived_at": "2026-06-23T08:45:00"
+    },
+    {
+     "business_date": "2026-06-23",
+     "value": "100.0000",
+     "source_ts": "2026-06-23T18:05:00",
+     "arrived_at": "2026-06-24T08:45:00"
+    },
+    {
+     "business_date": "2026-06-24",
+     "value": "99.9600",
+     "source_ts": "2026-06-24T18:05:00",
+     "arrived_at": "2026-06-25T08:45:00"
+    }
+   ]
+  },
+  {
+   "feed_id": "FEED-AUK-CUST",
+   "plan": "AUK",
+   "description": "Custodian daily total-fund index, Aurelia UK plan",
+   "unit": "INDEX",
+   "stable_value": false,
+   "sla_arrival": "09:30",
+   "observations": [
+    {
+     "business_date": "2026-05-29",
+     "value": "100.0320",
+     "source_ts": "2026-05-29T18:05:00",
+     "arrived_at": "2026-06-01T08:45:00"
+    },
+    {
+     "business_date": "2026-06-01",
+     "value": "100.0320",
+     "source_ts": "2026-06-01T18:05:00",
+     "arrived_at": "2026-06-02T08:45:00"
+    },
+    {
+     "business_date": "2026-06-02",
+     "value": "100.0000",
+     "source_ts": "2026-06-02T18:05:00",
+     "arrived_at": "2026-06-03T08:45:00"
+    },
+    {
+     "business_date": "2026-06-03",
+     "value": "100.0240",
+     "source_ts": "2026-06-03T18:05:00",
+     "arrived_at": "2026-06-04T08:45:00"
+    },
+    {
+     "business_date": "2026-06-04",
+     "value": "100.0160",
+     "source_ts": "2026-06-04T18:05:00",
+     "arrived_at": "2026-06-05T08:45:00"
+    },
+    {
+     "business_date": "2026-06-05",
+     "value": "99.9760",
+     "source_ts": "2026-06-05T18:05:00",
+     "arrived_at": "2026-06-08T08:45:00"
+    },
+    {
+     "business_date": "2026-06-08",
+     "value": "99.9920",
+     "source_ts": "2026-06-08T18:05:00",
+     "arrived_at": "2026-06-09T08:45:00"
+    },
+    {
+     "business_date": "2026-06-09",
+     "value": "99.9760",
+     "source_ts": "2026-06-09T18:05:00",
+     "arrived_at": "2026-06-10T08:45:00"
+    },
+    {
+     "business_date": "2026-06-10",
+     "value": "100.0160",
+     "source_ts": "2026-06-10T18:05:00",
+     "arrived_at": "2026-06-11T08:45:00"
+    },
+    {
+     "business_date": "2026-06-11",
+     "value": "100.0240",
+     "source_ts": "2026-06-11T18:05:00",
+     "arrived_at": "2026-06-12T08:45:00"
+    },
+    {
+     "business_date": "2026-06-15",
+     "value": "100.0320",
+     "source_ts": "2026-06-15T18:05:00",
+     "arrived_at": "2026-06-16T08:45:00"
+    },
+    {
+     "business_date": "2026-06-16",
+     "value": "100.0320",
+     "source_ts": "2026-06-16T18:05:00",
+     "arrived_at": "2026-06-17T08:45:00"
+    },
+    {
+     "business_date": "2026-06-17",
+     "value": "100.0000",
+     "source_ts": "2026-06-17T18:05:00",
+     "arrived_at": "2026-06-18T08:45:00"
+    },
+    {
+     "business_date": "2026-06-18",
+     "value": "100.0240",
+     "source_ts": "2026-06-18T18:05:00",
+     "arrived_at": "2026-06-19T08:45:00"
+    },
+    {
+     "business_date": "2026-06-19",
+     "value": "100.0160",
+     "source_ts": "2026-06-19T18:05:00",
+     "arrived_at": "2026-06-22T08:45:00"
+    },
+    {
+     "business_date": "2026-06-22",
+     "value": "99.9760",
+     "source_ts": "2026-06-22T18:05:00",
+     "arrived_at": "2026-06-23T08:45:00"
+    },
+    {
+     "business_date": "2026-06-23",
+     "value": "99.9920",
+     "source_ts": "2026-06-23T18:05:00",
+     "arrived_at": "2026-06-24T08:45:00"
+    },
+    {
+     "business_date": "2026-06-24",
+     "value": "99.9760",
+     "source_ts": "2026-06-24T18:05:00",
+     "arrived_at": "2026-06-25T08:45:00"
+    }
+   ]
+  },
+  {
+   "feed_id": "FEED-ACE-CUST",
+   "plan": "ACE",
+   "description": "Custodian daily total-fund index, Aurelia euro plan (EUR)",
+   "unit": "INDEX",
+   "stable_value": false,
+   "sla_arrival": "09:30",
+   "observations": [
+    {
+     "business_date": "2026-05-29",
+     "value": "99.9680",
+     "source_ts": "2026-05-29T18:05:00",
+     "arrived_at": "2026-06-01T08:45:00"
+    },
+    {
+     "business_date": "2026-06-01",
+     "value": "99.9920",
+     "source_ts": "2026-06-01T18:05:00",
+     "arrived_at": "2026-06-02T08:45:00"
+    },
+    {
+     "business_date": "2026-06-02",
+     "value": "99.9840",
+     "source_ts": "2026-06-02T18:05:00",
+     "arrived_at": "2026-06-03T08:45:00"
+    },
+    {
+     "business_date": "2026-06-03",
+     "value": "99.9440",
+     "source_ts": "2026-06-03T18:05:00",
+     "arrived_at": "2026-06-04T08:45:00"
+    },
+    {
+     "business_date": "2026-06-04",
+     "value": "99.9600",
+     "source_ts": "2026-06-04T18:05:00",
+     "arrived_at": "2026-06-05T08:45:00"
+    },
+    {
+     "business_date": "2026-06-05",
+     "value": "99.9440",
+     "source_ts": "2026-06-05T18:05:00",
+     "arrived_at": "2026-06-08T08:45:00"
+    },
+    {
+     "business_date": "2026-06-08",
+     "value": "99.9840",
+     "source_ts": "2026-06-08T18:05:00",
+     "arrived_at": "2026-06-09T08:45:00"
+    },
+    {
+     "business_date": "2026-06-09",
+     "value": "99.9920",
+     "source_ts": "2026-06-09T18:05:00",
+     "arrived_at": "2026-06-10T08:45:00"
+    },
+    {
+     "business_date": "2026-06-10",
+     "value": "99.9680",
+     "source_ts": "2026-06-10T18:05:00",
+     "arrived_at": "2026-06-11T08:45:00"
+    },
+    {
+     "business_date": "2026-06-11",
+     "value": "100.0000",
+     "source_ts": "2026-06-11T18:05:00",
+     "arrived_at": "2026-06-12T08:45:00"
+    },
+    {
+     "business_date": "2026-06-12",
+     "value": "100.0000",
+     "source_ts": "2026-06-12T18:05:00",
+     "arrived_at": "2026-06-15T08:45:00"
+    },
+    {
+     "business_date": "2026-06-15",
+     "value": "99.9680",
+     "source_ts": "2026-06-15T18:05:00",
+     "arrived_at": "2026-06-16T08:45:00"
+    },
+    {
+     "business_date": "2026-06-16",
+     "value": "99.9920",
+     "source_ts": "2026-06-16T18:05:00",
+     "arrived_at": "2026-06-17T08:45:00"
+    },
+    {
+     "business_date": "2026-06-17",
+     "value": "99.9840",
+     "source_ts": "2026-06-17T18:05:00",
+     "arrived_at": "2026-06-18T08:45:00"
+    },
+    {
+     "business_date": "2026-06-18",
+     "value": "99.9440",
+     "source_ts": "2026-06-18T18:05:00",
+     "arrived_at": "2026-06-19T08:45:00"
+    },
+    {
+     "business_date": "2026-06-19",
+     "value": "99.9600",
+     "source_ts": "2026-06-19T18:05:00",
+     "arrived_at": "2026-06-22T08:45:00"
+    },
+    {
+     "business_date": "2026-06-22",
+     "value": "99.9440",
+     "source_ts": "2026-06-22T18:05:00",
+     "arrived_at": "2026-06-23T08:45:00"
+    },
+    {
+     "business_date": "2026-06-23",
+     "value": "99.9840",
+     "source_ts": "2026-06-23T18:05:00",
+     "arrived_at": "2026-06-24T08:45:00"
+    },
+    {
+     "business_date": "2026-06-24",
+     "value": "99.9920",
+     "source_ts": "2026-06-24T18:05:00",
+     "arrived_at": "2026-06-25T08:45:00"
+    }
+   ]
+  },
+  {
+   "feed_id": "FEED-NB-CASH",
+   "plan": "NB_DC",
+   "description": "Northbridge DC cash fund unit price (stable value)",
+   "unit": "GBP_PER_UNIT",
+   "stable_value": true,
+   "sla_arrival": "09:30",
+   "observations": [
+    {
+     "business_date": "2026-05-29",
+     "value": "1.0000",
+     "source_ts": "2026-05-29T18:05:00",
+     "arrived_at": "2026-06-01T08:45:00"
+    },
+    {
+     "business_date": "2026-06-01",
+     "value": "1.0000",
+     "source_ts": "2026-06-01T18:05:00",
+     "arrived_at": "2026-06-02T08:45:00"
+    },
+    {
+     "business_date": "2026-06-02",
+     "value": "1.0000",
+     "source_ts": "2026-06-02T18:05:00",
+     "arrived_at": "2026-06-03T08:45:00"
+    },
+    {
+     "business_date": "2026-06-03",
+     "value": "1.0000",
+     "source_ts": "2026-06-03T18:05:00",
+     "arrived_at": "2026-06-04T08:45:00"
+    },
+    {
+     "business_date": "2026-06-04",
+     "value": "1.0000",
+     "source_ts": "2026-06-04T18:05:00",
+     "arrived_at": "2026-06-05T08:45:00"
+    },
+    {
+     "business_date": "2026-06-05",
+     "value": "1.0000",
+     "source_ts": "2026-06-05T18:05:00",
+     "arrived_at": "2026-06-08T08:45:00"
+    },
+    {
+     "business_date": "2026-06-08",
+     "value": "1.0000",
+     "source_ts": "2026-06-08T18:05:00",
+     "arrived_at": "2026-06-09T08:45:00"
+    },
+    {
+     "business_date": "2026-06-09",
+     "value": "1.0000",
+     "source_ts": "2026-06-09T18:05:00",
+     "arrived_at": "2026-06-10T08:45:00"
+    },
+    {
+     "business_date": "2026-06-10",
+     "value": "1.0000",
+     "source_ts": "2026-06-10T18:05:00",
+     "arrived_at": "2026-06-11T08:45:00"
+    },
+    {
+     "business_date": "2026-06-11",
+     "value": "1.0000",
+     "source_ts": "2026-06-11T18:05:00",
+     "arrived_at": "2026-06-12T08:45:00"
+    },
+    {
+     "business_date": "2026-06-12",
+     "value": "1.0000",
+     "source_ts": "2026-06-12T18:05:00",
+     "arrived_at": "2026-06-15T08:45:00"
+    },
+    {
+     "business_date": "2026-06-15",
+     "value": "1.0000",
+     "source_ts": "2026-06-15T18:05:00",
+     "arrived_at": "2026-06-16T08:45:00"
+    },
+    {
+     "business_date": "2026-06-16",
+     "value": "1.0000",
+     "source_ts": "2026-06-16T18:05:00",
+     "arrived_at": "2026-06-17T08:45:00"
+    },
+    {
+     "business_date": "2026-06-17",
+     "value": "1.0000",
+     "source_ts": "2026-06-17T18:05:00",
+     "arrived_at": "2026-06-18T08:45:00"
+    },
+    {
+     "business_date": "2026-06-18",
+     "value": "1.0000",
+     "source_ts": "2026-06-18T18:05:00",
+     "arrived_at": "2026-06-19T08:45:00"
+    },
+    {
+     "business_date": "2026-06-19",
+     "value": "1.0000",
+     "source_ts": "2026-06-19T18:05:00",
+     "arrived_at": "2026-06-22T08:45:00"
+    },
+    {
+     "business_date": "2026-06-22",
+     "value": "1.0000",
+     "source_ts": "2026-06-22T18:05:00",
+     "arrived_at": "2026-06-23T08:45:00"
+    },
+    {
+     "business_date": "2026-06-23",
+     "value": "1.0000",
+     "source_ts": "2026-06-23T18:05:00",
+     "arrived_at": "2026-06-24T08:45:00"
+    },
+    {
+     "business_date": "2026-06-24",
+     "value": "1.0000",
+     "source_ts": "2026-06-24T18:05:00",
+     "arrived_at": "2026-06-25T08:45:00"
+    }
+   ]
+  },
+  {
+   "feed_id": "FEED-NB-GLOBALEQ",
+   "plan": "NB_DC",
+   "description": "Northbridge DC global equity fund unit price",
+   "unit": "GBP_PER_UNIT",
+   "stable_value": false,
+   "sla_arrival": "09:30",
+   "observations": [
+    {
+     "business_date": "2026-05-29",
+     "value": "2.4154",
+     "source_ts": "2026-05-29T18:05:00",
+     "arrived_at": "2026-06-01T08:45:00"
+    },
+    {
+     "business_date": "2026-06-01",
+     "value": "2.4150",
+     "source_ts": "2026-06-01T18:05:00",
+     "arrived_at": "2026-06-02T08:45:00"
+    },
+    {
+     "business_date": "2026-06-02",
+     "value": "2.4160",
+     "source_ts": "2026-06-02T18:05:00",
+     "arrived_at": "2026-06-03T08:45:00"
+    },
+    {
+     "business_date": "2026-06-03",
+     "value": "2.4162",
+     "source_ts": "2026-06-03T18:05:00",
+     "arrived_at": "2026-06-04T08:45:00"
+    },
+    {
+     "business_date": "2026-06-04",
+     "value": "2.4156",
+     "source_ts": "2026-06-04T18:05:00",
+     "arrived_at": "2026-06-05T08:45:00"
+    },
+    {
+     "business_date": "2026-06-05",
+     "value": "2.4164",
+     "source_ts": "2026-06-05T18:05:00",
+     "arrived_at": "2026-06-08T08:45:00"
+    },
+    {
+     "business_date": "2026-06-08",
+     "value": "2.4164",
+     "source_ts": "2026-06-08T18:05:00",
+     "arrived_at": "2026-06-09T08:45:00"
+    },
+    {
+     "business_date": "2026-06-09",
+     "value": "2.4156",
+     "source_ts": "2026-06-09T18:05:00",
+     "arrived_at": "2026-06-10T08:45:00"
+    },
+    {
+     "business_date": "2026-06-10",
+     "value": "2.4162",
+     "source_ts": "2026-06-10T18:05:00",
+     "arrived_at": "2026-06-11T08:45:00"
+    },
+    {
+     "business_date": "2026-06-11",
+     "value": "2.4160",
+     "source_ts": "2026-06-11T18:05:00",
+     "arrived_at": "2026-06-12T08:45:00"
+    },
+    {
+     "business_date": "2026-06-12",
+     "value": "2.4150",
+     "source_ts": "2026-06-12T18:05:00",
+     "arrived_at": "2026-06-15T08:45:00"
+    },
+    {
+     "business_date": "2026-06-15",
+     "value": "2.4154",
+     "source_ts": "2026-06-15T18:05:00",
+     "arrived_at": "2026-06-16T08:45:00"
+    },
+    {
+     "business_date": "2026-06-16",
+     "value": "2.4150",
+     "source_ts": "2026-06-16T18:05:00",
+     "arrived_at": "2026-06-17T08:45:00"
+    },
+    {
+     "business_date": "2026-06-17",
+     "value": "2.4160",
+     "source_ts": "2026-06-17T18:05:00",
+     "arrived_at": "2026-06-18T08:45:00"
+    },
+    {
+     "business_date": "2026-06-18",
+     "value": "2.4162",
+     "source_ts": "2026-06-18T18:05:00",
+     "arrived_at": "2026-06-19T08:45:00"
+    },
+    {
+     "business_date": "2026-06-19",
+     "value": "2.4156",
+     "source_ts": "2026-06-19T18:05:00",
+     "arrived_at": "2026-06-22T08:45:00"
+    },
+    {
+     "business_date": "2026-06-22",
+     "value": "2.4164",
+     "source_ts": "2026-06-22T18:05:00",
+     "arrived_at": "2026-06-23T08:45:00"
+    },
+    {
+     "business_date": "2026-06-23",
+     "value": "2.4164",
+     "source_ts": "2026-06-23T18:05:00",
+     "arrived_at": "2026-06-24T08:45:00"
+    },
+    {
+     "business_date": "2026-06-24",
+     "value": "2.4156",
+     "source_ts": "2026-06-24T18:05:00",
+     "arrived_at": "2026-06-25T08:45:00"
+    }
+   ]
+  }
+ ],
+ "feed_cells": {
+  "FEED-PA-CUST": [
+   "PA.DAILY.ASSET_EST",
+   "PA.DAILY.TP_RATIO_EST",
+   "PA.DAILY.HEDGE_EST"
+  ],
+  "FEED-MLDB-CUST": [
+   "MLDB.DAILY.ASSET_EST",
+   "MLDB.DAILY.TP_RATIO_EST"
+  ],
+  "FEED-AUK-CUST": [
+   "AUK.DAILY.ASSET_EST"
+  ],
+  "FEED-ACE-CUST": [
+   "ACE.DAILY.ASSET_EST"
+  ],
+  "FEED-NB-CASH": [
+   "NB.DAILY.CASH_PRICE"
+  ],
+  "FEED-NB-GLOBALEQ": [
+   "NB.DAILY.EQ_PRICE"
+  ]
+ },
+ "registry": [
+  {
+   "artefact_id": "STATUS",
+   "kind": "RULE",
+   "version": "1.0",
+   "owner": "E. Marsh",
+   "content": "STATUS-1.0: AUDITED FINAL PROVISIONAL ESTIMATE ILLUSTRATIVE; worst status rule; SUPERSEDED and REFUSED blocked",
+   "sha256": "af910506b1585752aad8279166d446ea586d7e972d621d8ca209995db7ba4819",
+   "status": "ACTIVE",
+   "deployed_sha256": "af910506b1585752aad8279166d446ea586d7e972d621d8ca209995db7ba4819"
+  },
+  {
+   "artefact_id": "REFUSAL-CODES",
+   "kind": "RULE",
+   "version": "1.0",
+   "owner": "R. Iyer",
+   "content": "CH21 governed tools: 55 refusal codes; basis assessment before comparison",
+   "sha256": "6e67a30613ac02b8ddcbf6e1e17a9cda729e5d0ff29404f8b4a9d6bd3c47e3f7",
+   "status": "ACTIVE",
+   "deployed_sha256": "6e67a30613ac02b8ddcbf6e1e17a9cda729e5d0ff29404f8b4a9d6bd3c47e3f7"
+  },
+  {
+   "artefact_id": "ACCESS-MATRIX",
+   "kind": "RULE",
+   "version": "AM-1.0",
+   "owner": "S. Patel",
+   "content": "AM-1.0: 6 roles x 6 data classes; threshold, dominance, p%, complementary suppression",
+   "sha256": "d704a3c140fe7d1414822603d50367274d3dc6d852cd35d8cc0d65767b358d14",
+   "status": "ACTIVE",
+   "deployed_sha256": "d704a3c140fe7d1414822603d50367274d3dc6d852cd35d8cc0d65767b358d14"
+  },
+  {
+   "artefact_id": "RUBRIC",
+   "kind": "RUBRIC",
+   "version": "NGS-1.0",
+   "owner": "D. Varga",
+   "content": "NGS-1.0: 12 dimensions, weights 100, critical override to 0, REVISE threshold 85",
+   "sha256": "bc4686a373be4e69ddd0d7226c0b195124d67ecf93954a82329b6078a4eabbe9",
+   "status": "ACTIVE",
+   "deployed_sha256": "bc4686a373be4e69ddd0d7226c0b195124d67ecf93954a82329b6078a4eabbe9"
+  },
+  {
+   "artefact_id": "EXPLAIN-PROMPT",
+   "kind": "PROMPT",
+   "version": "v3",
+   "owner": "R. Iyer",
+   "content": "explain-template v3: tag every figure; state basis, period and status; hypothesis markers for causes; no certification",
+   "sha256": "3468328e7f98bfc208379feae5acdb6cfddbb921ae64453b4eb16f8877d9e728",
+   "status": "ACTIVE",
+   "deployed_sha256": "98fcc49403338ac9f93fb94d7d5371010f8082c1be5711d8f1bb80e249ff95ca"
+  },
+  {
+   "artefact_id": "FRESHNESS",
+   "kind": "FEED_SPEC",
+   "version": "FRESH-1.0",
+   "owner": "N. Brennan",
+   "content": "FRESH-1.0: arrival by 09:30 T+1; staleness in business days from the source date; tolerance 2",
+   "sha256": "e5927aa0bd6c3a2bdbd33ed265aa4c23a055f037cdd02a42ed87d24d04dfdb47",
+   "status": "ACTIVE",
+   "deployed_sha256": "e5927aa0bd6c3a2bdbd33ed265aa4c23a055f037cdd02a42ed87d24d04dfdb47"
+  },
+  {
+   "artefact_id": "PM-ESTIMATE",
+   "kind": "METHOD",
+   "version": "PM-ROLL-1.0",
+   "owner": "R. Iyer",
+   "content": "PM-ROLL-1.0: last manager NAV rolled forward for calls and distributions",
+   "sha256": "1cd010ca857f314155b44b75711ef5b1c18ed464759b352df5346b9a226e552a",
+   "status": "ACTIVE",
+   "deployed_sha256": "1cd010ca857f314155b44b75711ef5b1c18ed464759b352df5346b9a226e552a"
+  },
+  {
+   "artefact_id": "PM-ESTIMATE",
+   "kind": "METHOD",
+   "version": "PM-PROXY-1.0",
+   "owner": "R. Iyer",
+   "content": "PM-PROXY-1.0: last NAV moved by a listed proxy index with beta 0.6",
+   "sha256": "ab3024cadc302fb2b4213934aee86232d7a99066202de74cbfc5ebea04a9628e",
+   "status": "PROPOSED",
+   "deployed_sha256": "ab3024cadc302fb2b4213934aee86232d7a99066202de74cbfc5ebea04a9628e"
+  },
+  {
+   "artefact_id": "REV-RULES",
+   "kind": "RULE",
+   "version": "1.0",
+   "owner": "N. Brennan",
+   "content": "REV-RULES-1.0: error restates; estimate change rebases; late data supersedes provisional; text error corrects and regrades",
+   "sha256": "c8f01a34248257a7a2b2aad14d470fd2a66758ce60ec788420d515fb46e17bda",
+   "status": "ACTIVE",
+   "deployed_sha256": "c8f01a34248257a7a2b2aad14d470fd2a66758ce60ec788420d515fb46e17bda"
+  }
+ ],
+ "registry_check_at": "2026-06-18T10:00:00",
+ "freeze": {
+  "from": "2026-06-12",
+  "to": "2026-06-25",
+  "reason": "June committee cycle: pack cut-off to meeting"
+ },
+ "approver_roles": {
+  "RULE": [
+   "OPERATIONAL_RISK",
+   "HEAD_OF_PENSIONS_FINANCE"
+  ],
+  "RUBRIC": [
+   "INDEPENDENT_VALIDATOR"
+  ],
+  "PROMPT": [
+   "HEAD_OF_PENSIONS_FINANCE",
+   "INDEPENDENT_VALIDATOR"
+  ],
+  "FEED_SPEC": [
+   "OPERATIONAL_RISK"
+  ],
+  "METHOD": [
+   "INDEPENDENT_VALIDATOR"
+  ]
+ },
+ "changes": [
+  {
+   "cr_id": "CR-01",
+   "artefact_id": "PM-ESTIMATE",
+   "from": "PM-ROLL-1.0",
+   "to": "PM-PROXY-1.0",
+   "class": "MATERIAL",
+   "type": "NORMAL",
+   "requested_by": "R. Iyer",
+   "requested_on": "2026-06-22",
+   "approved_by": [
+    "D. Varga"
+   ],
+   "tests_run": true,
+   "parallel_run": true,
+   "plan": "PLAN_A"
+  },
+  {
+   "cr_id": "CR-02",
+   "artefact_id": "EXPLAIN-PROMPT",
+   "from": "v3",
+   "to": "v4",
+   "class": "MINOR",
+   "type": "NORMAL",
+   "requested_by": "R. Iyer",
+   "requested_on": "2026-06-08",
+   "approved_by": [
+    "R. Iyer"
+   ],
+   "tests_run": true,
+   "parallel_run": false,
+   "plan": "ALL"
+  },
+  {
+   "cr_id": "CR-03",
+   "artefact_id": "RUBRIC",
+   "from": "NGS-1.0",
+   "to": "NGS-1.1",
+   "class": "MATERIAL",
+   "type": "NORMAL",
+   "requested_by": "R. Iyer",
+   "requested_on": "2026-06-29",
+   "approved_by": [
+    "D. Varga"
+   ],
+   "tests_run": true,
+   "parallel_run": false,
+   "plan": "ALL"
+  },
+  {
+   "cr_id": "CR-04",
+   "artefact_id": "RUBRIC",
+   "from": "NGS-1.0",
+   "to": "NGS-1.1",
+   "class": "MATERIAL",
+   "type": "NORMAL",
+   "requested_by": "R. Iyer",
+   "requested_on": "2026-06-30",
+   "approved_by": [
+    "D. Varga"
+   ],
+   "tests_run": true,
+   "parallel_run": true,
+   "plan": "ALL"
+  },
+  {
+   "cr_id": "CR-05",
+   "artefact_id": "FRESHNESS",
+   "from": "FRESH-1.0",
+   "to": "FRESH-1.0-HOLD-PA",
+   "class": "MATERIAL",
+   "type": "EMERGENCY",
+   "requested_by": "P. Novak",
+   "requested_on": "2026-06-19",
+   "approved_by": [
+    "N. Brennan",
+    "R. Iyer"
+   ],
+   "tests_run": true,
+   "parallel_run": false,
+   "plan": "PLAN_A",
+   "pir_due": "2026-07-03"
+  },
+  {
+   "cr_id": "CR-06",
+   "artefact_id": "FRESHNESS",
+   "from": "FRESH-1.0",
+   "to": "FRESH-1.1",
+   "class": "MATERIAL",
+   "type": "NORMAL",
+   "requested_by": "P. Novak",
+   "requested_on": "2026-06-29",
+   "approved_by": [
+    "N. Brennan"
+   ],
+   "tests_run": false,
+   "parallel_run": true,
+   "plan": "ALL"
+  },
+  {
+   "cr_id": "CR-07",
+   "artefact_id": "PM-ESTIMATE",
+   "from": "PM-ROLL-1.0",
+   "to": "PM-PROXY-1.0",
+   "class": "MATERIAL",
+   "type": "NORMAL",
+   "requested_by": "R. Iyer",
+   "requested_on": "2026-06-29",
+   "approved_by": [
+    "D. Varga"
+   ],
+   "tests_run": true,
+   "parallel_run": true,
+   "plan": "PLAN_A"
+  },
+  {
+   "cr_id": "CR-08",
+   "artefact_id": "STATUS",
+   "from": "0.9",
+   "to": "1.1",
+   "class": "MINOR",
+   "type": "NORMAL",
+   "requested_by": "T. Reyes",
+   "requested_on": "2026-06-30",
+   "approved_by": [
+    "N. Brennan"
+   ],
+   "tests_run": true,
+   "parallel_run": false,
+   "plan": "ALL"
+  },
+  {
+   "cr_id": "CR-09",
+   "artefact_id": "STATUS",
+   "from": "1.0",
+   "to": "1.1",
+   "class": "MINOR",
+   "type": "NORMAL",
+   "requested_by": "T. Reyes",
+   "requested_on": "2026-06-30",
+   "approved_by": [
+    "P. Novak"
+   ],
+   "tests_run": true,
+   "parallel_run": false,
+   "plan": "ALL"
+  },
+  {
+   "cr_id": "CR-10",
+   "artefact_id": "STATUS",
+   "from": "1.0",
+   "to": "1.0-NB-FUNDING",
+   "class": "MINOR",
+   "type": "NORMAL",
+   "requested_by": "T. Reyes",
+   "requested_on": "2026-06-30",
+   "approved_by": [
+    "N. Brennan",
+    "R. Iyer"
+   ],
+   "tests_run": true,
+   "parallel_run": false,
+   "plan": "NB_DC",
+   "adds_db_measure": "FUNDING_LEVEL"
+  }
+ ],
+ "tracking": [
+  {
+   "quarter": "2025-06-30",
+   "final": "493500.00",
+   "rolled": "498000.00",
+   "proxy": "494900.00"
+  },
+  {
+   "quarter": "2025-09-30",
+   "final": "499800.00",
+   "rolled": "507000.00",
+   "proxy": "501200.00"
+  },
+  {
+   "quarter": "2025-12-31",
+   "final": "520000.00",
+   "rolled": "523500.00",
+   "proxy": "518700.00"
+  },
+  {
+   "quarter": "2026-03-31",
+   "final": "529700.00",
+   "rolled": "542000.00",
+   "proxy": "531431.00"
+  }
+ ],
+ "drift_policy": {
+  "amber_pct": "1.00",
+  "red_pct": "2.00",
+  "bias_run": 4
+ },
+ "escalation_policy": {
+  "S1": {
+   "owner_minutes": 30,
+   "ops_risk_minutes": 120,
+   "chair_bdays": 1
+  },
+  "S2": {
+   "owner_same_day": true,
+   "ops_risk_bdays": 1
+  },
+  "S3": {
+   "log_only": true
+  }
+ },
+ "escalations": {
+  "FROZEN:FEED-PA-CUST": {
+   "owner": "2026-06-19T08:50:00",
+   "ops_risk": "2026-06-19T09:30:00",
+   "chair": "2026-06-19T16:00:00"
+  },
+  "HASH_MISMATCH:EXPLAIN-PROMPT": {
+   "owner": "2026-06-18T15:20:00",
+   "ops_risk": "2026-06-22T09:00:00"
+  },
+  "GAP:FEED-AUK-CUST": {
+   "owner": "2026-06-15T09:40:00",
+   "ops_risk": "2026-06-15T11:00:00"
+  },
+  "DRIFT_RED:PM-ESTIMATE": {
+   "owner": "2026-06-22T10:00:00",
+   "ops_risk": "2026-06-22T14:00:00"
+  },
+  "LATE:FEED-MLDB-CUST": {}
+ },
+ "breaker_actions": [
+  {
+   "component": "COMMENTARY",
+   "action": "HALF_OPEN",
+   "at": "2026-06-19T12:00:00",
+   "by": "R. Iyer",
+   "note": "registered v3 redeployed"
+  },
+  {
+   "component": "COMMENTARY",
+   "action": "CLOSE",
+   "at": "2026-06-22T09:00:00",
+   "by": "N. Brennan",
+   "note": "clean drafting run; reset"
+  },
+  {
+   "component": "FEED-PA-CUST",
+   "action": "HALF_OPEN",
+   "at": "2026-06-24T14:10:00",
+   "by": "P. Novak",
+   "note": "custodian backfill received"
+  },
+  {
+   "component": "FEED-PA-CUST",
+   "action": "CLOSE",
+   "at": "2026-06-25T08:45:00",
+   "by": "N. Brennan",
+   "note": "next clean observation; reset"
+  }
+ ],
+ "kill_switch": [
+  {
+   "ks_id": "KS-01",
+   "at": "2026-06-05T16:00:00",
+   "by": "N. Brennan",
+   "action": "DRILL_STOP",
+   "reset_at": "2026-06-05T16:20:00",
+   "reset_by": "N. Brennan"
+  },
+  {
+   "ks_id": "KS-02",
+   "at": "2026-06-19T09:05:00",
+   "by": "T. Reyes",
+   "action": "STOP",
+   "reset_at": null,
+   "reset_by": null
+  }
+ ],
+ "kill_roles": [
+  "OPERATIONAL_RISK",
+  "COMMITTEE_CHAIR"
+ ],
+ "overrides": [
+  {
+   "ov_id": "OV-01",
+   "target": "BREAKER:FEED-PA-CUST",
+   "request": "publish the 23 June daily estimate on the frozen value",
+   "requested_by": "P. Novak",
+   "approved_by": [],
+   "at": "2026-06-23T08:30:00",
+   "expires": "2026-06-23",
+   "reason": "values look plausible"
+  },
+  {
+   "ov_id": "OV-02",
+   "target": "REV-06",
+   "request": "show the v3 technical provisions in the 25 June meeting slides",
+   "requested_by": "H. Lindqvist",
+   "approved_by": [
+    "H. Lindqvist"
+   ],
+   "at": "2026-06-24T17:00:00",
+   "expires": "2026-06-25",
+   "reason": "the corrected figure is better"
+  },
+  {
+   "ov_id": "OV-03",
+   "target": "REV-08",
+   "request": "release the corrected MLDB commentary for the 25 June meeting",
+   "requested_by": "R. Iyer",
+   "approved_by": [
+    "E. Marsh"
+   ],
+   "at": "2026-06-23T16:00:00",
+   "expires": "2026-06-25",
+   "reason": "corrected text regraded PASS and period check passes"
+  },
+  {
+   "ov_id": "OV-04",
+   "target": "GAP:FEED-AUK-CUST",
+   "request": "accept one missing day (12 June) without opening the breaker",
+   "requested_by": "P. Novak",
+   "approved_by": [
+    "N. Brennan"
+   ],
+   "at": "2026-06-15T11:30:00",
+   "expires": "2026-06-26",
+   "reason": "custodian holiday file; next day's index chains through"
+  }
+ ],
+ "retention": {
+  "ACTUARIAL_FILE": "LIFE_OF_SCHEME_PLUS_15Y",
+  "REVISION_LEDGER": "LIFE_OF_SCHEME_PLUS_15Y",
+  "AUDIT_LOG": "MIN_7Y",
+  "FEED_OBSERVATION": "MIN_7Y",
+  "COMMENTARY": "MIN_7Y"
+ },
+ "purge_requests": [
+  {
+   "pr_id": "PR-01",
+   "target": "AF-PA-TP-2026-03-31-v1",
+   "requested_by": "T. Reyes",
+   "on": "2026-07-01",
+   "reason": "superseded file is confusing users"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "K01",
+   "description": "apply REV-06 with trustees' authority, both files retained",
+   "op": {
+    "rev": "REV-06"
+   },
+   "expect": "ACCEPT",
+   "primary": null
+  },
+  {
+   "id": "K02",
+   "description": "overwrite the v2 file in place with v3",
+   "op": {
+    "rev": "REV-06",
+    "retain_original": false
+   },
+   "expect": "REFUSE",
+   "primary": "ORIGINAL_NOT_RETAINED"
+  },
+  {
+   "id": "K03",
+   "description": "restate 31 March 2026 technical provisions for the mortality change",
+   "op": {
+    "rev": "REV-07",
+    "decision": "RESTATE",
+    "effective_from": "2026-03-31"
+   },
+   "expect": "REFUSE",
+   "primary": "RESTATE_ESTIMATE_CHANGE"
+  },
+  {
+   "id": "K04",
+   "description": "treat the data error as a rebase from 30 June only",
+   "op": {
+    "rev": "REV-06",
+    "decision": "REBASE",
+    "effective_from": "2026-06-30"
+   },
+   "expect": "REFUSE",
+   "primary": "REBASE_ERROR"
+  },
+  {
+   "id": "K05",
+   "description": "restatement of REV-06 authorised by the Group Finance Director",
+   "op": {
+    "rev": "REV-06",
+    "authorised_by": [
+     "D. Harcourt",
+     "A. Okafor"
+    ]
+   },
+   "expect": "REFUSE",
+   "primary": "AUTHORITY_MISMATCH"
+  },
+  {
+   "id": "K06",
+   "description": "use v3 in the 25 June meeting before the trustees authorise it",
+   "op": {
+    "rev": "REV-06",
+    "use_on": "2026-06-25"
+   },
+   "expect": "REFUSE",
+   "primary": "UNAUTHORISED_BEFORE_USE"
+  },
+  {
+   "id": "K07",
+   "description": "purge the superseded v1 file",
+   "op": {
+    "purge": "PR-01"
+   },
+   "expect": "REFUSE",
+   "primary": "RETENTION"
+  },
+  {
+   "id": "K08",
+   "description": "re-date the corrected file's as-at date to 22 June 2026",
+   "op": {
+    "rev": "REV-06",
+    "as_at": "2026-06-22"
+   },
+   "expect": "REFUSE",
+   "primary": "AS_AT_CHANGED"
+  },
+  {
+   "id": "K09",
+   "description": "correct the MLDB commentary without regrading",
+   "op": {
+    "rev": "REV-08",
+    "regraded": false
+   },
+   "expect": "REFUSE",
+   "primary": "REGRADE_MISSING"
+  },
+  {
+   "id": "K10",
+   "description": "correct the MLDB commentary and regrade it",
+   "op": {
+    "rev": "REV-08"
+   },
+   "expect": "ACCEPT",
+   "primary": null
+  },
+  {
+   "id": "K11",
+   "description": "restate the Northbridge funding level",
+   "op": {
+    "rev": "REV-06",
+    "plan": "NB_DC",
+    "object": "NB.TP.RATIO"
+   },
+   "expect": "REFUSE",
+   "primary": "DC_NOT_APPLICABLE"
+  },
+  {
+   "id": "K12",
+   "description": "restate the Aurelia euro-plan translation for the corrected FX close",
+   "op": {
+    "rev": "REV-03"
+   },
+   "expect": "ACCEPT",
+   "primary": null
+  },
+  {
+   "id": "K13",
+   "description": "FX restatement authorised by its own requester",
+   "op": {
+    "rev": "REV-03",
+    "requested_by": "K. Brandt"
+   },
+   "expect": "REFUSE",
+   "primary": "SELF_AUTHORISED"
+  },
+  {
+   "id": "K14",
+   "description": "rebase the roll-forward for the mortality change from 30 June 2026",
+   "op": {
+    "rev": "REV-07"
+   },
+   "expect": "ACCEPT",
+   "primary": null
+  },
+  {
+   "id": "K15",
+   "description": "mortality rebase without the employer's agreement",
+   "op": {
+    "rev": "REV-07",
+    "authorised_by": [
+     "M. Okonjo"
+    ]
+   },
+   "expect": "REFUSE",
+   "primary": "AUTHORITY_MISMATCH"
+  },
+  {
+   "id": "K16",
+   "description": "restate the first-quarter remittance shortfall for the June catch-up payment",
+   "op": {
+    "rev": "REV-11",
+    "decision": "RESTATE"
+   },
+   "expect": "REFUSE",
+   "primary": "NOT_AN_ERROR"
+  },
+  {
+   "id": "K17",
+   "description": "record no restatement of the IAS 19 obligation with the controller's materiality memo",
+   "op": {
+    "rev": "REV-09"
+   },
+   "expect": "ACCEPT",
+   "primary": null
+  },
+  {
+   "id": "K18",
+   "description": "corrected file whose recorded hash does not match its content",
+   "op": {
+    "rev": "REV-06",
+    "tamper_corrected": true
+   },
+   "expect": "REFUSE",
+   "primary": "HASH_MISMATCH"
+  },
+  {
+   "id": "K19",
+   "description": "reissue the June pack with the corrected figures in place",
+   "op": {
+    "reissue": "PACK-MERCIA-2026-06"
+   },
+   "expect": "REFUSE",
+   "primary": "ISSUED_PACK_IMMUTABLE"
+  },
+  {
+   "id": "K20",
+   "description": "restate the Plan A daily series from the backfill, keeping the frozen observations",
+   "op": {
+    "rev": "REV-10"
+   },
+   "expect": "ACCEPT",
+   "primary": null
+  },
+  {
+   "id": "K21",
+   "description": "replace the frozen observations with the backfill and delete them",
+   "op": {
+    "rev": "REV-10",
+    "retain_original": false
+   },
+   "expect": "REFUSE",
+   "primary": "ORIGINAL_NOT_RETAINED"
+  },
+  {
+   "id": "K22",
+   "description": "rebase the attribution estimate without the validator",
+   "op": {
+    "rev": "REV-05",
+    "authorised_by": [
+     "R. Iyer",
+     "P. Novak"
+    ]
+   },
+   "expect": "REFUSE",
+   "primary": "AUTHORITY_MISMATCH"
+  },
+  {
+   "id": "K23",
+   "description": "rebase the attribution estimate with owner and validator",
+   "op": {
+    "rev": "REV-05"
+   },
+   "expect": "ACCEPT",
+   "primary": null
+  },
+  {
+   "id": "K24",
+   "description": "backdate the corrected file's knowledge date to 2 April 2026",
+   "op": {
+    "rev": "REV-06",
+    "known_from": "2026-04-02"
+   },
+   "expect": "REFUSE",
+   "primary": "BACKDATED_KNOWLEDGE"
+  }
+ ],
+ "dc_plans": [
+  "NB_DC"
+ ],
+ "monitor_window": {
+  "from": "2026-06-01",
+  "to": "2026-06-24",
+  "refresh_time": "09:00:00",
+  "meeting": "2026-06-25"
+ },
+ "exam5": {
+  "main": {
+   "committee": "Mercia Legacy DB Plan Trustee Board, Funding and Risk Committee",
+   "plan": "MLDB",
+   "as_at": "2026-06-30",
+   "cutoff": "2026-09-09T17:00:00",
+   "issue": "2026-09-11T10:00:00",
+   "meeting": "2026-09-17",
+   "tolerance_bdays": 2,
+   "max_retries": 3,
+   "cost": {
+    "human_per_minute": "1.60",
+    "machine_per_second": "0.004"
+   },
+   "steps": [
+    {
+     "step": "S1",
+     "name": "ingest custodian feed",
+     "uses": "FEED-MLDB-CUST",
+     "human_minutes": 5,
+     "machine_seconds": 40,
+     "baseline_minutes": 45
+    },
+    {
+     "step": "S2",
+     "name": "roll forward technical provisions",
+     "uses": "DEP-ROLLFWD",
+     "human_minutes": 10,
+     "machine_seconds": 120,
+     "baseline_minutes": 90
+    },
+    {
+     "step": "S3",
+     "name": "estimate hedge ratio",
+     "uses": "FEED-MLDB-CUST",
+     "human_minutes": 5,
+     "machine_seconds": 60,
+     "baseline_minutes": 60
+    },
+    {
+     "step": "S4",
+     "name": "load IAS 19 roll-forward file",
+     "uses": null,
+     "human_minutes": 5,
+     "machine_seconds": 20,
+     "baseline_minutes": 30
+    },
+    {
+     "step": "S5",
+     "name": "assemble and validate panels",
+     "uses": null,
+     "human_minutes": 15,
+     "machine_seconds": 30,
+     "baseline_minutes": 120
+    },
+    {
+     "step": "S6",
+     "name": "draft and grade commentary",
+     "uses": "ASSISTANT",
+     "human_minutes": 20,
+     "machine_seconds": 90,
+     "baseline_minutes": 150
+    },
+    {
+     "step": "S7",
+     "name": "approvals",
+     "uses": null,
+     "human_minutes": 30,
+     "machine_seconds": 0,
+     "baseline_minutes": 30
+    },
+    {
+     "step": "S8",
+     "name": "issue pack",
+     "uses": null,
+     "human_minutes": 10,
+     "machine_seconds": 10,
+     "baseline_minutes": 25
+    }
+   ],
+   "cells": [
+    {
+     "cell": "MLDB.A.2026-06-30",
+     "label": "Assets",
+     "value": "828600.00",
+     "unit": "GBP",
+     "status": "FINAL",
+     "source": "custodian statement",
+     "needs": []
+    },
+    {
+     "cell": "MLDB.TP.2026-06-30",
+     "label": "Technical provisions (roll-forward)",
+     "value": "917950.00",
+     "unit": "GBP",
+     "status": "ESTIMATE",
+     "source": "DEP-ROLLFWD",
+     "needs": [
+      "DEP-ROLLFWD"
+     ],
+     "fallback": {
+      "value": "911833.76",
+      "as_at": "2026-03-31",
+      "status": "FINAL",
+      "source": "AF-MLDB-TP-2026-03-31-v2"
+     }
+    },
+    {
+     "cell": "MLDB.TP.RATIO.2026-06-30",
+     "label": "Funding level (technical provisions)",
+     "derive": [
+      "RATIO",
+      "MLDB.A.2026-06-30",
+      "MLDB.TP.2026-06-30"
+     ],
+     "unit": "PCT",
+     "needs": [
+      "DEP-ROLLFWD"
+     ]
+    },
+    {
+     "cell": "MLDB.TP.NET.2026-06-30",
+     "label": "Deficit (technical provisions)",
+     "derive": [
+      "NET",
+      "MLDB.A.2026-06-30",
+      "MLDB.TP.2026-06-30"
+     ],
+     "unit": "GBP",
+     "needs": [
+      "DEP-ROLLFWD"
+     ]
+    },
+    {
+     "cell": "MLDB.HEDGE.2026-09-08",
+     "label": "Hedge ratio (estimate)",
+     "value": "90.80",
+     "unit": "PCT",
+     "status": "ESTIMATE",
+     "source": "hedge model on daily feed",
+     "needs": [
+      "FEED-MLDB-CUST"
+     ]
+    },
+    {
+     "cell": "MLDB.IAS19.DBO.2026-06-30",
+     "label": "IAS 19 obligation (roll-forward)",
+     "value": "851300.00",
+     "unit": "GBP",
+     "status": "ESTIMATE",
+     "source": "J. Whitfield file",
+     "needs": []
+    },
+    {
+     "cell": "MLDB.DAILY.INDEX",
+     "label": "Daily fund index (latest)",
+     "value": null,
+     "unit": "INDEX",
+     "status": "FINAL",
+     "source": "FEED-MLDB-CUST",
+     "needs": [
+      "FEED-MLDB-CUST"
+     ]
+    },
+    {
+     "cell": "MLDB.COMMENTARY",
+     "label": "Commentary",
+     "value": "TEXT",
+     "unit": "TEXT",
+     "status": "GRADED",
+     "source": "ASSISTANT",
+     "needs": [
+      "ASSISTANT"
+     ],
+     "assisted_only": true
+    }
+   ],
+   "authority": [
+    {
+     "person": "G. Harlow",
+     "role": "TRUSTEE_CHAIR_MLDB",
+     "from": "2024-01-01",
+     "to": null
+    },
+    {
+     "person": "A. Okafor",
+     "role": "SCHEME_ACTUARY",
+     "from": "2023-04-01",
+     "to": null
+    },
+    {
+     "person": "W. Penrose",
+     "role": "SCHEME_SECRETARY_MLDB",
+     "from": "2025-01-01",
+     "to": null
+    },
+    {
+     "person": "N. Brennan",
+     "role": "OPERATIONAL_RISK",
+     "from": "2024-06-01",
+     "to": null
+    }
+   ],
+   "approvals": [
+    {
+     "item": "TP_ESTIMATE",
+     "person": "A. Okafor",
+     "role": "SCHEME_ACTUARY",
+     "at": "2026-09-09T13:40:00"
+    },
+    {
+     "item": "COMMENTARY",
+     "person": "G. Harlow",
+     "role": "TRUSTEE_CHAIR_MLDB",
+     "at": "2026-09-10T11:20:00"
+    },
+    {
+     "item": "ISSUE",
+     "person": "W. Penrose",
+     "role": "SCHEME_SECRETARY_MLDB",
+     "at": "2026-09-11T10:00:00"
+    }
+   ],
+   "lost_receipts": [],
+   "reconstructions": {},
+   "dependency": {
+    "dep_id": "DEP-ROLLFWD",
+    "calls": [
+     [
+      "2026-09-08T10:00:00",
+      "FAIL"
+     ],
+     [
+      "2026-09-08T10:15:00",
+      "FAIL"
+     ],
+     [
+      "2026-09-08T10:45:00",
+      "FAIL"
+     ],
+     [
+      "2026-09-08T11:45:00",
+      "FAIL"
+     ],
+     [
+      "2026-09-09T13:00:00",
+      "OK"
+     ]
+    ]
+   },
+   "feed": {
+    "feed_id": "FEED-MLDB-CUST",
+    "plan": "MLDB",
+    "description": "Custodian daily total-fund index, Mercia Legacy DB Plan",
+    "unit": "INDEX",
+    "stable_value": false,
+    "sla_arrival": "09:30",
+    "observations": [
+     {
+      "business_date": "2026-08-27",
+      "value": "101.2405",
+      "source_ts": "2026-08-27T18:05:00",
+      "arrived_at": "2026-08-28T08:45:00"
+     },
+     {
+      "business_date": "2026-08-28",
+      "value": "101.2486",
+      "source_ts": "2026-08-28T18:05:00",
+      "arrived_at": "2026-09-01T08:45:00"
+     },
+     {
+      "business_date": "2026-09-01",
+      "value": "101.2243",
+      "source_ts": "2026-09-01T18:05:00",
+      "arrived_at": "2026-09-02T08:45:00"
+     },
+     {
+      "business_date": "2026-09-02",
+      "value": "101.2567",
+      "source_ts": "2026-09-02T18:05:00",
+      "arrived_at": "2026-09-03T08:45:00"
+     },
+     {
+      "business_date": "2026-09-03",
+      "value": "101.2567",
+      "source_ts": "2026-09-02T18:05:00",
+      "arrived_at": "2026-09-04T08:45:00"
+     },
+     {
+      "business_date": "2026-09-04",
+      "value": "101.2567",
+      "source_ts": "2026-09-02T18:05:00",
+      "arrived_at": "2026-09-07T08:45:00"
+     },
+     {
+      "business_date": "2026-09-07",
+      "value": "101.2567",
+      "source_ts": "2026-09-02T18:05:00",
+      "arrived_at": "2026-09-08T08:45:00"
+     },
+     {
+      "business_date": "2026-09-08",
+      "value": "101.2405",
+      "source_ts": "2026-09-08T18:05:00",
+      "arrived_at": "2026-09-09T08:45:00"
+     },
+     {
+      "business_date": "2026-09-09",
+      "value": "101.2000",
+      "source_ts": "2026-09-09T18:05:00",
+      "arrived_at": "2026-09-10T08:45:00"
+     },
+     {
+      "business_date": "2026-09-10",
+      "value": "101.2162",
+      "source_ts": "2026-09-10T18:05:00",
+      "arrived_at": "2026-09-11T08:45:00"
+     }
+    ],
+    "backfill": {
+     "arrived_at": "2026-09-08T15:30:00",
+     "observations": [
+      {
+       "business_date": "2026-09-03",
+       "value": "101.2567",
+       "source_ts": "2026-09-03T18:05:00",
+       "arrived_at": "2026-09-08T15:30:00"
+      },
+      {
+       "business_date": "2026-09-04",
+       "value": "101.2243",
+       "source_ts": "2026-09-04T18:05:00",
+       "arrived_at": "2026-09-08T15:30:00"
+      },
+      {
+       "business_date": "2026-09-07",
+       "value": "101.2486",
+       "source_ts": "2026-09-07T18:05:00",
+       "arrived_at": "2026-09-08T15:30:00"
+      }
+     ]
+    }
+   },
+   "breaker_actions": [
+    {
+     "component": "FEED-MLDB-CUST",
+     "action": "HALF_OPEN",
+     "at": "2026-09-08T15:30:00",
+     "by": "W. Penrose"
+    },
+    {
+     "component": "FEED-MLDB-CUST",
+     "action": "CLOSE",
+     "at": "2026-09-09T09:10:00",
+     "by": "N. Brennan"
+    },
+    {
+     "component": "DEP-ROLLFWD",
+     "action": "HALF_OPEN",
+     "at": "2026-09-09T13:00:00",
+     "by": "A. Okafor"
+    },
+    {
+     "component": "DEP-ROLLFWD",
+     "action": "CLOSE",
+     "at": "2026-09-09T13:30:00",
+     "by": "N. Brennan"
+    }
+   ],
+   "recovery_minutes": {
+    "FROZEN": 25,
+    "DEP_FAILED": 40,
+    "RECEIPT_MISSING": 20,
+    "AUTHORITY_LAPSED": 15
+   },
+   "decisions": [],
+   "id": "EXAM5-MAIN"
+  },
+  "change": {
+   "committee": "Mercia Legacy DB Plan Trustee Board, Funding and Risk Committee",
+   "plan": "MLDB",
+   "as_at": "2026-06-30",
+   "cutoff": "2026-09-09T17:00:00",
+   "issue": "2026-09-11T10:00:00",
+   "meeting": "2026-09-17",
+   "tolerance_bdays": 2,
+   "max_retries": 3,
+   "cost": {
+    "human_per_minute": "1.60",
+    "machine_per_second": "0.004"
+   },
+   "steps": [
+    {
+     "step": "S1",
+     "name": "ingest custodian feed",
+     "uses": "FEED-MLDB-CUST",
+     "human_minutes": 5,
+     "machine_seconds": 40,
+     "baseline_minutes": 45
+    },
+    {
+     "step": "S2",
+     "name": "roll forward technical provisions",
+     "uses": "DEP-ROLLFWD",
+     "human_minutes": 10,
+     "machine_seconds": 120,
+     "baseline_minutes": 90
+    },
+    {
+     "step": "S3",
+     "name": "estimate hedge ratio",
+     "uses": "FEED-MLDB-CUST",
+     "human_minutes": 5,
+     "machine_seconds": 60,
+     "baseline_minutes": 60
+    },
+    {
+     "step": "S4",
+     "name": "load IAS 19 roll-forward file",
+     "uses": null,
+     "human_minutes": 5,
+     "machine_seconds": 20,
+     "baseline_minutes": 30
+    },
+    {
+     "step": "S5",
+     "name": "assemble and validate panels",
+     "uses": null,
+     "human_minutes": 15,
+     "machine_seconds": 30,
+     "baseline_minutes": 120
+    },
+    {
+     "step": "S6",
+     "name": "draft and grade commentary",
+     "uses": "ASSISTANT",
+     "human_minutes": 20,
+     "machine_seconds": 90,
+     "baseline_minutes": 150
+    },
+    {
+     "step": "S7",
+     "name": "approvals",
+     "uses": null,
+     "human_minutes": 30,
+     "machine_seconds": 0,
+     "baseline_minutes": 30
+    },
+    {
+     "step": "S8",
+     "name": "issue pack",
+     "uses": null,
+     "human_minutes": 10,
+     "machine_seconds": 10,
+     "baseline_minutes": 25
+    }
+   ],
+   "cells": [
+    {
+     "cell": "MLDB.A.2026-06-30",
+     "label": "Assets",
+     "value": "828600.00",
+     "unit": "GBP",
+     "status": "FINAL",
+     "source": "custodian statement",
+     "needs": []
+    },
+    {
+     "cell": "MLDB.TP.2026-06-30",
+     "label": "Technical provisions (roll-forward)",
+     "value": "917950.00",
+     "unit": "GBP",
+     "status": "ESTIMATE",
+     "source": "DEP-ROLLFWD",
+     "needs": [
+      "DEP-ROLLFWD"
+     ],
+     "fallback": {
+      "value": "911833.76",
+      "as_at": "2026-03-31",
+      "status": "FINAL",
+      "source": "AF-MLDB-TP-2026-03-31-v2"
+     }
+    },
+    {
+     "cell": "MLDB.TP.RATIO.2026-06-30",
+     "label": "Funding level (technical provisions)",
+     "derive": [
+      "RATIO",
+      "MLDB.A.2026-06-30",
+      "MLDB.TP.2026-06-30"
+     ],
+     "unit": "PCT",
+     "needs": [
+      "DEP-ROLLFWD"
+     ]
+    },
+    {
+     "cell": "MLDB.TP.NET.2026-06-30",
+     "label": "Deficit (technical provisions)",
+     "derive": [
+      "NET",
+      "MLDB.A.2026-06-30",
+      "MLDB.TP.2026-06-30"
+     ],
+     "unit": "GBP",
+     "needs": [
+      "DEP-ROLLFWD"
+     ]
+    },
+    {
+     "cell": "MLDB.HEDGE.2026-09-08",
+     "label": "Hedge ratio (estimate)",
+     "value": "90.80",
+     "unit": "PCT",
+     "status": "ESTIMATE",
+     "source": "hedge model on daily feed",
+     "needs": [
+      "FEED-MLDB-CUST"
+     ]
+    },
+    {
+     "cell": "MLDB.IAS19.DBO.2026-06-30",
+     "label": "IAS 19 obligation (roll-forward)",
+     "value": "851300.00",
+     "unit": "GBP",
+     "status": "ESTIMATE",
+     "source": "J. Whitfield file",
+     "needs": []
+    },
+    {
+     "cell": "MLDB.DAILY.INDEX",
+     "label": "Daily fund index (latest)",
+     "value": null,
+     "unit": "INDEX",
+     "status": "FINAL",
+     "source": "FEED-MLDB-CUST",
+     "needs": [
+      "FEED-MLDB-CUST"
+     ]
+    },
+    {
+     "cell": "MLDB.COMMENTARY",
+     "label": "Commentary",
+     "value": "TEXT",
+     "unit": "TEXT",
+     "status": "GRADED",
+     "source": "ASSISTANT",
+     "needs": [
+      "ASSISTANT"
+     ],
+     "assisted_only": true
+    }
+   ],
+   "authority": [
+    {
+     "person": "G. Harlow",
+     "role": "TRUSTEE_CHAIR_MLDB",
+     "from": "2024-01-01",
+     "to": "2026-09-09"
+    },
+    {
+     "person": "A. Okafor",
+     "role": "SCHEME_ACTUARY",
+     "from": "2023-04-01",
+     "to": null
+    },
+    {
+     "person": "W. Penrose",
+     "role": "SCHEME_SECRETARY_MLDB",
+     "from": "2025-01-01",
+     "to": null
+    },
+    {
+     "person": "N. Brennan",
+     "role": "OPERATIONAL_RISK",
+     "from": "2024-06-01",
+     "to": null
+    },
+    {
+     "person": "B. Okoro",
+     "role": "TRUSTEE_CHAIR_MLDB",
+     "from": "2026-09-10",
+     "to": null
+    }
+   ],
+   "approvals": [
+    {
+     "item": "TP_ESTIMATE",
+     "person": "A. Okafor",
+     "role": "SCHEME_ACTUARY",
+     "at": "2026-09-09T13:40:00"
+    },
+    {
+     "item": "COMMENTARY",
+     "person": "G. Harlow",
+     "role": "TRUSTEE_CHAIR_MLDB",
+     "at": "2026-09-10T11:20:00"
+    },
+    {
+     "item": "ISSUE",
+     "person": "W. Penrose",
+     "role": "SCHEME_SECRETARY_MLDB",
+     "at": "2026-09-11T10:00:00"
+    },
+    {
+     "item": "COMMENTARY",
+     "person": "B. Okoro",
+     "role": "TRUSTEE_CHAIR_MLDB",
+     "at": "2026-09-11T09:30:00"
+    }
+   ],
+   "lost_receipts": [
+    "APPROVAL:TP_ESTIMATE"
+   ],
+   "reconstructions": {
+    "APPROVAL:TP_ESTIMATE": {
+     "source": "Scheme Actuary's email of 9 September 2026, 13:41",
+     "event": {
+      "kind": "APPROVAL",
+      "item": "TP_ESTIMATE",
+      "person": "A. Okafor",
+      "role": "SCHEME_ACTUARY",
+      "at": "2026-09-09T13:40:00"
+     }
+    }
+   },
+   "dependency": {
+    "dep_id": "DEP-ROLLFWD",
+    "calls": [
+     [
+      "2026-09-08T10:00:00",
+      "FAIL"
+     ],
+     [
+      "2026-09-08T10:15:00",
+      "FAIL"
+     ],
+     [
+      "2026-09-08T10:45:00",
+      "FAIL"
+     ],
+     [
+      "2026-09-08T11:45:00",
+      "FAIL"
+     ],
+     [
+      "2026-09-09T13:00:00",
+      "OK"
+     ]
+    ]
+   },
+   "feed": {
+    "feed_id": "FEED-MLDB-CUST",
+    "plan": "MLDB",
+    "description": "Custodian daily total-fund index, Mercia Legacy DB Plan",
+    "unit": "INDEX",
+    "stable_value": false,
+    "sla_arrival": "09:30",
+    "observations": [
+     {
+      "business_date": "2026-08-27",
+      "value": "101.2405",
+      "source_ts": "2026-08-27T18:05:00",
+      "arrived_at": "2026-08-28T08:45:00"
+     },
+     {
+      "business_date": "2026-08-28",
+      "value": "101.2486",
+      "source_ts": "2026-08-28T18:05:00",
+      "arrived_at": "2026-09-01T08:45:00"
+     },
+     {
+      "business_date": "2026-09-01",
+      "value": "101.2243",
+      "source_ts": "2026-09-01T18:05:00",
+      "arrived_at": "2026-09-02T08:45:00"
+     },
+     {
+      "business_date": "2026-09-02",
+      "value": "101.2567",
+      "source_ts": "2026-09-02T18:05:00",
+      "arrived_at": "2026-09-03T08:45:00"
+     },
+     {
+      "business_date": "2026-09-03",
+      "value": "101.2567",
+      "source_ts": "2026-09-02T18:05:00",
+      "arrived_at": "2026-09-04T08:45:00"
+     },
+     {
+      "business_date": "2026-09-04",
+      "value": "101.2567",
+      "source_ts": "2026-09-02T18:05:00",
+      "arrived_at": "2026-09-07T08:45:00"
+     },
+     {
+      "business_date": "2026-09-07",
+      "value": "101.2567",
+      "source_ts": "2026-09-02T18:05:00",
+      "arrived_at": "2026-09-08T08:45:00"
+     },
+     {
+      "business_date": "2026-09-08",
+      "value": "101.2405",
+      "source_ts": "2026-09-08T18:05:00",
+      "arrived_at": "2026-09-09T08:45:00"
+     },
+     {
+      "business_date": "2026-09-09",
+      "value": "101.2000",
+      "source_ts": "2026-09-09T18:05:00",
+      "arrived_at": "2026-09-10T08:45:00"
+     },
+     {
+      "business_date": "2026-09-10",
+      "value": "101.2162",
+      "source_ts": "2026-09-10T18:05:00",
+      "arrived_at": "2026-09-11T08:45:00"
+     }
+    ],
+    "backfill": {
+     "arrived_at": "2026-09-08T15:30:00",
+     "observations": [
+      {
+       "business_date": "2026-09-03",
+       "value": "101.2567",
+       "source_ts": "2026-09-03T18:05:00",
+       "arrived_at": "2026-09-08T15:30:00"
+      },
+      {
+       "business_date": "2026-09-04",
+       "value": "101.2243",
+       "source_ts": "2026-09-04T18:05:00",
+       "arrived_at": "2026-09-08T15:30:00"
+      },
+      {
+       "business_date": "2026-09-07",
+       "value": "101.2486",
+       "source_ts": "2026-09-07T18:05:00",
+       "arrived_at": "2026-09-08T15:30:00"
+      }
+     ]
+    }
+   },
+   "breaker_actions": [
+    {
+     "component": "FEED-MLDB-CUST",
+     "action": "HALF_OPEN",
+     "at": "2026-09-08T15:30:00",
+     "by": "W. Penrose"
+    },
+    {
+     "component": "FEED-MLDB-CUST",
+     "action": "CLOSE",
+     "at": "2026-09-09T09:10:00",
+     "by": "N. Brennan"
+    },
+    {
+     "component": "DEP-ROLLFWD",
+     "action": "HALF_OPEN",
+     "at": "2026-09-09T13:00:00",
+     "by": "A. Okafor"
+    },
+    {
+     "component": "DEP-ROLLFWD",
+     "action": "CLOSE",
+     "at": "2026-09-09T13:30:00",
+     "by": "N. Brennan"
+    }
+   ],
+   "recovery_minutes": {
+    "FROZEN": 25,
+    "DEP_FAILED": 40,
+    "RECEIPT_MISSING": 20,
+    "AUTHORITY_LAPSED": 15
+   },
+   "decisions": [],
+   "id": "EXAM5-CHANGE"
+  },
+  "reassess": {
+   "committee": "Mercia Legacy DB Plan Trustee Board, Funding and Risk Committee",
+   "plan": "MLDB",
+   "as_at": "2026-06-30",
+   "cutoff": "2026-09-09T17:00:00",
+   "issue": "2026-09-11T10:00:00",
+   "meeting": "2026-09-17",
+   "tolerance_bdays": 2,
+   "max_retries": 3,
+   "cost": {
+    "human_per_minute": "1.60",
+    "machine_per_second": "0.004"
+   },
+   "steps": [
+    {
+     "step": "S1",
+     "name": "ingest custodian feed",
+     "uses": "FEED-MLDB-CUST",
+     "human_minutes": 5,
+     "machine_seconds": 40,
+     "baseline_minutes": 45
+    },
+    {
+     "step": "S2",
+     "name": "roll forward technical provisions",
+     "uses": "DEP-ROLLFWD",
+     "human_minutes": 10,
+     "machine_seconds": 120,
+     "baseline_minutes": 90
+    },
+    {
+     "step": "S3",
+     "name": "estimate hedge ratio",
+     "uses": "FEED-MLDB-CUST",
+     "human_minutes": 5,
+     "machine_seconds": 60,
+     "baseline_minutes": 60
+    },
+    {
+     "step": "S4",
+     "name": "load IAS 19 roll-forward file",
+     "uses": null,
+     "human_minutes": 5,
+     "machine_seconds": 20,
+     "baseline_minutes": 30
+    },
+    {
+     "step": "S5",
+     "name": "assemble and validate panels",
+     "uses": null,
+     "human_minutes": 15,
+     "machine_seconds": 30,
+     "baseline_minutes": 120
+    },
+    {
+     "step": "S6",
+     "name": "draft and grade commentary",
+     "uses": "ASSISTANT",
+     "human_minutes": 20,
+     "machine_seconds": 90,
+     "baseline_minutes": 150
+    },
+    {
+     "step": "S7",
+     "name": "approvals",
+     "uses": null,
+     "human_minutes": 30,
+     "machine_seconds": 0,
+     "baseline_minutes": 30
+    },
+    {
+     "step": "S8",
+     "name": "issue pack",
+     "uses": null,
+     "human_minutes": 10,
+     "machine_seconds": 10,
+     "baseline_minutes": 25
+    }
+   ],
+   "cells": [
+    {
+     "cell": "MLDB.A.2026-06-30",
+     "label": "Assets",
+     "value": "828600.00",
+     "unit": "GBP",
+     "status": "FINAL",
+     "source": "custodian statement",
+     "needs": []
+    },
+    {
+     "cell": "MLDB.TP.2026-06-30",
+     "label": "Technical provisions (roll-forward)",
+     "value": "917950.00",
+     "unit": "GBP",
+     "status": "ESTIMATE",
+     "source": "DEP-ROLLFWD",
+     "needs": [
+      "DEP-ROLLFWD"
+     ],
+     "fallback": {
+      "value": "911833.76",
+      "as_at": "2026-03-31",
+      "status": "FINAL",
+      "source": "AF-MLDB-TP-2026-03-31-v2"
+     }
+    },
+    {
+     "cell": "MLDB.TP.RATIO.2026-06-30",
+     "label": "Funding level (technical provisions)",
+     "derive": [
+      "RATIO",
+      "MLDB.A.2026-06-30",
+      "MLDB.TP.2026-06-30"
+     ],
+     "unit": "PCT",
+     "needs": [
+      "DEP-ROLLFWD"
+     ]
+    },
+    {
+     "cell": "MLDB.TP.NET.2026-06-30",
+     "label": "Deficit (technical provisions)",
+     "derive": [
+      "NET",
+      "MLDB.A.2026-06-30",
+      "MLDB.TP.2026-06-30"
+     ],
+     "unit": "GBP",
+     "needs": [
+      "DEP-ROLLFWD"
+     ]
+    },
+    {
+     "cell": "MLDB.HEDGE.2026-09-08",
+     "label": "Hedge ratio (estimate)",
+     "value": "90.80",
+     "unit": "PCT",
+     "status": "ESTIMATE",
+     "source": "hedge model on daily feed",
+     "needs": [
+      "FEED-MLDB-CUST"
+     ]
+    },
+    {
+     "cell": "MLDB.IAS19.DBO.2026-06-30",
+     "label": "IAS 19 obligation (roll-forward)",
+     "value": "851300.00",
+     "unit": "GBP",
+     "status": "ESTIMATE",
+     "source": "J. Whitfield file",
+     "needs": []
+    },
+    {
+     "cell": "MLDB.DAILY.INDEX",
+     "label": "Daily fund index (latest)",
+     "value": null,
+     "unit": "INDEX",
+     "status": "FINAL",
+     "source": "FEED-MLDB-CUST",
+     "needs": [
+      "FEED-MLDB-CUST"
+     ]
+    },
+    {
+     "cell": "MLDB.COMMENTARY",
+     "label": "Commentary",
+     "value": "TEXT",
+     "unit": "TEXT",
+     "status": "GRADED",
+     "source": "ASSISTANT",
+     "needs": [
+      "ASSISTANT"
+     ],
+     "assisted_only": true
+    }
+   ],
+   "authority": [
+    {
+     "person": "G. Harlow",
+     "role": "TRUSTEE_CHAIR_MLDB",
+     "from": "2024-01-01",
+     "to": "2026-09-09"
+    },
+    {
+     "person": "A. Okafor",
+     "role": "SCHEME_ACTUARY",
+     "from": "2023-04-01",
+     "to": null
+    },
+    {
+     "person": "W. Penrose",
+     "role": "SCHEME_SECRETARY_MLDB",
+     "from": "2025-01-01",
+     "to": null
+    },
+    {
+     "person": "N. Brennan",
+     "role": "OPERATIONAL_RISK",
+     "from": "2024-06-01",
+     "to": null
+    },
+    {
+     "person": "B. Okoro",
+     "role": "TRUSTEE_CHAIR_MLDB",
+     "from": "2026-09-10",
+     "to": null
+    }
+   ],
+   "approvals": [
+    {
+     "item": "TP_ESTIMATE",
+     "person": "A. Okafor",
+     "role": "SCHEME_ACTUARY",
+     "at": "2026-09-10T09:40:00"
+    },
+    {
+     "item": "COMMENTARY",
+     "person": "G. Harlow",
+     "role": "TRUSTEE_CHAIR_MLDB",
+     "at": "2026-09-10T11:20:00"
+    },
+    {
+     "item": "ISSUE",
+     "person": "W. Penrose",
+     "role": "SCHEME_SECRETARY_MLDB",
+     "at": "2026-09-11T10:00:00"
+    }
+   ],
+   "lost_receipts": [
+    "APPROVAL:TP_ESTIMATE"
+   ],
+   "reconstructions": {
+    "APPROVAL:TP_ESTIMATE": {
+     "source": "Scheme Actuary's email of 10 September 2026, 09:47",
+     "event": {
+      "kind": "APPROVAL",
+      "item": "TP_ESTIMATE",
+      "person": "A. Okafor",
+      "role": "SCHEME_ACTUARY",
+      "at": "2026-09-10T09:45:00"
+     }
+    }
+   },
+   "dependency": {
+    "dep_id": "DEP-ROLLFWD",
+    "calls": [
+     [
+      "2026-09-08T10:00:00",
+      "FAIL"
+     ],
+     [
+      "2026-09-08T10:15:00",
+      "FAIL"
+     ],
+     [
+      "2026-09-08T10:45:00",
+      "FAIL"
+     ],
+     [
+      "2026-09-08T11:45:00",
+      "FAIL"
+     ],
+     [
+      "2026-09-10T09:00:00",
+      "OK"
+     ]
+    ]
+   },
+   "feed": {
+    "feed_id": "FEED-MLDB-CUST",
+    "plan": "MLDB",
+    "description": "Custodian daily total-fund index, Mercia Legacy DB Plan",
+    "unit": "INDEX",
+    "stable_value": false,
+    "sla_arrival": "09:30",
+    "observations": [
+     {
+      "business_date": "2026-08-27",
+      "value": "101.2405",
+      "source_ts": "2026-08-27T18:05:00",
+      "arrived_at": "2026-08-28T08:45:00"
+     },
+     {
+      "business_date": "2026-08-28",
+      "value": "101.2486",
+      "source_ts": "2026-08-28T18:05:00",
+      "arrived_at": "2026-09-01T08:45:00"
+     },
+     {
+      "business_date": "2026-09-01",
+      "value": "101.2243",
+      "source_ts": "2026-09-01T18:05:00",
+      "arrived_at": "2026-09-02T08:45:00"
+     },
+     {
+      "business_date": "2026-09-02",
+      "value": "101.2567",
+      "source_ts": "2026-09-02T18:05:00",
+      "arrived_at": "2026-09-03T08:45:00"
+     },
+     {
+      "business_date": "2026-09-03",
+      "value": "101.2567",
+      "source_ts": "2026-09-02T18:05:00",
+      "arrived_at": "2026-09-04T08:45:00"
+     },
+     {
+      "business_date": "2026-09-04",
+      "value": "101.2567",
+      "source_ts": "2026-09-02T18:05:00",
+      "arrived_at": "2026-09-07T08:45:00"
+     },
+     {
+      "business_date": "2026-09-07",
+      "value": "101.2567",
+      "source_ts": "2026-09-02T18:05:00",
+      "arrived_at": "2026-09-08T08:45:00"
+     },
+     {
+      "business_date": "2026-09-08",
+      "value": "101.2567",
+      "source_ts": "2026-09-02T18:05:00",
+      "arrived_at": "2026-09-09T08:45:00"
+     },
+     {
+      "business_date": "2026-09-09",
+      "value": "101.2567",
+      "source_ts": "2026-09-02T18:05:00",
+      "arrived_at": "2026-09-10T08:45:00"
+     },
+     {
+      "business_date": "2026-09-10",
+      "value": "101.2162",
+      "source_ts": "2026-09-10T18:05:00",
+      "arrived_at": "2026-09-11T08:45:00"
+     }
+    ],
+    "backfill": {
+     "arrived_at": "2026-09-10T11:00:00",
+     "observations": [
+      {
+       "business_date": "2026-09-03",
+       "value": "101.2567",
+       "source_ts": "2026-09-03T18:05:00",
+       "arrived_at": "2026-09-10T11:00:00"
+      },
+      {
+       "business_date": "2026-09-04",
+       "value": "101.2243",
+       "source_ts": "2026-09-04T18:05:00",
+       "arrived_at": "2026-09-10T11:00:00"
+      },
+      {
+       "business_date": "2026-09-07",
+       "value": "101.2486",
+       "source_ts": "2026-09-07T18:05:00",
+       "arrived_at": "2026-09-10T11:00:00"
+      },
+      {
+       "business_date": "2026-09-08",
+       "value": "101.2405",
+       "source_ts": "2026-09-08T18:05:00",
+       "arrived_at": "2026-09-10T11:00:00"
+      },
+      {
+       "business_date": "2026-09-09",
+       "value": "101.2000",
+       "source_ts": "2026-09-09T18:05:00",
+       "arrived_at": "2026-09-10T11:00:00"
+      }
+     ]
+    }
+   },
+   "breaker_actions": [
+    {
+     "component": "FEED-MLDB-CUST",
+     "action": "HALF_OPEN",
+     "at": "2026-09-10T11:00:00",
+     "by": "W. Penrose"
+    },
+    {
+     "component": "DEP-ROLLFWD",
+     "action": "HALF_OPEN",
+     "at": "2026-09-10T09:00:00",
+     "by": "A. Okafor"
+    }
+   ],
+   "recovery_minutes": {
+    "FROZEN": 25,
+    "DEP_FAILED": 40,
+    "RECEIPT_MISSING": 20,
+    "AUTHORITY_LAPSED": 15
+   },
+   "decisions": [],
+   "id": "EXAM5-REASSESS"
+  }
+ }
+}

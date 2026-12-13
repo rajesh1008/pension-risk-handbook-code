@@ -1,0 +1,149 @@
+[
+ {
+  "id": "UK_RECOVERY_PLAN",
+  "home": "UK",
+  "description": "recovery plan to remove a technical-provisions shortfall, period and contributions agreed between trustees and employer",
+  "actors": [
+   "UK_TRUSTEES",
+   "UK_EMPLOYER"
+  ],
+  "source": "Pensions Act 2004 ss226, 229",
+  "analogues": {
+   "EU": {
+    "status": "MAPPED",
+    "actors": [
+     "EU_IORP_BOARD",
+     "EU_COMPETENT_AUTHORITY"
+    ],
+    "note": "IORP II Art. 14(2): the IORP adopts a concrete and realisable recovery plan, made available to members and/or approved by the competent authority; the employer's agreement is not the trigger"
+   },
+   "US": {
+    "status": "NONE",
+    "note": "no agreed recovery plan: the plan sponsor owes a statutory minimum required contribution (IRC s430) set by formula"
+   },
+   "DE": {
+    "status": "NONE",
+    "note": "a direct promise has no plan assets to recover; the employer pays benefits and PSVaG insures them"
+   }
+  }
+ },
+ {
+  "id": "US_SHORTFALL_AMORTISATION_15Y",
+  "home": "US",
+  "description": "level amortisation of a funding shortfall over 15 plan years at segment rates",
+  "actors": [
+   "US_PLAN_SPONSOR",
+   "US_ENROLLED_ACTUARY"
+  ],
+  "source": "IRC s430(c)",
+  "analogues": {
+   "UK": {
+    "status": "NONE",
+    "note": "the recovery plan's length is agreed by trustees and employer (s226, s229); no statutory term"
+   },
+   "EU": {
+    "status": "NONE",
+    "note": "home-state rule"
+   }
+  }
+ },
+ {
+  "id": "US_436_LUMP_SUM_RESTRICTION",
+  "home": "US",
+  "description": "restriction of accelerated distributions where the AFTAP is below 80% (prohibition below 60%)",
+  "actors": [
+   "US_PLAN_ADMINISTRATOR",
+   "US_ENROLLED_ACTUARY"
+  ],
+  "source": "IRC s436(d)",
+  "analogues": {
+   "UK": {
+    "status": "NONE",
+    "note": "no funding-level trigger restricts lump sums; transfer values follow separate rules not modelled here"
+   }
+  }
+ },
+ {
+  "id": "UK_TP_ASSUMPTION_SETTING",
+  "home": "UK",
+  "description": "trustees choose prudent methods and assumptions for technical provisions after actuarial advice, with employer agreement",
+  "actors": [
+   "UK_TRUSTEES",
+   "UK_EMPLOYER",
+   "UK_SCHEME_ACTUARY"
+  ],
+  "source": "Pensions Act 2004 ss222, 229(1)(a)",
+  "analogues": {
+   "US": {
+    "status": "NONE",
+    "note": "the interest rates and mortality for the funding target are prescribed by statute and regulation"
+   },
+   "EU": {
+    "status": "MAPPED",
+    "actors": [
+     "EU_IORP_BOARD",
+     "EU_ACTUARIAL_FUNCTION"
+    ],
+    "note": "IORP II Art. 13: prudent methods and maximum interest rates under home-state rules, certified by the actuary or actuarial function"
+   }
+  }
+ },
+ {
+  "id": "IFRS_IAS19_DISCOUNT_RATE",
+  "home": "UK",
+  "description": "sponsor selects the discount rate from high-quality corporate bond yields at the reporting date",
+  "actors": [
+   "UK_SPONSOR_DIRECTORS"
+  ],
+  "source": "IAS 19 para 83",
+  "analogues": {
+   "US": {
+    "status": "MAPPED",
+    "actors": [
+     "US_SPONSOR_MANAGEMENT"
+    ],
+    "note": "ASC 715 settlement-rate selection by sponsor management; same actor type, different standard"
+   },
+   "EU": {
+    "status": "MAPPED",
+    "actors": [
+     "UK_SPONSOR_DIRECTORS"
+    ],
+    "note": "the group applies IAS 19 to ACE in its consolidated accounts"
+   }
+  }
+ },
+ {
+  "id": "ASOP51_RISK_DISCLOSURE",
+  "home": "US",
+  "description": "identify and assess risks that may reasonably be anticipated to significantly affect the plan's future financial condition; disclose maturity measures",
+  "actors": [
+   "US_ENROLLED_ACTUARY"
+  ],
+  "source": "ASOP No. 51 ss3.2-3.5",
+  "analogues": {
+   "UK": {
+    "status": "PRACTICE_ONLY",
+    "actors": [
+     "UK_SCHEME_ACTUARY"
+    ],
+    "note": "a US professional standard; the UK Scheme Actuary is bound by the FRC's TAS, not by ASOP 51; the content may be adopted as practice"
+   }
+  }
+ },
+ {
+  "id": "DE_16_ADJUSTMENT_REVIEW",
+  "home": "DE",
+  "description": "employer reviews current pensions every three years at its equitable discretion",
+  "actors": [
+   "DE_EMPLOYER"
+  ],
+  "source": "BetrAVG s16(1)",
+  "analogues": {
+   "UK": {
+    "status": "NONE",
+    "note": "increases follow the scheme rules and statutory indexation; no employer discretion review of this kind"
+   }
+  }
+ }
+]

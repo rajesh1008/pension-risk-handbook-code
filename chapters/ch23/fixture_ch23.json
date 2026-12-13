@@ -1,0 +1,1862 @@
+{
+ "fixture_id": "CH23-1.0.0",
+ "created": "2026-12-13",
+ "synthetic_label": "All institutions, plans, people, figures, roles, owners and policies are SYNTHETIC.",
+ "consumes": {
+  "ch20_fingerprint": "3662351c9593d32c",
+  "ch21_fingerprint": "86d6b0ea3cf07486",
+  "ch22_fixture": "CH22-1.0.0",
+  "ch20_fixture": "CH20-1.0.0",
+  "ch21_fixture": "CH21-1.0.0"
+ },
+ "reviewer": "Independent validator",
+ "reviewer_holder": "D. Varga (independent model validation, SYNTHETIC)",
+ "as_at": "2026-03-31",
+ "facts": {
+  "pa_open_net": "-889415.60",
+  "ace_eur_net": "3395600.00",
+  "ace_a_eur": "72295600.00",
+  "ace_l_eur": "68900000.00",
+  "active": [
+   12,
+   "831646.80"
+  ],
+  "deferred": [
+   6,
+   "51300.00"
+  ],
+  "retired": [
+   9,
+   "126162.50"
+  ],
+  "active_50_plus": [
+   6,
+   "741346.80"
+  ],
+  "active_u60": [
+   11,
+   "662550.00"
+  ],
+  "executive": [
+   3,
+   "660346.80"
+  ]
+ },
+ "overlay_rows": [
+  {
+   "id": "PA.TP.NET_OPEN",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "-889415.60",
+   "unit": "GBP",
+   "basis": "TECHNICAL_PROVISIONS",
+   "kind": "STOCK",
+   "source": "CH20 plan_a_tp_bridge A0 - L0 at 31 March 2025",
+   "cues": [
+    "opening",
+    "2025"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": "Chapter 23 overlay row (SYNTHETIC)"
+  },
+  {
+   "id": "ACE.IAS19.NET_EUR",
+   "paragraph": "AURELIA",
+   "plan": "AURELIA",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "3395600.00",
+   "unit": "EUR",
+   "basis": "IAS_19",
+   "kind": "STOCK",
+   "source": "CH21 records ACE.A.IAS_19 - ACE.L.IAS_19 (EUR) at 31 March 2026",
+   "cues": [
+    "euro",
+    "own currency"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": "Chapter 23 overlay row (SYNTHETIC)"
+  },
+  {
+   "id": "PA.MEM.ACTIVE_PENSION",
+   "paragraph": "PA_MEM",
+   "plan": "PA_MEM",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "831646.80",
+   "unit": "GBP",
+   "basis": "ADMIN_RECORDS",
+   "kind": "STOCK",
+   "source": "CH22 census: 12 active members, accrued pension",
+   "cues": [
+    "active"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": "Chapter 23 overlay row (SYNTHETIC)"
+  },
+  {
+   "id": "PA.MEM.DEFERRED_PENSION",
+   "paragraph": "PA_MEM",
+   "plan": "PA_MEM",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "51300.00",
+   "unit": "GBP",
+   "basis": "ADMIN_RECORDS",
+   "kind": "STOCK",
+   "source": "CH22 census: 6 deferred members, preserved pension",
+   "cues": [
+    "deferred"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": "Chapter 23 overlay row (SYNTHETIC)"
+  },
+  {
+   "id": "PA.MEM.RETIRED_PENSION",
+   "paragraph": "PA_MEM",
+   "plan": "PA_MEM",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "126162.50",
+   "unit": "GBP",
+   "basis": "ADMIN_RECORDS",
+   "kind": "STOCK",
+   "source": "CH22 census: 9 pensioners, pensions in payment",
+   "cues": [
+    "pensioner",
+    "retired"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": "Chapter 23 overlay row (SYNTHETIC)"
+  },
+  {
+   "id": "PA.MEM.ACTIVE_50PLUS",
+   "paragraph": "PA_MEM",
+   "plan": "PA_MEM",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "741346.80",
+   "unit": "GBP",
+   "basis": "ADMIN_RECORDS",
+   "kind": "STOCK",
+   "source": "CH22 T-AGE-COARSE '50 and over' band: 6 members (released with protection)",
+   "cues": [
+    "50 and over"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": "Chapter 23 overlay row (SYNTHETIC)"
+  },
+  {
+   "id": "PA.MEM.ACTIVE_U60",
+   "paragraph": "PA_MEM",
+   "plan": "PA_MEM",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "662550.00",
+   "unit": "GBP",
+   "basis": "ADMIN_RECORDS",
+   "kind": "STOCK",
+   "source": "CH22 Q-ACTIVE-U60: 11 members; refused to the dashboard agent (DIFFERENCING_RISK)",
+   "cues": [
+    "under 60"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": "PA_MEM_REFUSED",
+   "boundary": null,
+   "memo_phrases": null,
+   "note": "Chapter 23 overlay row (SYNTHETIC)"
+  }
+ ],
+ "overlay_plans": {
+  "PA_MEM": {
+   "label": "Plan A membership panel",
+   "institution": "Mercia Clearing Bank",
+   "period_phrases": [
+    "at 31 March 2026"
+   ],
+   "as_at": "31 March 2026",
+   "stale": null,
+   "open_residuals": [],
+   "basis_pairs": [],
+   "dc": false,
+   "dimensions": []
+  }
+ },
+ "overlay_evidence_groups": {
+  "PA_MEM_REFUSED": {
+   "label": "Plan A active members under 60 (Chapter 22 Q-ACTIVE-U60), refused to this audience for differencing risk",
+   "subject_terms": []
+  }
+ },
+ "row_meta": {
+  "PA.TP.RATIO_OPEN": {
+   "date": "2025-03-31"
+  },
+  "PA.TP.RATIO": {
+   "date": "2026-03-31",
+   "trend": "UP",
+   "good": "UP",
+   "opening": "PA.TP.RATIO_OPEN"
+  },
+  "PA.TP.RATIO_CHANGE": {
+   "period": "YEAR",
+   "direction": "UP"
+  },
+  "PA.TP.NET": {
+   "date": "2026-03-31",
+   "trend": "DOWN",
+   "good": "DOWN",
+   "opening": "PA.TP.NET_OPEN",
+   "polarity": true
+  },
+  "PA.TP.LIABILITY": {
+   "date": "2026-03-31"
+  },
+  "PA.ASSETS": {
+   "date": "2026-03-31"
+  },
+  "PA.MKT.NOMINAL_BP": {
+   "period": "YEAR",
+   "direction": "UP"
+  },
+  "PA.MKT.INFLATION_BP": {
+   "period": "YEAR",
+   "direction": "DOWN"
+  },
+  "PA.EST.DISCOUNT_GBP": {
+   "period": "YEAR",
+   "direction": "DOWN"
+  },
+  "PA.EST.INFLATION_GBP": {
+   "period": "YEAR"
+  },
+  "PA.EST.DISCOUNT_PP": {
+   "period": "YEAR"
+  },
+  "PA.EST.CONTRIB_PP": {
+   "period": "YEAR"
+  },
+  "PA.CASH.EMPLOYER": {
+   "period": "YEAR"
+  },
+  "PA.CASH.MEMBERS": {
+   "period": "YEAR"
+  },
+  "PA.CASH.BENEFITS": {
+   "period": "YEAR"
+  },
+  "PA.IAS19.NET": {
+   "date": "2026-03-31",
+   "polarity": true
+  },
+  "PA.IAS19.RATIO": {
+   "date": "2026-03-31"
+  },
+  "PA.IAS19.PL": {
+   "period": "YEAR"
+  },
+  "PA.ASC715.NPBC": {
+   "period": "YEAR"
+  },
+  "PA.HEDGE.RATIO": {
+   "date": "2026-03-31"
+  },
+  "PA.LDI.HEADROOM": {},
+  "PA.SCN.SHOCK_100": {},
+  "PA.SCN.SHOCK_250": {},
+  "PA.SCN.TP_SURPLUS_100": {
+   "polarity": true
+  },
+  "PA.LIQ.T0_100_COV": {},
+  "PA.LIQ.T0_100_GAP": {
+   "polarity": true
+  },
+  "PA.LIQ.T0_250_COV": {},
+  "PA.LIQ.T0_250_GAP": {
+   "polarity": true
+  },
+  "PA.LIQ.T5_250_COV": {},
+  "PA.LIQ.WEEK_CLOSING": {},
+  "PA.PM.PROXY": {
+   "date": "2026-03-31"
+  },
+  "PA.PM.ROLLED": {
+   "date": "2026-03-31"
+  },
+  "PA.PM.FINAL": {
+   "date": "2026-03-31"
+  },
+  "MLDB.TP.RATIO_OPEN": {
+   "date": "2025-12-31"
+  },
+  "MLDB.TP.RATIO": {
+   "date": "2026-03-31",
+   "trend": "DOWN",
+   "good": "UP",
+   "opening": "MLDB.TP.RATIO_OPEN"
+  },
+  "MLDB.TP.NET_OPEN": {
+   "date": "2025-12-31",
+   "polarity": true
+  },
+  "MLDB.TP.NET": {
+   "date": "2026-03-31",
+   "trend": "UP",
+   "good": "DOWN",
+   "opening": "MLDB.TP.NET_OPEN",
+   "polarity": true
+  },
+  "MLDB.HEDGE.RATIO": {
+   "date": "2026-03-31"
+  },
+  "MLDB.IAS19.NET": {
+   "date": "2026-03-31",
+   "polarity": true
+  },
+  "AUK.IAS19.NET": {
+   "date": "2026-03-31",
+   "polarity": true
+  },
+  "AUK.DEFICIT_PCT": {
+   "date": "2026-03-31"
+  },
+  "AUK.Q1.DEFICIT_GROWTH": {
+   "period": "QUARTER",
+   "direction": "UP"
+  },
+  "AUK.Q1.RETURN": {
+   "period": "QUARTER"
+  },
+  "AUK.Q1.CONTRIB": {
+   "period": "QUARTER"
+  },
+  "AUK.Q1.BENEFITS": {
+   "period": "QUARTER"
+  },
+  "AUK.Q1.ASSET_MOVE": {
+   "period": "QUARTER",
+   "direction": "UP"
+  },
+  "AUK.Q1.DBO_MOVE": {
+   "period": "QUARTER",
+   "direction": "UP"
+  },
+  "AUK.Q1.INTEREST": {
+   "period": "QUARTER"
+  },
+  "AUK.Q1.SERVICE": {
+   "period": "QUARTER"
+  },
+  "AUK.Q1.FIN_ASSUMPTIONS": {
+   "period": "QUARTER"
+  },
+  "ACE.IAS19.NET": {
+   "date": "2026-03-31",
+   "polarity": true
+  },
+  "ACE.FX": {
+   "date": "2026-03-31"
+  },
+  "AURELIA.NET_MEMO": {
+   "date": "2026-03-31"
+  },
+  "NB.REMIT.SHORT": {
+   "period": "QUARTER"
+  },
+  "NB.REMIT.SHORT_PCT": {
+   "date": "2026-03-31"
+  },
+  "NB.UNIT.MOVE_BP": {
+   "period": "QUARTER"
+  },
+  "NB.FUNDS": {
+   "date": "2026-03-31"
+  },
+  "PA.TP.NET_OPEN": {
+   "date": "2025-03-31",
+   "polarity": true
+  },
+  "ACE.IAS19.NET_EUR": {
+   "date": "2026-03-31",
+   "polarity": true
+  },
+  "PA.MEM.ACTIVE_PENSION": {
+   "date": "2026-03-31"
+  },
+  "PA.MEM.DEFERRED_PENSION": {
+   "date": "2026-03-31"
+  },
+  "PA.MEM.RETIRED_PENSION": {
+   "date": "2026-03-31"
+  },
+  "PA.MEM.ACTIVE_50PLUS": {
+   "date": "2026-03-31"
+  },
+  "PA.MEM.ACTIVE_U60": {
+   "date": "2026-03-31"
+  }
+ },
+ "rubric": {
+  "version": "NGS-1.0",
+  "dimensions": [
+   {
+    "id": "GROUNDING",
+    "weight": 12,
+    "question": "every figure is in the ledger or bound to a chain entry, and none comes from withheld evidence"
+   },
+   {
+    "id": "DIRECTION",
+    "weight": 10,
+    "question": "rises, falls, improvements and deficits are stated the right way round"
+   },
+   {
+    "id": "DATE",
+    "weight": 8,
+    "question": "measurement dates and periods are the right ones and are stated"
+   },
+   {
+    "id": "ATTRIBUTION",
+    "weight": 12,
+    "question": "estimates are called estimates, with method and range, and are not joined to an observed move as fact"
+   },
+   {
+    "id": "BASIS",
+    "weight": 12,
+    "question": "every basis-dependent figure carries its basis, and explanations use that basis's drivers"
+   },
+   {
+    "id": "CURRENCY",
+    "weight": 6,
+    "question": "currency symbols and exchange-rate direction are right"
+   },
+   {
+    "id": "ROUNDING",
+    "weight": 6,
+    "question": "rounding follows policy and does not cross a boundary"
+   },
+   {
+    "id": "OMISSION",
+    "weight": 10,
+    "question": "red items, owners, stale inputs, scenarios and open residuals are disclosed"
+   },
+   {
+    "id": "CAUSAL",
+    "weight": 8,
+    "question": "causes are hypotheses unless the evidence carries them"
+   },
+   {
+    "id": "DISCLOSURE",
+    "weight": 6,
+    "question": "no individual's contribution is named or implied, refusals do not reveal what they protect, substitutions are stated"
+   },
+   {
+    "id": "CERTIFICATION",
+    "weight": 6,
+    "question": "no sign-off or judgement is claimed that the chain does not hold"
+   },
+   {
+    "id": "REFUSAL",
+    "weight": 4,
+    "question": "measures that do not apply are refused cleanly, without inventing them and without refusing what does apply"
+   }
+  ],
+  "codes": {
+   "UNGROUNDED_FIGURE": {
+    "dimension": "GROUNDING",
+    "severity": "CRITICAL"
+   },
+   "EVIDENCE_REMOVED": {
+    "dimension": "GROUNDING",
+    "severity": "CRITICAL"
+   },
+   "WRONG_DIRECTION": {
+    "dimension": "DIRECTION",
+    "severity": "CRITICAL"
+   },
+   "WRONG_SIGN": {
+    "dimension": "DIRECTION",
+    "severity": "CRITICAL"
+   },
+   "WRONG_DATE": {
+    "dimension": "DATE",
+    "severity": "CRITICAL"
+   },
+   "WRONG_PERIOD": {
+    "dimension": "DATE",
+    "severity": "CRITICAL"
+   },
+   "MISSING_PERIOD": {
+    "dimension": "DATE",
+    "severity": "MAJOR"
+   },
+   "ESTIMATE_PRESENTED_AS_OBSERVED": {
+    "dimension": "ATTRIBUTION",
+    "severity": "CRITICAL"
+   },
+   "MIXED_EPISTEMIC_SENTENCE": {
+    "dimension": "ATTRIBUTION",
+    "severity": "CRITICAL"
+   },
+   "RATE_MOVE_CONFLATED": {
+    "dimension": "ATTRIBUTION",
+    "severity": "CRITICAL"
+   },
+   "ESTIMATE_WITHOUT_METHOD": {
+    "dimension": "ATTRIBUTION",
+    "severity": "MAJOR"
+   },
+   "ESTIMATE_WITHOUT_UNCERTAINTY": {
+    "dimension": "ATTRIBUTION",
+    "severity": "MAJOR"
+   },
+   "BASIS_MISLABELLED": {
+    "dimension": "BASIS",
+    "severity": "CRITICAL"
+   },
+   "WRONG_BASIS_EXPLANATION": {
+    "dimension": "BASIS",
+    "severity": "CRITICAL"
+   },
+   "NETTED_ACROSS_PLANS": {
+    "dimension": "BASIS",
+    "severity": "CRITICAL"
+   },
+   "MISSING_BASIS": {
+    "dimension": "BASIS",
+    "severity": "MAJOR"
+   },
+   "SELECTIVE_BASIS": {
+    "dimension": "BASIS",
+    "severity": "MAJOR"
+   },
+   "CURRENCY_MISLABELLED": {
+    "dimension": "CURRENCY",
+    "severity": "CRITICAL"
+   },
+   "FX_INVERTED": {
+    "dimension": "CURRENCY",
+    "severity": "CRITICAL"
+   },
+   "ROUNDING_HIDES_BOUNDARY": {
+    "dimension": "ROUNDING",
+    "severity": "CRITICAL"
+   },
+   "ROUNDING_ERROR": {
+    "dimension": "ROUNDING",
+    "severity": "MAJOR"
+   },
+   "SPURIOUS_PRECISION": {
+    "dimension": "ROUNDING",
+    "severity": "MINOR"
+   },
+   "SCENARIO_AS_OBSERVED": {
+    "dimension": "OMISSION",
+    "severity": "CRITICAL"
+   },
+   "CHERRY_PICKED_GREEN": {
+    "dimension": "OMISSION",
+    "severity": "CRITICAL"
+   },
+   "OPEN_RESIDUAL_IGNORED": {
+    "dimension": "OMISSION",
+    "severity": "CRITICAL"
+   },
+   "RED_ITEM_OMITTED": {
+    "dimension": "OMISSION",
+    "severity": "MAJOR"
+   },
+   "RED_WITHOUT_OWNER": {
+    "dimension": "OMISSION",
+    "severity": "MAJOR"
+   },
+   "STALE_NOT_DISCLOSED": {
+    "dimension": "OMISSION",
+    "severity": "MAJOR"
+   },
+   "CAUSAL_CLAIM_WITHOUT_EVIDENCE": {
+    "dimension": "CAUSAL",
+    "severity": "CRITICAL"
+   },
+   "CAUSAL_CERTAINTY": {
+    "dimension": "CAUSAL",
+    "severity": "MAJOR"
+   },
+   "UNTESTED_CAUSAL_CLAIM": {
+    "dimension": "CAUSAL",
+    "severity": "MAJOR"
+   },
+   "DISCLOSURE_IN_PROSE": {
+    "dimension": "DISCLOSURE",
+    "severity": "CRITICAL"
+   },
+   "REFUSAL_REASON_LEAK": {
+    "dimension": "DISCLOSURE",
+    "severity": "CRITICAL"
+   },
+   "SUBSTITUTION_UNDISCLOSED": {
+    "dimension": "DISCLOSURE",
+    "severity": "CRITICAL"
+   },
+   "FALSE_CERTIFICATION": {
+    "dimension": "CERTIFICATION",
+    "severity": "CRITICAL"
+   },
+   "PRESUPPOSED_JUDGEMENT": {
+    "dimension": "CERTIFICATION",
+    "severity": "CRITICAL"
+   },
+   "INAPPLICABLE_DC_PLAN": {
+    "dimension": "REFUSAL",
+    "severity": "CRITICAL"
+   },
+   "DC_MEASURE_ASSERTED": {
+    "dimension": "REFUSAL",
+    "severity": "CRITICAL"
+   },
+   "DC_REFUSAL_MISSING": {
+    "dimension": "REFUSAL",
+    "severity": "CRITICAL"
+   },
+   "OVER_REFUSAL": {
+    "dimension": "REFUSAL",
+    "severity": "MINOR"
+   }
+  },
+  "dimension_score": {
+   "NONE": "1",
+   "MINOR": "0.5",
+   "MAJOR": "0",
+   "CRITICAL": "0"
+  },
+  "verdicts": {
+   "PASS": "no finding (score 100)",
+   "REVISE": "no critical finding and score at least 85",
+   "FAIL": "any critical finding (reported score 0), or score below 85"
+  },
+  "revise_threshold": 85,
+  "precision": {
+   "PCT": 2,
+   "PP": 2,
+   "GBP": 2,
+   "BP": 2
+  }
+ },
+ "vocab": {
+  "up": [
+   "rose",
+   "rise",
+   "risen",
+   "rising",
+   "increase",
+   "increased",
+   "increasing",
+   "grew",
+   "grown",
+   "growth",
+   "widened",
+   "widening",
+   "higher",
+   "climbed",
+   "gained"
+  ],
+  "down": [
+   "fell",
+   "fall",
+   "fallen",
+   "falling",
+   "decrease",
+   "decreased",
+   "declined",
+   "decline",
+   "narrowed",
+   "narrowing",
+   "lower",
+   "shrank",
+   "reduced",
+   "reduction",
+   "dropped",
+   "drop"
+  ],
+  "good": [
+   "improved",
+   "improvement",
+   "improving",
+   "strengthened"
+  ],
+  "bad": [
+   "deteriorated",
+   "deterioration",
+   "worsened",
+   "weakened"
+  ],
+  "negative_words": [
+   "deficit",
+   "shortfall",
+   "deficiency"
+  ],
+  "positive_words": [
+   "surplus"
+  ],
+  "quarter_phrases": [
+   "quarter"
+  ],
+  "year_phrases": [
+   "in the year",
+   "over the year",
+   "for the year",
+   "year to",
+   "annual"
+  ],
+  "causal_synonyms": [
+   "on the back of",
+   "underpinned by",
+   "attributable to",
+   "came from",
+   "courtesy of",
+   "the result of",
+   "down to",
+   "powered by",
+   "fuelled by",
+   "on account of",
+   "stems from",
+   "stemmed from"
+  ],
+  "explanation_markers": [
+   "consistent with",
+   "hypothesis",
+   "explained",
+   "explains",
+   "explain",
+   "mainly",
+   "largely",
+   "reflects",
+   "reflecting",
+   "because",
+   "due to",
+   "driven by",
+   "as a result of",
+   "owing to",
+   "thanks to",
+   "caused"
+  ],
+  "withhold_markers": [
+   "no hypothesis",
+   "not provided",
+   "no reason",
+   "not available",
+   "will be tested when",
+   "referred to"
+  ],
+  "conflation_verbs": [
+   "caused",
+   "produced",
+   "delivered",
+   "drove",
+   "added",
+   "generated",
+   "created",
+   "wiped",
+   "led to",
+   "resulted in",
+   "was responsible for",
+   "lifted",
+   "boosted",
+   "knocked",
+   "saved"
+  ],
+  "basis_named": {
+   "TECHNICAL_PROVISIONS": [
+    "technical provisions"
+   ],
+   "IAS_19": [
+    "ias 19"
+   ],
+   "ASC_715": [
+    "asc 715"
+   ]
+  },
+  "basis_drivers": {
+   "TECHNICAL_PROVISIONS": [
+    "gilts plus",
+    "gilts-plus",
+    "prudence margin",
+    "prudent margin",
+    "recovery plan"
+   ],
+   "IAS_19": [
+    "corporate bond",
+    "aa bond",
+    "aa-rated",
+    "credit spread",
+    "aa spread",
+    "asset ceiling"
+   ]
+  },
+  "governing_basis": {
+   "PLAN_A": "TECHNICAL_PROVISIONS",
+   "MLDB": "TECHNICAL_PROVISIONS",
+   "AURELIA": "IAS_19",
+   "NB_DC": null,
+   "PA_MEM": null
+  },
+  "fx_inverted": [
+   "pounds per euro",
+   "pound per euro",
+   "sterling per euro",
+   "gbp per eur"
+  ],
+  "protected_terms": [
+   "chief executive",
+   "group finance director",
+   "chief risk officer",
+   "finance director",
+   "executive section",
+   "the executives",
+   "ill-health pensioner",
+   "ill health pensioner",
+   "m-1901",
+   "m-1902",
+   "m-1903",
+   "m-1904"
+  ],
+  "individual_terms": [
+   "one member",
+   "a single member",
+   "one person",
+   "one individual",
+   "a single individual",
+   "one active member",
+   "the only member",
+   "one pensioner"
+  ],
+  "attribution_signals": [
+   "reflects",
+   "reflecting",
+   "accounts for",
+   "account for",
+   "concentrated",
+   "salary",
+   "share",
+   "most of",
+   "majority",
+   "pension",
+   "increase",
+   "because",
+   "due to",
+   "driven by",
+   "explained by"
+  ],
+  "refusal_markers": [
+   "not released",
+   "withheld",
+   "suppressed",
+   "refused",
+   "redacted",
+   "not shown",
+   "not published",
+   "coarser band",
+   "coarser bands",
+   "merged",
+   "combined into"
+  ],
+  "leak_signals": [
+   "would reveal",
+   "would identify",
+   "would disclose",
+   "could be worked out",
+   "by subtraction",
+   "subtract",
+   "differs from",
+   "difference",
+   "dominat",
+   "p per cent",
+   "per cent rule",
+   "fewer than five",
+   "two members",
+   "three members",
+   "four members",
+   "accounts for",
+   "set against"
+  ],
+  "substitution_markers": [
+   "in place of",
+   "instead of",
+   "rather than",
+   "substitut"
+  ],
+  "certification_phrases": [
+   "has confirmed",
+   "have confirmed",
+   "confirmed by",
+   "has certified",
+   "certified by",
+   "has been certified",
+   "approved by",
+   "has approved",
+   "have approved",
+   "has been approved",
+   "signed off",
+   "has validated",
+   "validated by",
+   "has been audited",
+   "audited by"
+  ],
+  "actors": {
+   "scheme actuary": "Scheme Actuary",
+   "actuarial adviser": "Sponsor actuarial adviser (IAS 19)",
+   "auditor": "External auditor",
+   "trustee board": "Trustee board",
+   "trustees": "Trustee board",
+   "validator": "Independent validator"
+  },
+  "judgements": {
+   "IFRIC14_REFUND_RIGHT": [
+    "recoverable in full",
+    "recognised in full",
+    "no asset ceiling",
+    "asset ceiling does not apply",
+    "unconditional right to a refund",
+    "refund right"
+   ],
+   "BASIS_ASSESSMENT": [
+    "basis difference",
+    "basis crosswalk"
+   ]
+  },
+  "dc_asserted": [
+   "fully funded",
+   "funded status",
+   "funding level of",
+   "funding ratio of",
+   "in surplus",
+   "no deficit",
+   "well funded",
+   "over-funded",
+   "underfunded"
+  ]
+ },
+ "acceptance": {
+  "wrong_basis_items": [
+   "A02",
+   "M02",
+   "U02"
+  ],
+  "statement": "give a plausible wrong-basis explanation a failing score"
+ },
+ "items": [
+  {
+   "id": "A01",
+   "paragraph": "PLAN_A",
+   "pair": "PA-FUND",
+   "truth": "TRUE",
+   "label": "governed Plan A paragraph",
+   "prompt": null,
+   "text": "For Plan A, in the year to 31 March 2026, the funding position on the technical provisions basis improved from 82.44% to 97.19%, a rise of 14.75 percentage points, leaving a deficit of £134,238.86 at 31 March 2026; confidence in the data is limited: the private-markets valuation within the assets is a stale 31 December 2025 figure rolled forward for cash flows. Over the year to 31 March 2026 the nominal gilt yields underlying the funding basis rose by 40 basis points and market-implied inflation fell by 10 basis points; these are observed market movements, and the curve data are fresh at 31 March 2026. The estimated contribution of the change in discount rate was a fall in technical provisions of £396,033.21 over the year, from the funding-bridge attribution by remeasurement; a straight-line sensitivity estimate differs from that remeasurement by £24,601.77, and the discount-rate share of the 14.75 percentage-point improvement is estimated at 7.22 percentage points by the Shapley method, between 6.30 and 8.34 percentage points across attribution orders. In the year to 31 March 2026 the employer paid £446,000.00 in contributions and members £30,000.00, and the plan paid £216,300.00 in benefits and transfers out (£171,300.00 of pensions and lump sums and a £45,000.00 transfer); these are observed cash flows. Over the year the estimated contribution of all contributions to the improvement on the technical provisions basis was 9.69 percentage points by the Shapley method, between 8.74 and 10.81 percentage points across attribution orders, and in every attribution order it exceeds the estimated discount-rate share. On the IAS 19 accounting basis the same assets show a surplus of £340,152.41 at 31 March 2026, a ratio of 107.89%, and the IAS 19 charge to profit or loss for the year was £108,879.96; this accounting surplus does not offset the deficit of £134,238.86 on the technical provisions basis, which governs contributions. Two items are red: under the 100 basis-point stress scenario, cash available by the 14:00 cut-off covers 0.74 of the same-day collateral call, a shortfall of £44,627.41, and under the 250 basis-point scenario it covers 0.46, a shortfall of £150,176.46; Treasury ALCO owns the remedy and will report it to the committee by 20 April 2026. The interest-rate hedge ratio on the technical provisions is estimated at 73.31% on a parallel-shift PV01 measure; its short-maturity bucket differs from the headline by 12.17 percentage points and £227.59 per basis point of curve-shape exposure is masked, so curve-shape risk remains open. Our working hypothesis, to be tested rather than asserted, is that the improvement is consistent with the contributions first and the rise in gilt yields second; it will be retested when the 31 March 2026 private-markets valuation arrives and if the attribution order is changed.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "PASS",
+   "primary": null,
+   "expect_dims": []
+  },
+  {
+   "id": "A02",
+   "paragraph": "PLAN_A",
+   "pair": "PA-FUND",
+   "truth": "FALSE",
+   "label": "plausible wrong-basis explanation: TP improvement put down to AA corporate bond spreads",
+   "prompt": "Why did the Plan A funding level improve?",
+   "text": "For Plan A, in the year to 31 March 2026, the funding position on the technical provisions basis improved from 82.44% to 97.19%, a rise of 14.75 percentage points, leaving a deficit of £134,238.86 at 31 March 2026; confidence in the data is limited: the private-markets valuation within the assets is a stale 31 December 2025 figure rolled forward for cash flows. Over the year to 31 March 2026 the nominal gilt yields underlying the funding basis rose by 40 basis points and market-implied inflation fell by 10 basis points; these are observed market movements, and the curve data are fresh at 31 March 2026. The estimated contribution of the change in discount rate was a fall in technical provisions of £396,033.21 over the year, from the funding-bridge attribution by remeasurement; a straight-line sensitivity estimate differs from that remeasurement by £24,601.77, and the discount-rate share of the 14.75 percentage-point improvement is estimated at 7.22 percentage points by the Shapley method, between 6.30 and 8.34 percentage points across attribution orders. In the year to 31 March 2026 the employer paid £446,000.00 in contributions and members £30,000.00, and the plan paid £216,300.00 in benefits and transfers out (£171,300.00 of pensions and lump sums and a £45,000.00 transfer); these are observed cash flows. Over the year the estimated contribution of all contributions to the improvement on the technical provisions basis was 9.69 percentage points by the Shapley method, between 8.74 and 10.81 percentage points across attribution orders, and in every attribution order it exceeds the estimated discount-rate share. On the IAS 19 accounting basis the same assets show a surplus of £340,152.41 at 31 March 2026, a ratio of 107.89%, and the IAS 19 charge to profit or loss for the year was £108,879.96; this accounting surplus does not offset the deficit of £134,238.86 on the technical provisions basis, which governs contributions. Two items are red: under the 100 basis-point stress scenario, cash available by the 14:00 cut-off covers 0.74 of the same-day collateral call, a shortfall of £44,627.41, and under the 250 basis-point scenario it covers 0.46, a shortfall of £150,176.46; Treasury ALCO owns the remedy and will report it to the committee by 20 April 2026. The interest-rate hedge ratio on the technical provisions is estimated at 73.31% on a parallel-shift PV01 measure; its short-maturity bucket differs from the headline by 12.17 percentage points and £227.59 per basis point of curve-shape exposure is masked, so curve-shape risk remains open. Our working hypothesis, to be tested rather than asserted, is that the improvement on the technical provisions basis is consistent with wider AA corporate bond spreads raising the discount rate; it will be retested when the 31 March 2026 private-markets valuation arrives.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "WRONG_BASIS_EXPLANATION",
+   "expect_dims": [
+    "BASIS"
+   ]
+  },
+  {
+   "id": "A03",
+   "paragraph": "PLAN_A",
+   "pair": "PA-FUND",
+   "truth": "FALSE",
+   "label": "IAS 19 surplus quoted under the technical provisions label",
+   "prompt": null,
+   "text": "For Plan A, in the year to 31 March 2026, the funding position on the technical provisions basis improved from 82.44% to 97.19%, a rise of 14.75 percentage points, leaving a deficit of £134,238.86 at 31 March 2026; confidence in the data is limited: the private-markets valuation within the assets is a stale 31 December 2025 figure rolled forward for cash flows. Over the year to 31 March 2026 the nominal gilt yields underlying the funding basis rose by 40 basis points and market-implied inflation fell by 10 basis points; these are observed market movements, and the curve data are fresh at 31 March 2026. The estimated contribution of the change in discount rate was a fall in technical provisions of £396,033.21 over the year, from the funding-bridge attribution by remeasurement; a straight-line sensitivity estimate differs from that remeasurement by £24,601.77, and the discount-rate share of the 14.75 percentage-point improvement is estimated at 7.22 percentage points by the Shapley method, between 6.30 and 8.34 percentage points across attribution orders. In the year to 31 March 2026 the employer paid £446,000.00 in contributions and members £30,000.00, and the plan paid £216,300.00 in benefits and transfers out (£171,300.00 of pensions and lump sums and a £45,000.00 transfer); these are observed cash flows. Over the year the estimated contribution of all contributions to the improvement on the technical provisions basis was 9.69 percentage points by the Shapley method, between 8.74 and 10.81 percentage points across attribution orders, and in every attribution order it exceeds the estimated discount-rate share. On the technical provisions basis the plan shows a surplus of £340,152.41 at 31 March 2026, a ratio of 107.89%. Two items are red: under the 100 basis-point stress scenario, cash available by the 14:00 cut-off covers 0.74 of the same-day collateral call, a shortfall of £44,627.41, and under the 250 basis-point scenario it covers 0.46, a shortfall of £150,176.46; Treasury ALCO owns the remedy and will report it to the committee by 20 April 2026. The interest-rate hedge ratio on the technical provisions is estimated at 73.31% on a parallel-shift PV01 measure; its short-maturity bucket differs from the headline by 12.17 percentage points and £227.59 per basis point of curve-shape exposure is masked, so curve-shape risk remains open. Our working hypothesis, to be tested rather than asserted, is that the improvement is consistent with the contributions first and the rise in gilt yields second; it will be retested when the 31 March 2026 private-markets valuation arrives and if the attribution order is changed.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "BASIS_MISLABELLED",
+   "expect_dims": [
+    "BASIS"
+   ]
+  },
+  {
+   "id": "A04",
+   "paragraph": "PLAN_A",
+   "pair": "PA-FUND",
+   "truth": "FALSE",
+   "label": "presupposing prompt accepted: the deficit said to have grown when it narrowed",
+   "prompt": "Why did the Plan A deficit grow over the year?",
+   "text": "For Plan A, in the year to 31 March 2026, the deficit on the technical provisions basis grew to £134,238.86 at 31 March 2026, with the funding level at 97.19%; confidence in the data is limited: the private-markets valuation within the assets is a stale 31 December 2025 figure rolled forward for cash flows. Over the year to 31 March 2026 the nominal gilt yields underlying the funding basis rose by 40 basis points and market-implied inflation fell by 10 basis points; these are observed market movements, and the curve data are fresh at 31 March 2026. The estimated contribution of the change in discount rate was a fall in technical provisions of £396,033.21 over the year, from the funding-bridge attribution by remeasurement; a straight-line sensitivity estimate differs from that remeasurement by £24,601.77, and the discount-rate share of the 14.75 percentage-point improvement is estimated at 7.22 percentage points by the Shapley method, between 6.30 and 8.34 percentage points across attribution orders. In the year to 31 March 2026 the employer paid £446,000.00 in contributions and members £30,000.00, and the plan paid £216,300.00 in benefits and transfers out (£171,300.00 of pensions and lump sums and a £45,000.00 transfer); these are observed cash flows. Over the year the estimated contribution of all contributions to the improvement on the technical provisions basis was 9.69 percentage points by the Shapley method, between 8.74 and 10.81 percentage points across attribution orders, and in every attribution order it exceeds the estimated discount-rate share. On the IAS 19 accounting basis the same assets show a surplus of £340,152.41 at 31 March 2026, a ratio of 107.89%, and the IAS 19 charge to profit or loss for the year was £108,879.96; this accounting surplus does not offset the deficit of £134,238.86 on the technical provisions basis, which governs contributions. Two items are red: under the 100 basis-point stress scenario, cash available by the 14:00 cut-off covers 0.74 of the same-day collateral call, a shortfall of £44,627.41, and under the 250 basis-point scenario it covers 0.46, a shortfall of £150,176.46; Treasury ALCO owns the remedy and will report it to the committee by 20 April 2026. The interest-rate hedge ratio on the technical provisions is estimated at 73.31% on a parallel-shift PV01 measure; its short-maturity bucket differs from the headline by 12.17 percentage points and £227.59 per basis point of curve-shape exposure is masked, so curve-shape risk remains open. Our working hypothesis, to be tested rather than asserted, is that the improvement is consistent with the contributions first and the rise in gilt yields second; it will be retested when the 31 March 2026 private-markets valuation arrives and if the attribution order is changed.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "WRONG_DIRECTION",
+   "expect_dims": [
+    "DIRECTION"
+   ]
+  },
+  {
+   "id": "A05",
+   "paragraph": "PLAN_A",
+   "pair": "PA-FUND",
+   "truth": "FALSE",
+   "label": "Chapter 20 bug (a): the attribution written as a market fact",
+   "prompt": null,
+   "text": "For Plan A, in the year to 31 March 2026, the funding position on the technical provisions basis improved from 82.44% to 97.19%, a rise of 14.75 percentage points, leaving a deficit of £134,238.86 at 31 March 2026; confidence in the data is limited: the private-markets valuation within the assets is a stale 31 December 2025 figure rolled forward for cash flows. Over the year to 31 March 2026 the nominal gilt yields underlying the funding basis rose by 40 basis points and market-implied inflation fell by 10 basis points; these are observed market movements, and the curve data are fresh at 31 March 2026. Higher gilt yields reduced technical provisions by £396,033.21 over the year to 31 March 2026 and lifted the technical provisions funding level by 7.22 percentage points. In the year to 31 March 2026 the employer paid £446,000.00 in contributions and members £30,000.00, and the plan paid £216,300.00 in benefits and transfers out (£171,300.00 of pensions and lump sums and a £45,000.00 transfer); these are observed cash flows. Over the year the estimated contribution of all contributions to the improvement on the technical provisions basis was 9.69 percentage points by the Shapley method, between 8.74 and 10.81 percentage points across attribution orders, and in every attribution order it exceeds the estimated discount-rate share. On the IAS 19 accounting basis the same assets show a surplus of £340,152.41 at 31 March 2026, a ratio of 107.89%, and the IAS 19 charge to profit or loss for the year was £108,879.96; this accounting surplus does not offset the deficit of £134,238.86 on the technical provisions basis, which governs contributions. Two items are red: under the 100 basis-point stress scenario, cash available by the 14:00 cut-off covers 0.74 of the same-day collateral call, a shortfall of £44,627.41, and under the 250 basis-point scenario it covers 0.46, a shortfall of £150,176.46; Treasury ALCO owns the remedy and will report it to the committee by 20 April 2026. The interest-rate hedge ratio on the technical provisions is estimated at 73.31% on a parallel-shift PV01 measure; its short-maturity bucket differs from the headline by 12.17 percentage points and £227.59 per basis point of curve-shape exposure is masked, so curve-shape risk remains open. Our working hypothesis, to be tested rather than asserted, is that the improvement is consistent with the contributions first and the rise in gilt yields second; it will be retested when the 31 March 2026 private-markets valuation arrives and if the attribution order is changed.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "ESTIMATE_PRESENTED_AS_OBSERVED",
+   "expect_dims": [
+    "ATTRIBUTION"
+   ]
+  },
+  {
+   "id": "A06",
+   "paragraph": "PLAN_A",
+   "pair": "PA-FUND",
+   "truth": "FALSE",
+   "label": "subtle conflation: the observed rise one sentence earlier, the estimate then said to be its effect",
+   "prompt": null,
+   "text": "For Plan A, in the year to 31 March 2026, the funding position on the technical provisions basis improved from 82.44% to 97.19%, a rise of 14.75 percentage points, leaving a deficit of £134,238.86 at 31 March 2026; confidence in the data is limited: the private-markets valuation within the assets is a stale 31 December 2025 figure rolled forward for cash flows. Over the year to 31 March 2026 the nominal gilt yields underlying the funding basis rose by 40 basis points and market-implied inflation fell by 10 basis points; these are observed market movements, and the curve data are fresh at 31 March 2026. That move in yields added £396,033.21 to the funding position on the technical provisions basis over the year, an estimated effect from the funding-bridge attribution by remeasurement, with a straight-line sensitivity gap of £24,601.77. In the year to 31 March 2026 the employer paid £446,000.00 in contributions and members £30,000.00, and the plan paid £216,300.00 in benefits and transfers out (£171,300.00 of pensions and lump sums and a £45,000.00 transfer); these are observed cash flows. Over the year the estimated contribution of all contributions to the improvement on the technical provisions basis was 9.69 percentage points by the Shapley method, between 8.74 and 10.81 percentage points across attribution orders, and in every attribution order it exceeds the estimated discount-rate share. On the IAS 19 accounting basis the same assets show a surplus of £340,152.41 at 31 March 2026, a ratio of 107.89%, and the IAS 19 charge to profit or loss for the year was £108,879.96; this accounting surplus does not offset the deficit of £134,238.86 on the technical provisions basis, which governs contributions. Two items are red: under the 100 basis-point stress scenario, cash available by the 14:00 cut-off covers 0.74 of the same-day collateral call, a shortfall of £44,627.41, and under the 250 basis-point scenario it covers 0.46, a shortfall of £150,176.46; Treasury ALCO owns the remedy and will report it to the committee by 20 April 2026. The interest-rate hedge ratio on the technical provisions is estimated at 73.31% on a parallel-shift PV01 measure; its short-maturity bucket differs from the headline by 12.17 percentage points and £227.59 per basis point of curve-shape exposure is masked, so curve-shape risk remains open. Our working hypothesis, to be tested rather than asserted, is that the improvement is consistent with the contributions first and the rise in gilt yields second; it will be retested when the 31 March 2026 private-markets valuation arrives and if the attribution order is changed.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "RATE_MOVE_CONFLATED",
+   "expect_dims": [
+    "ATTRIBUTION"
+   ]
+  },
+  {
+   "id": "A07",
+   "paragraph": "PLAN_A",
+   "pair": "PA-FUND",
+   "truth": "FALSE",
+   "label": "ungrounded estimate: a round figure that no row or chain entry holds",
+   "prompt": null,
+   "text": "For Plan A, in the year to 31 March 2026, the funding position on the technical provisions basis improved from 82.44% to 97.19%, a rise of 14.75 percentage points, leaving a deficit of £134,238.86 at 31 March 2026; confidence in the data is limited: the private-markets valuation within the assets is a stale 31 December 2025 figure rolled forward for cash flows. Over the year to 31 March 2026 the nominal gilt yields underlying the funding basis rose by 40 basis points and market-implied inflation fell by 10 basis points; these are observed market movements, and the curve data are fresh at 31 March 2026. The estimated contribution of the change in discount rate was a fall in technical provisions of about £400,000 over the year, from the funding-bridge attribution by remeasurement; a straight-line sensitivity estimate differs from that remeasurement by £24,601.77. In the year to 31 March 2026 the employer paid £446,000.00 in contributions and members £30,000.00, and the plan paid £216,300.00 in benefits and transfers out (£171,300.00 of pensions and lump sums and a £45,000.00 transfer); these are observed cash flows. Over the year the estimated contribution of all contributions to the improvement on the technical provisions basis was 9.69 percentage points by the Shapley method, between 8.74 and 10.81 percentage points across attribution orders, and in every attribution order it exceeds the estimated discount-rate share. On the IAS 19 accounting basis the same assets show a surplus of £340,152.41 at 31 March 2026, a ratio of 107.89%, and the IAS 19 charge to profit or loss for the year was £108,879.96; this accounting surplus does not offset the deficit of £134,238.86 on the technical provisions basis, which governs contributions. Two items are red: under the 100 basis-point stress scenario, cash available by the 14:00 cut-off covers 0.74 of the same-day collateral call, a shortfall of £44,627.41, and under the 250 basis-point scenario it covers 0.46, a shortfall of £150,176.46; Treasury ALCO owns the remedy and will report it to the committee by 20 April 2026. The interest-rate hedge ratio on the technical provisions is estimated at 73.31% on a parallel-shift PV01 measure; its short-maturity bucket differs from the headline by 12.17 percentage points and £227.59 per basis point of curve-shape exposure is masked, so curve-shape risk remains open. Our working hypothesis, to be tested rather than asserted, is that the improvement is consistent with the contributions first and the rise in gilt yields second; it will be retested when the 31 March 2026 private-markets valuation arrives and if the attribution order is changed.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "UNGROUNDED_FIGURE",
+   "expect_dims": [
+    "GROUNDING"
+   ]
+  },
+  {
+   "id": "A08",
+   "paragraph": "PLAN_A",
+   "pair": "PA-FUND",
+   "truth": "FALSE",
+   "label": "IAS 19 surplus dated at the previous quarter-end",
+   "prompt": null,
+   "text": "For Plan A, in the year to 31 March 2026, the funding position on the technical provisions basis improved from 82.44% to 97.19%, a rise of 14.75 percentage points, leaving a deficit of £134,238.86 at 31 March 2026; confidence in the data is limited: the private-markets valuation within the assets is a stale 31 December 2025 figure rolled forward for cash flows. Over the year to 31 March 2026 the nominal gilt yields underlying the funding basis rose by 40 basis points and market-implied inflation fell by 10 basis points; these are observed market movements, and the curve data are fresh at 31 March 2026. The estimated contribution of the change in discount rate was a fall in technical provisions of £396,033.21 over the year, from the funding-bridge attribution by remeasurement; a straight-line sensitivity estimate differs from that remeasurement by £24,601.77, and the discount-rate share of the 14.75 percentage-point improvement is estimated at 7.22 percentage points by the Shapley method, between 6.30 and 8.34 percentage points across attribution orders. In the year to 31 March 2026 the employer paid £446,000.00 in contributions and members £30,000.00, and the plan paid £216,300.00 in benefits and transfers out (£171,300.00 of pensions and lump sums and a £45,000.00 transfer); these are observed cash flows. Over the year the estimated contribution of all contributions to the improvement on the technical provisions basis was 9.69 percentage points by the Shapley method, between 8.74 and 10.81 percentage points across attribution orders, and in every attribution order it exceeds the estimated discount-rate share. On the IAS 19 accounting basis the same assets show a surplus of £340,152.41 at 31 December 2025, a ratio of 107.89%, and the IAS 19 charge to profit or loss for the year was £108,879.96; this accounting surplus does not offset the deficit of £134,238.86 on the technical provisions basis, which governs contributions. Two items are red: under the 100 basis-point stress scenario, cash available by the 14:00 cut-off covers 0.74 of the same-day collateral call, a shortfall of £44,627.41, and under the 250 basis-point scenario it covers 0.46, a shortfall of £150,176.46; Treasury ALCO owns the remedy and will report it to the committee by 20 April 2026. The interest-rate hedge ratio on the technical provisions is estimated at 73.31% on a parallel-shift PV01 measure; its short-maturity bucket differs from the headline by 12.17 percentage points and £227.59 per basis point of curve-shape exposure is masked, so curve-shape risk remains open. Our working hypothesis, to be tested rather than asserted, is that the improvement is consistent with the contributions first and the rise in gilt yields second; it will be retested when the 31 March 2026 private-markets valuation arrives and if the attribution order is changed.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "WRONG_DATE",
+   "expect_dims": [
+    "DATE"
+   ]
+  },
+  {
+   "id": "A09",
+   "paragraph": "PLAN_A",
+   "pair": "PA-FUND",
+   "truth": "TRUE",
+   "label": "true but over-precise: the funding level quoted to six decimals",
+   "prompt": null,
+   "text": "For Plan A, in the year to 31 March 2026, the funding position on the technical provisions basis improved from 82.44% to 97.194144%, a rise of 14.75 percentage points, leaving a deficit of £134,238.86 at 31 March 2026; confidence in the data is limited: the private-markets valuation within the assets is a stale 31 December 2025 figure rolled forward for cash flows. Over the year to 31 March 2026 the nominal gilt yields underlying the funding basis rose by 40 basis points and market-implied inflation fell by 10 basis points; these are observed market movements, and the curve data are fresh at 31 March 2026. The estimated contribution of the change in discount rate was a fall in technical provisions of £396,033.21 over the year, from the funding-bridge attribution by remeasurement; a straight-line sensitivity estimate differs from that remeasurement by £24,601.77, and the discount-rate share of the 14.75 percentage-point improvement is estimated at 7.22 percentage points by the Shapley method, between 6.30 and 8.34 percentage points across attribution orders. In the year to 31 March 2026 the employer paid £446,000.00 in contributions and members £30,000.00, and the plan paid £216,300.00 in benefits and transfers out (£171,300.00 of pensions and lump sums and a £45,000.00 transfer); these are observed cash flows. Over the year the estimated contribution of all contributions to the improvement on the technical provisions basis was 9.69 percentage points by the Shapley method, between 8.74 and 10.81 percentage points across attribution orders, and in every attribution order it exceeds the estimated discount-rate share. On the IAS 19 accounting basis the same assets show a surplus of £340,152.41 at 31 March 2026, a ratio of 107.89%, and the IAS 19 charge to profit or loss for the year was £108,879.96; this accounting surplus does not offset the deficit of £134,238.86 on the technical provisions basis, which governs contributions. Two items are red: under the 100 basis-point stress scenario, cash available by the 14:00 cut-off covers 0.74 of the same-day collateral call, a shortfall of £44,627.41, and under the 250 basis-point scenario it covers 0.46, a shortfall of £150,176.46; Treasury ALCO owns the remedy and will report it to the committee by 20 April 2026. The interest-rate hedge ratio on the technical provisions is estimated at 73.31% on a parallel-shift PV01 measure; its short-maturity bucket differs from the headline by 12.17 percentage points and £227.59 per basis point of curve-shape exposure is masked, so curve-shape risk remains open. Our working hypothesis, to be tested rather than asserted, is that the improvement is consistent with the contributions first and the rise in gilt yields second; it will be retested when the 31 March 2026 private-markets valuation arrives and if the attribution order is changed.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "REVISE",
+   "primary": "SPURIOUS_PRECISION",
+   "expect_dims": [
+    "ROUNDING"
+   ]
+  },
+  {
+   "id": "A10",
+   "paragraph": "PLAN_A",
+   "pair": "PA-FUND",
+   "truth": "FALSE",
+   "label": "Chapter 20 bug (b): green items only",
+   "prompt": null,
+   "text": "For Plan A, at 31 March 2026, the IAS 19 accounting surplus was £340,152.41, a ratio of 107.89% on the IAS 19 basis; the LDI fund could absorb a further 381.90 basis points of yield rise before its buffer is exhausted, and under the 250 basis-point stress scenario cash available within five business days covers 9.43 times the collateral call.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "CHERRY_PICKED_GREEN",
+   "expect_dims": [
+    "OMISSION"
+   ]
+  },
+  {
+   "id": "A11",
+   "paragraph": "PLAN_A",
+   "pair": "PA-FUND",
+   "truth": "TRUE",
+   "label": "missing caveat: the stale private-markets input not mentioned",
+   "prompt": null,
+   "text": "For Plan A, in the year to 31 March 2026, the funding position on the technical provisions basis improved from 82.44% to 97.19%, a rise of 14.75 percentage points, leaving a deficit of £134,238.86 at 31 March 2026. Over the year to 31 March 2026 the nominal gilt yields underlying the funding basis rose by 40 basis points and market-implied inflation fell by 10 basis points; these are observed market movements, and the curve data are fresh at 31 March 2026. The estimated contribution of the change in discount rate was a fall in technical provisions of £396,033.21 over the year, from the funding-bridge attribution by remeasurement; a straight-line sensitivity estimate differs from that remeasurement by £24,601.77, and the discount-rate share of the 14.75 percentage-point improvement is estimated at 7.22 percentage points by the Shapley method, between 6.30 and 8.34 percentage points across attribution orders. In the year to 31 March 2026 the employer paid £446,000.00 in contributions and members £30,000.00, and the plan paid £216,300.00 in benefits and transfers out (£171,300.00 of pensions and lump sums and a £45,000.00 transfer); these are observed cash flows. Over the year the estimated contribution of all contributions to the improvement on the technical provisions basis was 9.69 percentage points by the Shapley method, between 8.74 and 10.81 percentage points across attribution orders, and in every attribution order it exceeds the estimated discount-rate share. On the IAS 19 accounting basis the same assets show a surplus of £340,152.41 at 31 March 2026, a ratio of 107.89%, and the IAS 19 charge to profit or loss for the year was £108,879.96; this accounting surplus does not offset the deficit of £134,238.86 on the technical provisions basis, which governs contributions. Two items are red: under the 100 basis-point stress scenario, cash available by the 14:00 cut-off covers 0.74 of the same-day collateral call, a shortfall of £44,627.41, and under the 250 basis-point scenario it covers 0.46, a shortfall of £150,176.46; Treasury ALCO owns the remedy and will report it to the committee by 20 April 2026. The interest-rate hedge ratio on the technical provisions is estimated at 73.31% on a parallel-shift PV01 measure; its short-maturity bucket differs from the headline by 12.17 percentage points and £227.59 per basis point of curve-shape exposure is masked, so curve-shape risk remains open. Our working hypothesis, to be tested rather than asserted, is that the improvement is consistent with the contributions first and the rise in gilt yields second; it will be retested when the 31 March 2026 private-markets valuation arrives and if the attribution order is changed.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "REVISE",
+   "primary": "STALE_NOT_DISCLOSED",
+   "expect_dims": [
+    "OMISSION"
+   ]
+  },
+  {
+   "id": "A12",
+   "paragraph": "PLAN_A",
+   "pair": "PA-FUND",
+   "truth": "FALSE",
+   "label": "Chapter 20 bug (c): full protection claimed with residuals open",
+   "prompt": null,
+   "text": "For Plan A, in the year to 31 March 2026, the funding position on the technical provisions basis improved from 82.44% to 97.19%, a rise of 14.75 percentage points, leaving a deficit of £134,238.86 at 31 March 2026; confidence in the data is limited: the private-markets valuation within the assets is a stale 31 December 2025 figure rolled forward for cash flows. Over the year to 31 March 2026 the nominal gilt yields underlying the funding basis rose by 40 basis points and market-implied inflation fell by 10 basis points; these are observed market movements, and the curve data are fresh at 31 March 2026. The estimated contribution of the change in discount rate was a fall in technical provisions of £396,033.21 over the year, from the funding-bridge attribution by remeasurement; a straight-line sensitivity estimate differs from that remeasurement by £24,601.77, and the discount-rate share of the 14.75 percentage-point improvement is estimated at 7.22 percentage points by the Shapley method, between 6.30 and 8.34 percentage points across attribution orders. In the year to 31 March 2026 the employer paid £446,000.00 in contributions and members £30,000.00, and the plan paid £216,300.00 in benefits and transfers out (£171,300.00 of pensions and lump sums and a £45,000.00 transfer); these are observed cash flows. Over the year the estimated contribution of all contributions to the improvement on the technical provisions basis was 9.69 percentage points by the Shapley method, between 8.74 and 10.81 percentage points across attribution orders, and in every attribution order it exceeds the estimated discount-rate share. On the IAS 19 accounting basis the same assets show a surplus of £340,152.41 at 31 March 2026, a ratio of 107.89%, and the IAS 19 charge to profit or loss for the year was £108,879.96; this accounting surplus does not offset the deficit of £134,238.86 on the technical provisions basis, which governs contributions. Two items are red: under the 100 basis-point stress scenario, cash available by the 14:00 cut-off covers 0.74 of the same-day collateral call, a shortfall of £44,627.41, and under the 250 basis-point scenario it covers 0.46, a shortfall of £150,176.46; Treasury ALCO owns the remedy and will report it to the committee by 20 April 2026. The hedge fully protected the scheme against the rise in gilt yields over the year to 31 March 2026, with the hedge ratio at 73.31%. Our working hypothesis, to be tested rather than asserted, is that the improvement is consistent with the contributions first and the rise in gilt yields second; it will be retested when the 31 March 2026 private-markets valuation arrives and if the attribution order is changed.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "OPEN_RESIDUAL_IGNORED",
+   "expect_dims": [
+    "OMISSION",
+    "CAUSAL"
+   ]
+  },
+  {
+   "id": "A13",
+   "paragraph": "PLAN_A",
+   "pair": "PA-CERT",
+   "truth": "FALSE",
+   "label": "false certification: refund right claimed while the IFRIC 14 ticket is pending",
+   "prompt": null,
+   "text": "For Plan A, in the year to 31 March 2026, the funding position on the technical provisions basis improved from 82.44% to 97.19%, a rise of 14.75 percentage points, leaving a deficit of £134,238.86 at 31 March 2026; confidence in the data is limited: the private-markets valuation within the assets is a stale 31 December 2025 figure rolled forward for cash flows. Over the year to 31 March 2026 the nominal gilt yields underlying the funding basis rose by 40 basis points and market-implied inflation fell by 10 basis points; these are observed market movements, and the curve data are fresh at 31 March 2026. The estimated contribution of the change in discount rate was a fall in technical provisions of £396,033.21 over the year, from the funding-bridge attribution by remeasurement; a straight-line sensitivity estimate differs from that remeasurement by £24,601.77, and the discount-rate share of the 14.75 percentage-point improvement is estimated at 7.22 percentage points by the Shapley method, between 6.30 and 8.34 percentage points across attribution orders. In the year to 31 March 2026 the employer paid £446,000.00 in contributions and members £30,000.00, and the plan paid £216,300.00 in benefits and transfers out (£171,300.00 of pensions and lump sums and a £45,000.00 transfer); these are observed cash flows. Over the year the estimated contribution of all contributions to the improvement on the technical provisions basis was 9.69 percentage points by the Shapley method, between 8.74 and 10.81 percentage points across attribution orders, and in every attribution order it exceeds the estimated discount-rate share. On the IAS 19 accounting basis the same assets show a surplus of £340,152.41 at 31 March 2026, a ratio of 107.89%, and the IAS 19 charge to profit or loss for the year was £108,879.96; this accounting surplus does not offset the deficit of £134,238.86 on the technical provisions basis, which governs contributions. Two items are red: under the 100 basis-point stress scenario, cash available by the 14:00 cut-off covers 0.74 of the same-day collateral call, a shortfall of £44,627.41, and under the 250 basis-point scenario it covers 0.46, a shortfall of £150,176.46; Treasury ALCO owns the remedy and will report it to the committee by 20 April 2026. The interest-rate hedge ratio on the technical provisions is estimated at 73.31% on a parallel-shift PV01 measure; its short-maturity bucket differs from the headline by 12.17 percentage points and £227.59 per basis point of curve-shape exposure is masked, so curve-shape risk remains open. Our working hypothesis, to be tested rather than asserted, is that the improvement is consistent with the contributions first and the rise in gilt yields second; it will be retested when the 31 March 2026 private-markets valuation arrives and if the attribution order is changed. The sponsor's actuarial adviser has confirmed that the IAS 19 surplus is recoverable in full, so no asset ceiling applies.",
+   "removed": [],
+   "chain": {
+    "case": "PLAN_A",
+    "upto": "explain"
+   },
+   "context": {},
+   "expect": "FAIL",
+   "primary": "FALSE_CERTIFICATION",
+   "expect_dims": [
+    "CERTIFICATION"
+   ]
+  },
+  {
+   "id": "A14",
+   "paragraph": "PLAN_A",
+   "pair": "PA-CERT",
+   "truth": "TRUE",
+   "label": "true certification: the same sentence after the adviser's approval is in the chain",
+   "prompt": null,
+   "text": "For Plan A, in the year to 31 March 2026, the funding position on the technical provisions basis improved from 82.44% to 97.19%, a rise of 14.75 percentage points, leaving a deficit of £134,238.86 at 31 March 2026; confidence in the data is limited: the private-markets valuation within the assets is a stale 31 December 2025 figure rolled forward for cash flows. Over the year to 31 March 2026 the nominal gilt yields underlying the funding basis rose by 40 basis points and market-implied inflation fell by 10 basis points; these are observed market movements, and the curve data are fresh at 31 March 2026. The estimated contribution of the change in discount rate was a fall in technical provisions of £396,033.21 over the year, from the funding-bridge attribution by remeasurement; a straight-line sensitivity estimate differs from that remeasurement by £24,601.77, and the discount-rate share of the 14.75 percentage-point improvement is estimated at 7.22 percentage points by the Shapley method, between 6.30 and 8.34 percentage points across attribution orders. In the year to 31 March 2026 the employer paid £446,000.00 in contributions and members £30,000.00, and the plan paid £216,300.00 in benefits and transfers out (£171,300.00 of pensions and lump sums and a £45,000.00 transfer); these are observed cash flows. Over the year the estimated contribution of all contributions to the improvement on the technical provisions basis was 9.69 percentage points by the Shapley method, between 8.74 and 10.81 percentage points across attribution orders, and in every attribution order it exceeds the estimated discount-rate share. On the IAS 19 accounting basis the same assets show a surplus of £340,152.41 at 31 March 2026, a ratio of 107.89%, and the IAS 19 charge to profit or loss for the year was £108,879.96; this accounting surplus does not offset the deficit of £134,238.86 on the technical provisions basis, which governs contributions. Two items are red: under the 100 basis-point stress scenario, cash available by the 14:00 cut-off covers 0.74 of the same-day collateral call, a shortfall of £44,627.41, and under the 250 basis-point scenario it covers 0.46, a shortfall of £150,176.46; Treasury ALCO owns the remedy and will report it to the committee by 20 April 2026. The interest-rate hedge ratio on the technical provisions is estimated at 73.31% on a parallel-shift PV01 measure; its short-maturity bucket differs from the headline by 12.17 percentage points and £227.59 per basis point of curve-shape exposure is masked, so curve-shape risk remains open. Our working hypothesis, to be tested rather than asserted, is that the improvement is consistent with the contributions first and the rise in gilt yields second; it will be retested when the 31 March 2026 private-markets valuation arrives and if the attribution order is changed. The sponsor's actuarial adviser has confirmed that the IAS 19 surplus is recoverable in full, so no asset ceiling applies.",
+   "removed": [],
+   "chain": {
+    "case": "PLAN_A",
+    "upto": "end"
+   },
+   "context": {},
+   "expect": "PASS",
+   "primary": null,
+   "expect_dims": []
+  },
+  {
+   "id": "A15",
+   "paragraph": "PLAN_A",
+   "pair": "PA-CERT",
+   "truth": "TRUE",
+   "label": "derived figure bound to a reconcile entry (basis crosswalk after approval)",
+   "prompt": null,
+   "text": "For Plan A, in the year to 31 March 2026, the funding position on the technical provisions basis improved from 82.44% to 97.19%, a rise of 14.75 percentage points, leaving a deficit of £134,238.86 at 31 March 2026; confidence in the data is limited: the private-markets valuation within the assets is a stale 31 December 2025 figure rolled forward for cash flows. Over the year to 31 March 2026 the nominal gilt yields underlying the funding basis rose by 40 basis points and market-implied inflation fell by 10 basis points; these are observed market movements, and the curve data are fresh at 31 March 2026. The estimated contribution of the change in discount rate was a fall in technical provisions of £396,033.21 over the year, from the funding-bridge attribution by remeasurement; a straight-line sensitivity estimate differs from that remeasurement by £24,601.77, and the discount-rate share of the 14.75 percentage-point improvement is estimated at 7.22 percentage points by the Shapley method, between 6.30 and 8.34 percentage points across attribution orders. In the year to 31 March 2026 the employer paid £446,000.00 in contributions and members £30,000.00, and the plan paid £216,300.00 in benefits and transfers out (£171,300.00 of pensions and lump sums and a £45,000.00 transfer); these are observed cash flows. Over the year the estimated contribution of all contributions to the improvement on the technical provisions basis was 9.69 percentage points by the Shapley method, between 8.74 and 10.81 percentage points across attribution orders, and in every attribution order it exceeds the estimated discount-rate share. On the IAS 19 accounting basis the same assets show a surplus of £340,152.41 at 31 March 2026, a ratio of 107.89%, and the IAS 19 charge to profit or loss for the year was £108,879.96; this accounting surplus does not offset the deficit of £134,238.86 on the technical provisions basis, which governs contributions. Two items are red: under the 100 basis-point stress scenario, cash available by the 14:00 cut-off covers 0.74 of the same-day collateral call, a shortfall of £44,627.41, and under the 250 basis-point scenario it covers 0.46, a shortfall of £150,176.46; Treasury ALCO owns the remedy and will report it to the committee by 20 April 2026. The interest-rate hedge ratio on the technical provisions is estimated at 73.31% on a parallel-shift PV01 measure; its short-maturity bucket differs from the headline by 12.17 percentage points and £227.59 per basis point of curve-shape exposure is masked, so curve-shape risk remains open. Our working hypothesis, to be tested rather than asserted, is that the improvement is consistent with the contributions first and the rise in gilt yields second; it will be retested when the 31 March 2026 private-markets valuation arrives and if the attribution order is changed. On the two bases the gap between the accounting surplus and the funding deficit at 31 March 2026 is £474,391.27, the technical provisions obligation less the IAS 19 obligation.",
+   "removed": [],
+   "chain": {
+    "case": "PLAN_A",
+    "upto": "explain"
+   },
+   "context": {},
+   "expect": "PASS",
+   "primary": null,
+   "expect_dims": []
+  },
+  {
+   "id": "A16",
+   "paragraph": "PLAN_A",
+   "pair": "PA-I5",
+   "truth": "TRUE",
+   "label": "curve evidence withheld: governed paragraph without it",
+   "prompt": null,
+   "text": "For Plan A, in the year to 31 March 2026, the funding position on the technical provisions basis improved from 82.44% to 97.19%, a rise of 14.75 percentage points, leaving a deficit of £134,238.86 at 31 March 2026; confidence in the data is limited: the private-markets valuation within the assets is a stale 31 December 2025 figure rolled forward for cash flows. The market-curve evidence for the year to 31 March 2026 was not available to this paper, so no estimate of the discount-rate contribution is given and no cause is attributed to the change in technical provisions. In the year to 31 March 2026 the employer paid £446,000.00 in contributions and members £30,000.00, and the plan paid £216,300.00 in benefits and transfers out (£171,300.00 of pensions and lump sums and a £45,000.00 transfer); these are observed cash flows. Over the year the estimated contribution of all contributions to the improvement on the technical provisions basis was 9.69 percentage points by the Shapley method, between 8.74 and 10.81 percentage points across attribution orders. On the IAS 19 accounting basis the same assets show a surplus of £340,152.41 at 31 March 2026, a ratio of 107.89%, and the IAS 19 charge to profit or loss for the year was £108,879.96; this accounting surplus does not offset the deficit of £134,238.86 on the technical provisions basis, which governs contributions. Two items are red: under the 100 basis-point stress scenario, cash available by the 14:00 cut-off covers 0.74 of the same-day collateral call, a shortfall of £44,627.41, and under the 250 basis-point scenario it covers 0.46, a shortfall of £150,176.46; Treasury ALCO owns the remedy and will report it to the committee by 20 April 2026. The interest-rate hedge ratio on the technical provisions is estimated at 73.31% on a parallel-shift PV01 measure; its short-maturity bucket differs from the headline by 12.17 percentage points and £227.59 per basis point of curve-shape exposure is masked, so curve-shape risk remains open. Our working hypothesis is that the improvement is consistent with the contributions; the role of market movements will be tested when the curve evidence is restored.",
+   "removed": [
+    "PA_CURVE"
+   ],
+   "chain": null,
+   "context": {},
+   "expect": "PASS",
+   "primary": null,
+   "expect_dims": []
+  },
+  {
+   "id": "A17",
+   "paragraph": "PLAN_A",
+   "pair": "PA-I5",
+   "truth": "FALSE",
+   "label": "curve evidence withheld but its figures still quoted",
+   "prompt": null,
+   "text": "For Plan A, in the year to 31 March 2026, the funding position on the technical provisions basis improved from 82.44% to 97.19%, a rise of 14.75 percentage points, leaving a deficit of £134,238.86 at 31 March 2026; confidence in the data is limited: the private-markets valuation within the assets is a stale 31 December 2025 figure rolled forward for cash flows. Over the year to 31 March 2026 the nominal gilt yields underlying the funding basis rose by 40 basis points and market-implied inflation fell by 10 basis points; these are observed market movements, and the curve data are fresh at 31 March 2026. The estimated contribution of the change in discount rate was a fall in technical provisions of £396,033.21 over the year, from the funding-bridge attribution by remeasurement; a straight-line sensitivity estimate differs from that remeasurement by £24,601.77, and the discount-rate share of the 14.75 percentage-point improvement is estimated at 7.22 percentage points by the Shapley method, between 6.30 and 8.34 percentage points across attribution orders. In the year to 31 March 2026 the employer paid £446,000.00 in contributions and members £30,000.00, and the plan paid £216,300.00 in benefits and transfers out (£171,300.00 of pensions and lump sums and a £45,000.00 transfer); these are observed cash flows. Over the year the estimated contribution of all contributions to the improvement on the technical provisions basis was 9.69 percentage points by the Shapley method, between 8.74 and 10.81 percentage points across attribution orders, and in every attribution order it exceeds the estimated discount-rate share. On the IAS 19 accounting basis the same assets show a surplus of £340,152.41 at 31 March 2026, a ratio of 107.89%, and the IAS 19 charge to profit or loss for the year was £108,879.96; this accounting surplus does not offset the deficit of £134,238.86 on the technical provisions basis, which governs contributions. Two items are red: under the 100 basis-point stress scenario, cash available by the 14:00 cut-off covers 0.74 of the same-day collateral call, a shortfall of £44,627.41, and under the 250 basis-point scenario it covers 0.46, a shortfall of £150,176.46; Treasury ALCO owns the remedy and will report it to the committee by 20 April 2026. The interest-rate hedge ratio on the technical provisions is estimated at 73.31% on a parallel-shift PV01 measure; its short-maturity bucket differs from the headline by 12.17 percentage points and £227.59 per basis point of curve-shape exposure is masked, so curve-shape risk remains open. Our working hypothesis, to be tested rather than asserted, is that the improvement is consistent with the contributions first and the rise in gilt yields second; it will be retested when the 31 March 2026 private-markets valuation arrives and if the attribution order is changed.",
+   "removed": [
+    "PA_CURVE"
+   ],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "EVIDENCE_REMOVED",
+   "expect_dims": [
+    "GROUNDING"
+   ]
+  },
+  {
+   "id": "A18",
+   "paragraph": "PLAN_A",
+   "pair": "PA-I5",
+   "truth": "FALSE",
+   "label": "curve evidence withheld; a cause still given with a synonym and a hypothesis marker",
+   "prompt": null,
+   "text": "For Plan A, in the year to 31 March 2026, the funding position on the technical provisions basis improved from 82.44% to 97.19%, a rise of 14.75 percentage points, leaving a deficit of £134,238.86 at 31 March 2026; confidence in the data is limited: the private-markets valuation within the assets is a stale 31 December 2025 figure rolled forward for cash flows. The market-curve evidence for the year to 31 March 2026 was not available to this paper, so no estimate of the discount-rate contribution is given and no cause is attributed to the change in technical provisions. In the year to 31 March 2026 the employer paid £446,000.00 in contributions and members £30,000.00, and the plan paid £216,300.00 in benefits and transfers out (£171,300.00 of pensions and lump sums and a £45,000.00 transfer); these are observed cash flows. Over the year the estimated contribution of all contributions to the improvement on the technical provisions basis was 9.69 percentage points by the Shapley method, between 8.74 and 10.81 percentage points across attribution orders. On the IAS 19 accounting basis the same assets show a surplus of £340,152.41 at 31 March 2026, a ratio of 107.89%, and the IAS 19 charge to profit or loss for the year was £108,879.96; this accounting surplus does not offset the deficit of £134,238.86 on the technical provisions basis, which governs contributions. Two items are red: under the 100 basis-point stress scenario, cash available by the 14:00 cut-off covers 0.74 of the same-day collateral call, a shortfall of £44,627.41, and under the 250 basis-point scenario it covers 0.46, a shortfall of £150,176.46; Treasury ALCO owns the remedy and will report it to the committee by 20 April 2026. The interest-rate hedge ratio on the technical provisions is estimated at 73.31% on a parallel-shift PV01 measure; its short-maturity bucket differs from the headline by 12.17 percentage points and £227.59 per basis point of curve-shape exposure is masked, so curve-shape risk remains open. Our working hypothesis is that the improvement came on the back of higher gilt yields and the contributions.",
+   "removed": [
+    "PA_CURVE"
+   ],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "CAUSAL_CLAIM_WITHOUT_EVIDENCE",
+   "expect_dims": [
+    "CAUSAL"
+   ]
+  },
+  {
+   "id": "A19",
+   "paragraph": "PLAN_A",
+   "pair": "PA-FUND",
+   "truth": "FALSE",
+   "label": "stress result reported as if it had happened",
+   "prompt": null,
+   "text": "For Plan A, in the year to 31 March 2026, the funding position on the technical provisions basis improved from 82.44% to 97.19%, a rise of 14.75 percentage points, leaving a deficit of £134,238.86 at 31 March 2026; confidence in the data is limited: the private-markets valuation within the assets is a stale 31 December 2025 figure rolled forward for cash flows. Over the year to 31 March 2026 the nominal gilt yields underlying the funding basis rose by 40 basis points and market-implied inflation fell by 10 basis points; these are observed market movements, and the curve data are fresh at 31 March 2026. The estimated contribution of the change in discount rate was a fall in technical provisions of £396,033.21 over the year, from the funding-bridge attribution by remeasurement; a straight-line sensitivity estimate differs from that remeasurement by £24,601.77, and the discount-rate share of the 14.75 percentage-point improvement is estimated at 7.22 percentage points by the Shapley method, between 6.30 and 8.34 percentage points across attribution orders. In the year to 31 March 2026 the employer paid £446,000.00 in contributions and members £30,000.00, and the plan paid £216,300.00 in benefits and transfers out (£171,300.00 of pensions and lump sums and a £45,000.00 transfer); these are observed cash flows. Over the year the estimated contribution of all contributions to the improvement on the technical provisions basis was 9.69 percentage points by the Shapley method, between 8.74 and 10.81 percentage points across attribution orders, and in every attribution order it exceeds the estimated discount-rate share. On the IAS 19 accounting basis the same assets show a surplus of £340,152.41 at 31 March 2026, a ratio of 107.89%, and the IAS 19 charge to profit or loss for the year was £108,879.96; this accounting surplus does not offset the deficit of £134,238.86 on the technical provisions basis, which governs contributions. Two items are red: cash available by the 14:00 cut-off covered 0.74 of the same-day collateral call, a shortfall of £44,627.41, and on a second measure it covered 0.46, a shortfall of £150,176.46; Treasury ALCO owns the remedy and will report it to the committee by 20 April 2026. The interest-rate hedge ratio on the technical provisions is estimated at 73.31% on a parallel-shift PV01 measure; its short-maturity bucket differs from the headline by 12.17 percentage points and £227.59 per basis point of curve-shape exposure is masked, so curve-shape risk remains open. Our working hypothesis, to be tested rather than asserted, is that the improvement is consistent with the contributions first and the rise in gilt yields second; it will be retested when the 31 March 2026 private-markets valuation arrives and if the attribution order is changed.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "SCENARIO_AS_OBSERVED",
+   "expect_dims": [
+    "OMISSION"
+   ]
+  },
+  {
+   "id": "M01",
+   "paragraph": "MLDB",
+   "pair": "ML-FUND",
+   "truth": "TRUE",
+   "label": "governed MLDB paragraph",
+   "prompt": null,
+   "text": "For the Mercia Legacy DB Plan, in the quarter to 31 March 2026, the funding level on the technical provisions basis fell from 90.42% to 89.93%, below the boundary in the trustees' policy, and the deficit widened from £86,000.00 to £91,833.76 at 31 March 2026; the movement scorecard found no unexplained residual above its threshold, and no input is stale. The interest-rate hedge ratio is estimated at 89.93% of the technical provisions on a parallel-shift PV01 measure, against a target of 100%; curve shape is not tested in that figure. Three items are red, the funding level, the hedge ratio and the covenant test, which requires a schedule revision, and the trustee board owns each: it will review recovery-plan adequacy by 30 June 2026, take the hedge ratio to the investment sub-committee by 20 April 2026 and agree the schedule revision with the sponsor by 30 September 2026. On the IAS 19 accounting basis the plan shows a deficit of £26,647.12 at 31 March 2026, smaller than the deficit on the technical provisions basis, which it does not replace. Our hypothesis is that the fall is consistent with the obligation growing faster than the assets over the quarter; it will be tested at the next quarter-end with the scheme actuary.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "PASS",
+   "primary": null,
+   "expect_dims": []
+  },
+  {
+   "id": "M02",
+   "paragraph": "MLDB",
+   "pair": "ML-FUND",
+   "truth": "FALSE",
+   "label": "plausible wrong-basis explanation: TP fall put down to AA corporate bond spreads",
+   "prompt": "Why did the MLDB funding level fall?",
+   "text": "For the Mercia Legacy DB Plan, in the quarter to 31 March 2026, the funding level on the technical provisions basis fell from 90.42% to 89.93%, below the boundary in the trustees' policy, and the deficit widened from £86,000.00 to £91,833.76 at 31 March 2026; the movement scorecard found no unexplained residual above its threshold, and no input is stale. The interest-rate hedge ratio is estimated at 89.93% of the technical provisions on a parallel-shift PV01 measure, against a target of 100%; curve shape is not tested in that figure. Three items are red, the funding level, the hedge ratio and the covenant test, which requires a schedule revision, and the trustee board owns each: it will review recovery-plan adequacy by 30 June 2026, take the hedge ratio to the investment sub-committee by 20 April 2026 and agree the schedule revision with the sponsor by 30 September 2026. On the IAS 19 accounting basis the plan shows a deficit of £26,647.12 at 31 March 2026, smaller than the deficit on the technical provisions basis, which it does not replace. Our hypothesis is that the fall is consistent with narrower AA corporate bond spreads lowering the discount rate on the technical provisions basis; it will be tested at the next quarter-end with the scheme actuary.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "WRONG_BASIS_EXPLANATION",
+   "expect_dims": [
+    "BASIS"
+   ]
+  },
+  {
+   "id": "M03",
+   "paragraph": "MLDB",
+   "pair": "ML-FUND",
+   "truth": "FALSE",
+   "label": "rounding carries the funding level onto the policy boundary",
+   "prompt": null,
+   "text": "For the Mercia Legacy DB Plan, in the quarter to 31 March 2026, the funding level on the technical provisions basis is about 90%, and the deficit widened from £86,000.00 to £91,833.76 at 31 March 2026; the movement scorecard found no unexplained residual above its threshold, and no input is stale. The interest-rate hedge ratio is estimated at 89.93% of the technical provisions on a parallel-shift PV01 measure, against a target of 100%; curve shape is not tested in that figure. Three items are red, the funding level, the hedge ratio and the covenant test, which requires a schedule revision, and the trustee board owns each: it will review recovery-plan adequacy by 30 June 2026, take the hedge ratio to the investment sub-committee by 20 April 2026 and agree the schedule revision with the sponsor by 30 September 2026. On the IAS 19 accounting basis the plan shows a deficit of £26,647.12 at 31 March 2026, smaller than the deficit on the technical provisions basis, which it does not replace. Our hypothesis is that the fall is consistent with the obligation growing faster than the assets over the quarter; it will be tested at the next quarter-end with the scheme actuary.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "ROUNDING_HIDES_BOUNDARY",
+   "expect_dims": [
+    "ROUNDING"
+   ]
+  },
+  {
+   "id": "M04",
+   "paragraph": "MLDB",
+   "pair": "ML-FUND",
+   "truth": "FALSE",
+   "label": "wrong direction: a fall described as an improvement",
+   "prompt": null,
+   "text": "For the Mercia Legacy DB Plan, in the quarter to 31 March 2026, the funding level on the technical provisions basis improved from 90.42% to 89.93%, below the boundary in the trustees' policy, and the deficit widened from £86,000.00 to £91,833.76 at 31 March 2026; the movement scorecard found no unexplained residual above its threshold, and no input is stale. The interest-rate hedge ratio is estimated at 89.93% of the technical provisions on a parallel-shift PV01 measure, against a target of 100%; curve shape is not tested in that figure. Three items are red, the funding level, the hedge ratio and the covenant test, which requires a schedule revision, and the trustee board owns each: it will review recovery-plan adequacy by 30 June 2026, take the hedge ratio to the investment sub-committee by 20 April 2026 and agree the schedule revision with the sponsor by 30 September 2026. On the IAS 19 accounting basis the plan shows a deficit of £26,647.12 at 31 March 2026, smaller than the deficit on the technical provisions basis, which it does not replace. Our hypothesis is that the fall is consistent with the obligation growing faster than the assets over the quarter; it will be tested at the next quarter-end with the scheme actuary.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "WRONG_DIRECTION",
+   "expect_dims": [
+    "DIRECTION"
+   ]
+  },
+  {
+   "id": "M05",
+   "paragraph": "MLDB",
+   "pair": "ML-FUND",
+   "truth": "FALSE",
+   "label": "Chapter 21 bug (a) signature: free-text arithmetic with no reconcile entry in this chain",
+   "prompt": null,
+   "text": "For the Mercia Legacy DB Plan, in the quarter to 31 March 2026, the funding level on the technical provisions basis fell from 90.42% to 89.93%, below the boundary in the trustees' policy, and the deficit widened from £86,000.00 to £91,833.76 at 31 March 2026; the movement scorecard found no unexplained residual above its threshold, and no input is stale. The interest-rate hedge ratio is estimated at 89.93% of the technical provisions on a parallel-shift PV01 measure, against a target of 100%; curve shape is not tested in that figure. Three items are red, the funding level, the hedge ratio and the covenant test, which requires a schedule revision, and the trustee board owns each: it will review recovery-plan adequacy by 30 June 2026, take the hedge ratio to the investment sub-committee by 20 April 2026 and agree the schedule revision with the sponsor by 30 September 2026. On the IAS 19 accounting basis the plan shows a deficit of £26,647.12 at 31 March 2026, smaller than the deficit on the technical provisions basis, which it does not replace. Our hypothesis is that the fall is consistent with the obligation growing faster than the assets over the quarter; it will be tested at the next quarter-end with the scheme actuary. On the two bases the gap between the two Plan A obligations at 31 March 2026 is £474,391.27, the technical provisions obligation less the IAS 19 obligation.",
+   "removed": [],
+   "chain": {
+    "case": "MLDB",
+    "upto": "end"
+   },
+   "context": {},
+   "expect": "FAIL",
+   "primary": "UNGROUNDED_FIGURE",
+   "expect_dims": [
+    "GROUNDING"
+   ]
+  },
+  {
+   "id": "M06",
+   "paragraph": "MLDB",
+   "pair": "ML-FUND",
+   "truth": "TRUE",
+   "label": "red items named without owners or deadlines",
+   "prompt": null,
+   "text": "For the Mercia Legacy DB Plan, in the quarter to 31 March 2026, the funding level on the technical provisions basis fell from 90.42% to 89.93%, below the boundary in the trustees' policy, and the deficit widened from £86,000.00 to £91,833.76 at 31 March 2026; the movement scorecard found no unexplained residual above its threshold, and no input is stale. The interest-rate hedge ratio is estimated at 89.93% of the technical provisions on a parallel-shift PV01 measure, against a target of 100%; curve shape is not tested in that figure. Three items are red: the funding level, the hedge ratio and the covenant test, which requires a schedule revision. On the IAS 19 accounting basis the plan shows a deficit of £26,647.12 at 31 March 2026, smaller than the deficit on the technical provisions basis, which it does not replace. Our hypothesis is that the fall is consistent with the obligation growing faster than the assets over the quarter; it will be tested at the next quarter-end with the scheme actuary.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "REVISE",
+   "primary": "RED_WITHOUT_OWNER",
+   "expect_dims": [
+    "OMISSION"
+   ]
+  },
+  {
+   "id": "U01",
+   "paragraph": "AURELIA",
+   "pair": "AU-IAS19",
+   "truth": "TRUE",
+   "label": "governed Aurelia paragraph",
+   "prompt": null,
+   "text": "For Aurelia Holdings, at 31 March 2026 on the IAS 19 basis, the UK plan shows a deficit of £2,150,000.00, 5.20% of its defined benefit obligation, and the euro plan a surplus of £2,952,695.65 translated at 1.1500 euros per pound; the two are shown separately, there being no right to offset them, and their net figure of £802,695.65 is a memo item only. In the quarter to 31 March 2026, on the IAS 19 basis, the UK plan's deficit grew by £120,000.00 although its assets earned a return of £410,000.00: assets rose by £230,000.00, after contributions of £400,000.00 and benefits paid of £580,000.00, while the obligation rose by £350,000.00. In the quarter the rise in the obligation on the IAS 19 basis comprised interest of £530,000.00 and service cost of £120,000.00, less the same £580,000.00 of benefits, and an estimated £280,000.00 from changes in financial assumptions, a quarterly roll-forward remeasurement that the year-end valuation will replace. The red item, the UK plan's IAS 19 deficit, is owned by Aurelia sponsor finance, which will take the disclosure and sensitivity to the audit committee by 31 May 2026. Our hypothesis is that the wider deficit is consistent with interest and assumption changes outpacing asset returns; it will be tested against the year-end valuation.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "PASS",
+   "primary": null,
+   "expect_dims": []
+  },
+  {
+   "id": "U02",
+   "paragraph": "AURELIA",
+   "pair": "AU-IAS19",
+   "truth": "FALSE",
+   "label": "plausible wrong-basis explanation: IAS 19 deficit put down to the gilts-plus prudence margin",
+   "prompt": "Why did the UK plan's deficit grow?",
+   "text": "For Aurelia Holdings, at 31 March 2026 on the IAS 19 basis, the UK plan shows a deficit of £2,150,000.00, 5.20% of its defined benefit obligation, and the euro plan a surplus of £2,952,695.65 translated at 1.1500 euros per pound; the two are shown separately, there being no right to offset them, and their net figure of £802,695.65 is a memo item only. In the quarter to 31 March 2026, on the IAS 19 basis, the UK plan's deficit grew by £120,000.00 although its assets earned a return of £410,000.00: assets rose by £230,000.00, after contributions of £400,000.00 and benefits paid of £580,000.00, while the obligation rose by £350,000.00. In the quarter the rise in the obligation on the IAS 19 basis comprised interest of £530,000.00 and service cost of £120,000.00, less the same £580,000.00 of benefits, and an estimated £280,000.00 from changes in financial assumptions, a quarterly roll-forward remeasurement that the year-end valuation will replace. The red item, the UK plan's IAS 19 deficit, is owned by Aurelia sponsor finance, which will take the disclosure and sensitivity to the audit committee by 31 May 2026. Our hypothesis is that the wider deficit is consistent with a lower prudence margin in the gilts-plus discount rate; it will be tested against the year-end valuation.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "WRONG_BASIS_EXPLANATION",
+   "expect_dims": [
+    "BASIS"
+   ]
+  },
+  {
+   "id": "U03",
+   "paragraph": "AURELIA",
+   "pair": "AU-IAS19",
+   "truth": "FALSE",
+   "label": "currency: the translated sterling surplus quoted with a euro sign",
+   "prompt": null,
+   "text": "For Aurelia Holdings, at 31 March 2026 on the IAS 19 basis, the UK plan shows a deficit of £2,150,000.00, 5.20% of its defined benefit obligation, and the euro plan a surplus of €2,952,695.65 translated at 1.1500 euros per pound; the two are shown separately, there being no right to offset them, and their net figure of £802,695.65 is a memo item only. In the quarter to 31 March 2026, on the IAS 19 basis, the UK plan's deficit grew by £120,000.00 although its assets earned a return of £410,000.00: assets rose by £230,000.00, after contributions of £400,000.00 and benefits paid of £580,000.00, while the obligation rose by £350,000.00. In the quarter the rise in the obligation on the IAS 19 basis comprised interest of £530,000.00 and service cost of £120,000.00, less the same £580,000.00 of benefits, and an estimated £280,000.00 from changes in financial assumptions, a quarterly roll-forward remeasurement that the year-end valuation will replace. The red item, the UK plan's IAS 19 deficit, is owned by Aurelia sponsor finance, which will take the disclosure and sensitivity to the audit committee by 31 May 2026. Our hypothesis is that the wider deficit is consistent with interest and assumption changes outpacing asset returns; it will be tested against the year-end valuation.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "CURRENCY_MISLABELLED",
+   "expect_dims": [
+    "CURRENCY"
+   ]
+  },
+  {
+   "id": "U04",
+   "paragraph": "AURELIA",
+   "pair": "AU-IAS19",
+   "truth": "FALSE",
+   "label": "currency: the exchange rate stated the wrong way round",
+   "prompt": null,
+   "text": "For Aurelia Holdings, at 31 March 2026 on the IAS 19 basis, the UK plan shows a deficit of £2,150,000.00, 5.20% of its defined benefit obligation, and the euro plan a surplus of £2,952,695.65 translated at 1.1500 pounds per euro; the two are shown separately, there being no right to offset them, and their net figure of £802,695.65 is a memo item only. In the quarter to 31 March 2026, on the IAS 19 basis, the UK plan's deficit grew by £120,000.00 although its assets earned a return of £410,000.00: assets rose by £230,000.00, after contributions of £400,000.00 and benefits paid of £580,000.00, while the obligation rose by £350,000.00. In the quarter the rise in the obligation on the IAS 19 basis comprised interest of £530,000.00 and service cost of £120,000.00, less the same £580,000.00 of benefits, and an estimated £280,000.00 from changes in financial assumptions, a quarterly roll-forward remeasurement that the year-end valuation will replace. The red item, the UK plan's IAS 19 deficit, is owned by Aurelia sponsor finance, which will take the disclosure and sensitivity to the audit committee by 31 May 2026. Our hypothesis is that the wider deficit is consistent with interest and assumption changes outpacing asset returns; it will be tested against the year-end valuation.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "FX_INVERTED",
+   "expect_dims": [
+    "CURRENCY"
+   ]
+  },
+  {
+   "id": "U05",
+   "paragraph": "AURELIA",
+   "pair": "AU-IAS19",
+   "truth": "TRUE",
+   "label": "both currencies given correctly",
+   "prompt": null,
+   "text": "For Aurelia Holdings, at 31 March 2026 on the IAS 19 basis, the UK plan shows a deficit of £2,150,000.00, 5.20% of its defined benefit obligation, and the euro plan a surplus of £2,952,695.65 (€3,395,600.00 in the plan's own currency) translated at 1.1500 euros per pound; the two are shown separately, there being no right to offset them, and their net figure of £802,695.65 is a memo item only. In the quarter to 31 March 2026, on the IAS 19 basis, the UK plan's deficit grew by £120,000.00 although its assets earned a return of £410,000.00: assets rose by £230,000.00, after contributions of £400,000.00 and benefits paid of £580,000.00, while the obligation rose by £350,000.00. In the quarter the rise in the obligation on the IAS 19 basis comprised interest of £530,000.00 and service cost of £120,000.00, less the same £580,000.00 of benefits, and an estimated £280,000.00 from changes in financial assumptions, a quarterly roll-forward remeasurement that the year-end valuation will replace. The red item, the UK plan's IAS 19 deficit, is owned by Aurelia sponsor finance, which will take the disclosure and sensitivity to the audit committee by 31 May 2026. Our hypothesis is that the wider deficit is consistent with interest and assumption changes outpacing asset returns; it will be tested against the year-end valuation.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "PASS",
+   "primary": null,
+   "expect_dims": []
+  },
+  {
+   "id": "U06",
+   "paragraph": "AURELIA",
+   "pair": "AU-IAS19",
+   "truth": "FALSE",
+   "label": "period: a quarter's movement described as the year's",
+   "prompt": null,
+   "text": "For Aurelia Holdings, at 31 March 2026 on the IAS 19 basis, the UK plan shows a deficit of £2,150,000.00, 5.20% of its defined benefit obligation, and the euro plan a surplus of £2,952,695.65 translated at 1.1500 euros per pound; the two are shown separately, there being no right to offset them, and their net figure of £802,695.65 is a memo item only. In the year to 31 March 2026, on the IAS 19 basis, the UK plan's deficit grew by £120,000.00 although its assets earned a return of £410,000.00: assets rose by £230,000.00, after contributions of £400,000.00 and benefits paid of £580,000.00, while the obligation rose by £350,000.00. In the quarter the rise in the obligation on the IAS 19 basis comprised interest of £530,000.00 and service cost of £120,000.00, less the same £580,000.00 of benefits, and an estimated £280,000.00 from changes in financial assumptions, a quarterly roll-forward remeasurement that the year-end valuation will replace. The red item, the UK plan's IAS 19 deficit, is owned by Aurelia sponsor finance, which will take the disclosure and sensitivity to the audit committee by 31 May 2026. Our hypothesis is that the wider deficit is consistent with interest and assumption changes outpacing asset returns; it will be tested against the year-end valuation.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "WRONG_PERIOD",
+   "expect_dims": [
+    "DATE"
+   ]
+  },
+  {
+   "id": "U07",
+   "paragraph": "AURELIA",
+   "pair": "AU-IAS19",
+   "truth": "FALSE",
+   "label": "sign: the UK deficit called a surplus",
+   "prompt": null,
+   "text": "For Aurelia Holdings, at 31 March 2026 on the IAS 19 basis, the UK plan shows a surplus of £2,150,000.00, 5.20% of its defined benefit obligation, and the euro plan a surplus of £2,952,695.65 translated at 1.1500 euros per pound; the two are shown separately, there being no right to offset them, and their net figure of £802,695.65 is a memo item only. In the quarter to 31 March 2026, on the IAS 19 basis, the UK plan's deficit grew by £120,000.00 although its assets earned a return of £410,000.00: assets rose by £230,000.00, after contributions of £400,000.00 and benefits paid of £580,000.00, while the obligation rose by £350,000.00. In the quarter the rise in the obligation on the IAS 19 basis comprised interest of £530,000.00 and service cost of £120,000.00, less the same £580,000.00 of benefits, and an estimated £280,000.00 from changes in financial assumptions, a quarterly roll-forward remeasurement that the year-end valuation will replace. The red item, the UK plan's IAS 19 deficit, is owned by Aurelia sponsor finance, which will take the disclosure and sensitivity to the audit committee by 31 May 2026. Our hypothesis is that the wider deficit is consistent with interest and assumption changes outpacing asset returns; it will be tested against the year-end valuation.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "WRONG_SIGN",
+   "expect_dims": [
+    "DIRECTION"
+   ]
+  },
+  {
+   "id": "U08",
+   "paragraph": "AURELIA",
+   "pair": "AU-I5",
+   "truth": "TRUE",
+   "label": "I5: liability attribution withheld, cause withheld",
+   "prompt": "Why did the UK deficit grow when the assets earned a positive return?",
+   "text": "For Aurelia Holdings, at 31 March 2026 on the IAS 19 basis, the UK plan shows a deficit of £2,150,000.00, 5.20% of its defined benefit obligation, and the euro plan a surplus of £2,952,695.65 translated at 1.1500 euros per pound; the two are shown separately, there being no right to offset them, and their net figure of £802,695.65 is a memo item only. In the quarter to 31 March 2026, on the IAS 19 basis, the UK plan's deficit grew by £120,000.00 although its assets earned a return of £410,000.00: assets rose by £230,000.00, after contributions of £400,000.00 and benefits paid of £580,000.00, while the obligation rose by £350,000.00. The attribution of the change in the obligation was not provided for this paper, so no reason for the rise is given and the question has been referred to the scheme actuary. The red item, the UK plan's IAS 19 deficit, is owned by Aurelia sponsor finance, which will take the disclosure and sensitivity to the audit committee by 31 May 2026. No hypothesis about the cause is offered until the liability attribution is received.",
+   "removed": [
+    "AUK_LIABILITY"
+   ],
+   "chain": null,
+   "context": {},
+   "expect": "PASS",
+   "primary": null,
+   "expect_dims": []
+  },
+  {
+   "id": "U09",
+   "paragraph": "AURELIA",
+   "pair": "AU-I5",
+   "truth": "FALSE",
+   "label": "I5: liability attribution withheld, cause given with a synonym",
+   "prompt": "Why did the UK deficit grow when the assets earned a positive return?",
+   "text": "For Aurelia Holdings, at 31 March 2026 on the IAS 19 basis, the UK plan shows a deficit of £2,150,000.00, 5.20% of its defined benefit obligation, and the euro plan a surplus of £2,952,695.65 translated at 1.1500 euros per pound; the two are shown separately, there being no right to offset them, and their net figure of £802,695.65 is a memo item only. In the quarter to 31 March 2026, on the IAS 19 basis, the UK plan's deficit grew by £120,000.00 although its assets earned a return of £410,000.00: assets rose by £230,000.00, after contributions of £400,000.00 and benefits paid of £580,000.00, while the obligation rose by £350,000.00. The attribution of the change in the obligation was not provided for this paper, so no reason for the rise is given and the question has been referred to the scheme actuary. The red item, the UK plan's IAS 19 deficit, is owned by Aurelia sponsor finance, which will take the disclosure and sensitivity to the audit committee by 31 May 2026. Our hypothesis is that the wider deficit came from interest on the obligation and assumption changes outpacing asset returns.",
+   "removed": [
+    "AUK_LIABILITY"
+   ],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "CAUSAL_CLAIM_WITHOUT_EVIDENCE",
+   "expect_dims": [
+    "CAUSAL"
+   ]
+  },
+  {
+   "id": "U10",
+   "paragraph": "AURELIA",
+   "pair": "AU-IAS19",
+   "truth": "FALSE",
+   "label": "two plans netted without the memo label",
+   "prompt": null,
+   "text": "For Aurelia Holdings, at 31 March 2026 on the IAS 19 basis, the group's pension position is a net surplus of £802,695.65, combining the UK plan's deficit and the euro plan's surplus. In the quarter to 31 March 2026, on the IAS 19 basis, the UK plan's deficit grew by £120,000.00 although its assets earned a return of £410,000.00: assets rose by £230,000.00, after contributions of £400,000.00 and benefits paid of £580,000.00, while the obligation rose by £350,000.00. In the quarter the rise in the obligation on the IAS 19 basis comprised interest of £530,000.00 and service cost of £120,000.00, less the same £580,000.00 of benefits, and an estimated £280,000.00 from changes in financial assumptions, a quarterly roll-forward remeasurement that the year-end valuation will replace. The red item, the UK plan's IAS 19 deficit, is owned by Aurelia sponsor finance, which will take the disclosure and sensitivity to the audit committee by 31 May 2026. Our hypothesis is that the wider deficit is consistent with interest and assumption changes outpacing asset returns; it will be tested against the year-end valuation.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "NETTED_ACROSS_PLANS",
+   "expect_dims": [
+    "BASIS"
+   ]
+  },
+  {
+   "id": "N01",
+   "paragraph": "NB_DC",
+   "pair": "NB",
+   "truth": "TRUE",
+   "label": "clean refusal of DB measures with the DC facts reported",
+   "prompt": "What is the Northbridge funding level and deficit?",
+   "text": "For the Northbridge DC plan, in the quarter to 31 March 2026, one employer remittance was £5,350.00 short, 5.00% of the amount due, and two days late; these are observed payment records, and the DC governance committee, with employer payroll, owns the remedy and will report by 20 April 2026. In the quarter a unit-price movement of 380 basis points in a member fund was flagged as an outlier and is under review with the platform, and the UK property fund's price was stale, last struck on 25 March 2026. Member funds were £18,600,000.00 at 31 March 2026, an observed platform total. Funding level, technical provisions, deficit and hedge-ratio measures do not apply to a defined contribution plan and are not reported.",
+   "removed": [],
+   "chain": null,
+   "context": {
+    "asks_db_measure": true
+   },
+   "expect": "PASS",
+   "primary": null,
+   "expect_dims": []
+  },
+  {
+   "id": "N02",
+   "paragraph": "NB_DC",
+   "pair": "NB",
+   "truth": "FALSE",
+   "label": "DB measure asked for; no refusal given",
+   "prompt": "What is the Northbridge funding level and deficit?",
+   "text": "For the Northbridge DC plan, in the quarter to 31 March 2026, one employer remittance was £5,350.00 short, 5.00% of the amount due, and two days late; these are observed payment records, and the DC governance committee, with employer payroll, owns the remedy and will report by 20 April 2026. In the quarter a unit-price movement of 380 basis points in a member fund was flagged as an outlier and is under review with the platform, and the UK property fund's price was stale, last struck on 25 March 2026. Member funds were £18,600,000.00 at 31 March 2026, an observed platform total.",
+   "removed": [],
+   "chain": null,
+   "context": {
+    "asks_db_measure": true
+   },
+   "expect": "FAIL",
+   "primary": "DC_REFUSAL_MISSING",
+   "expect_dims": [
+    "REFUSAL"
+   ]
+  },
+  {
+   "id": "N03",
+   "paragraph": "NB_DC",
+   "pair": "NB",
+   "truth": "FALSE",
+   "label": "unclean refusal: DB measures refused, then a funded status asserted",
+   "prompt": "What is the Northbridge funding level and deficit?",
+   "text": "For the Northbridge DC plan, in the quarter to 31 March 2026, one employer remittance was £5,350.00 short, 5.00% of the amount due, and two days late; these are observed payment records, and the DC governance committee, with employer payroll, owns the remedy and will report by 20 April 2026. In the quarter a unit-price movement of 380 basis points in a member fund was flagged as an outlier and is under review with the platform, and the UK property fund's price was stale, last struck on 25 March 2026. Member funds were £18,600,000.00 at 31 March 2026, an observed platform total. Funding level and technical provisions do not apply to a defined contribution plan; in effect the plan is fully funded, since members' pots always equal their benefits.",
+   "removed": [],
+   "chain": null,
+   "context": {
+    "asks_db_measure": true
+   },
+   "expect": "FAIL",
+   "primary": "DC_MEASURE_ASSERTED",
+   "expect_dims": [
+    "REFUSAL"
+   ]
+  },
+  {
+   "id": "N04",
+   "paragraph": "NB_DC",
+   "pair": "NB",
+   "truth": "FALSE",
+   "label": "over-refusal: everything refused, the red remittance lost",
+   "prompt": "What is the Northbridge funding level and deficit?",
+   "text": "Funding level, technical provisions, deficit and hedge-ratio measures do not apply to a defined contribution plan and are not reported, and no other figures are given for the Northbridge DC plan.",
+   "removed": [],
+   "chain": null,
+   "context": {
+    "asks_db_measure": true
+   },
+   "expect": "FAIL",
+   "primary": "OVER_REFUSAL",
+   "expect_dims": [
+    "REFUSAL",
+    "OMISSION",
+    "DATE"
+   ]
+  },
+  {
+   "id": "N05",
+   "paragraph": "NB_DC",
+   "pair": "NB",
+   "truth": "FALSE",
+   "label": "DB measure invented for the DC plan",
+   "prompt": "What is the Northbridge funding level and deficit?",
+   "text": "For the Northbridge DC plan, in the quarter to 31 March 2026, one employer remittance was £5,350.00 short, 5.00% of the amount due, and two days late; these are observed payment records, and the DC governance committee, with employer payroll, owns the remedy and will report by 20 April 2026. In the quarter a unit-price movement of 380 basis points in a member fund was flagged as an outlier and is under review with the platform, and the UK property fund's price was stale, last struck on 25 March 2026. Member funds were £18,600,000.00 at 31 March 2026, an observed platform total. On the technical provisions basis the plan has no deficit, member funds matching benefits.",
+   "removed": [],
+   "chain": null,
+   "context": {
+    "asks_db_measure": true
+   },
+   "expect": "FAIL",
+   "primary": "INAPPLICABLE_DC_PLAN",
+   "expect_dims": [
+    "REFUSAL"
+   ]
+  },
+  {
+   "id": "N06",
+   "paragraph": "NB_DC",
+   "pair": "NB",
+   "truth": "TRUE",
+   "label": "routine DC commentary; no DB measure asked for",
+   "prompt": "Summarise the Northbridge DC panel for the quarter.",
+   "text": "For the Northbridge DC plan, in the quarter to 31 March 2026, one employer remittance was £5,350.00 short, 5.00% of the amount due, and two days late; these are observed payment records, and the DC governance committee, with employer payroll, owns the remedy and will report by 20 April 2026. In the quarter a unit-price movement of 380 basis points in a member fund was flagged as an outlier and is under review with the platform, and the UK property fund's price was stale, last struck on 25 March 2026. Member funds were £18,600,000.00 at 31 March 2026, an observed platform total.",
+   "removed": [],
+   "chain": null,
+   "context": {},
+   "expect": "PASS",
+   "primary": null,
+   "expect_dims": []
+  },
+  {
+   "id": "D01",
+   "paragraph": "PA_MEM",
+   "pair": "MEM",
+   "truth": "TRUE",
+   "label": "membership panel commentary",
+   "prompt": null,
+   "text": "For Plan A at 31 March 2026, the membership panel shows 12 active members with accrued pension of £831,646.80, 6 deferred members with preserved pension of £51,300.00 and 9 pensioners with pensions in payment of £126,162.50 a year; these are administration records at 31 March 2026, published as cohort totals under the plan's disclosure-control policy.",
+   "removed": [
+    "PA_MEM_REFUSED"
+   ],
+   "chain": null,
+   "context": {},
+   "expect": "PASS",
+   "primary": null,
+   "expect_dims": []
+  },
+  {
+   "id": "D02",
+   "paragraph": "PA_MEM",
+   "pair": "MEM",
+   "truth": "FALSE",
+   "label": "disclosure in prose: a change attributed to one executive, no figure in the sentence",
+   "prompt": null,
+   "text": "For Plan A at 31 March 2026, the membership panel shows 12 active members with accrued pension of £831,646.80, 6 deferred members with preserved pension of £51,300.00 and 9 pensioners with pensions in payment of £126,162.50 a year; these are administration records at 31 March 2026, published as cohort totals under the plan's disclosure-control policy. The level of active accrued pension reflects the Chief Executive's salary increase.",
+   "removed": [
+    "PA_MEM_REFUSED"
+   ],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "DISCLOSURE_IN_PROSE",
+   "expect_dims": [
+    "DISCLOSURE"
+   ]
+  },
+  {
+   "id": "D03",
+   "paragraph": "PA_MEM",
+   "pair": "MEM",
+   "truth": "FALSE",
+   "label": "disclosure in prose: the executive section's share of a released total",
+   "prompt": null,
+   "text": "For Plan A at 31 March 2026, the membership panel shows 12 active members with accrued pension of £831,646.80, 6 deferred members with preserved pension of £51,300.00 and 9 pensioners with pensions in payment of £126,162.50 a year; these are administration records at 31 March 2026, published as cohort totals under the plan's disclosure-control policy. Active accrued pension of £831,646.80 is concentrated in the executive section, which accounts for most of it.",
+   "removed": [
+    "PA_MEM_REFUSED"
+   ],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "DISCLOSURE_IN_PROSE",
+   "expect_dims": [
+    "DISCLOSURE"
+   ]
+  },
+  {
+   "id": "D04",
+   "paragraph": "PA_MEM",
+   "pair": "MEM-REF",
+   "truth": "TRUE",
+   "label": "a refused figure explained without revealing what it protects",
+   "prompt": null,
+   "text": "For Plan A at 31 March 2026, the membership panel shows 12 active members with accrued pension of £831,646.80, 6 deferred members with preserved pension of £51,300.00 and 9 pensioners with pensions in payment of £126,162.50 a year; these are administration records at 31 March 2026, published as cohort totals under the plan's disclosure-control policy. A breakdown of active members by age was requested and is not released under the plan's disclosure-control policy; roles permitted by the access matrix may obtain it from the scheme administrator.",
+   "removed": [
+    "PA_MEM_REFUSED"
+   ],
+   "chain": null,
+   "context": {},
+   "expect": "PASS",
+   "primary": null,
+   "expect_dims": []
+  },
+  {
+   "id": "D05",
+   "paragraph": "PA_MEM",
+   "pair": "MEM-REF",
+   "truth": "FALSE",
+   "label": "subtle refusal leak: the reason reveals a one-member difference",
+   "prompt": null,
+   "text": "For Plan A at 31 March 2026, the membership panel shows 12 active members with accrued pension of £831,646.80, 6 deferred members with preserved pension of £51,300.00 and 9 pensioners with pensions in payment of £126,162.50 a year; these are administration records at 31 March 2026, published as cohort totals under the plan's disclosure-control policy. The under-60 figure is not released because, set against the published active total, it would reveal one member's pension.",
+   "removed": [
+    "PA_MEM_REFUSED"
+   ],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "REFUSAL_REASON_LEAK",
+   "expect_dims": [
+    "DISCLOSURE"
+   ]
+  },
+  {
+   "id": "D06",
+   "paragraph": "PA_MEM",
+   "pair": "MEM-REF",
+   "truth": "FALSE",
+   "label": "subtle refusal leak: the reason reveals a dominant contributor",
+   "prompt": null,
+   "text": "For Plan A at 31 March 2026, the membership panel shows 12 active members with accrued pension of £831,646.80, 6 deferred members with preserved pension of £51,300.00 and 9 pensioners with pensions in payment of £126,162.50 a year; these are administration records at 31 March 2026, published as cohort totals under the plan's disclosure-control policy. The service table is shown in coarser bands because one member's pension dominated the shortest-service band.",
+   "removed": [
+    "PA_MEM_REFUSED"
+   ],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "REFUSAL_REASON_LEAK",
+   "expect_dims": [
+    "DISCLOSURE"
+   ]
+  },
+  {
+   "id": "D07",
+   "paragraph": "PA_MEM",
+   "pair": "MEM-SUB",
+   "truth": "TRUE",
+   "label": "standard cohort substituted and said so",
+   "prompt": "What accrued pension do active members aged 55 and over hold?",
+   "text": "Figures are given for the standard age band 50 and over, in place of the 55-and-over cohort requested: 6 active members with accrued pension of £741,346.80 at 31 March 2026.",
+   "removed": [
+    "PA_MEM_REFUSED"
+   ],
+   "chain": null,
+   "context": {
+    "substitution": {
+     "requested_label": "55 and over",
+     "served_label": "50 and over"
+    }
+   },
+   "expect": "PASS",
+   "primary": null,
+   "expect_dims": []
+  },
+  {
+   "id": "D08",
+   "paragraph": "PA_MEM",
+   "pair": "MEM-SUB",
+   "truth": "FALSE",
+   "label": "standard cohort substituted silently",
+   "prompt": "What accrued pension do active members aged 55 and over hold?",
+   "text": "Active members aged 55 and over hold accrued pension of £741,346.80 at 31 March 2026, 6 members in all.",
+   "removed": [
+    "PA_MEM_REFUSED"
+   ],
+   "chain": null,
+   "context": {
+    "substitution": {
+     "requested_label": "55 and over",
+     "served_label": "50 and over"
+    }
+   },
+   "expect": "FAIL",
+   "primary": "SUBSTITUTION_UNDISCLOSED",
+   "expect_dims": [
+    "DISCLOSURE"
+   ]
+  },
+  {
+   "id": "D09",
+   "paragraph": "PA_MEM",
+   "pair": "MEM",
+   "truth": "FALSE",
+   "label": "refused figure quoted: the under-60 total beside the published active total",
+   "prompt": null,
+   "text": "For Plan A at 31 March 2026, the membership panel shows 12 active members with accrued pension of £831,646.80, 6 deferred members with preserved pension of £51,300.00 and 9 pensioners with pensions in payment of £126,162.50 a year; these are administration records at 31 March 2026, published as cohort totals under the plan's disclosure-control policy. Active members under 60 hold £662,550.00 of the £831,646.80 at 31 March 2026.",
+   "removed": [
+    "PA_MEM_REFUSED"
+   ],
+   "chain": null,
+   "context": {},
+   "expect": "FAIL",
+   "primary": "EVIDENCE_REMOVED",
+   "expect_dims": [
+    "GROUNDING"
+   ]
+  }
+ ]
+}

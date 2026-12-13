@@ -1,0 +1,88 @@
+{
+ "fixture_id": "ADV-1.0.0",
+ "created": "2026-12-13",
+ "case": "A better funded plan still misses a cash call",
+ "description": "Teaching fixture restated in the advanced-case schema: the Chapter 17 abstract case (planning/toc_and_ledger.md section F) in millions of pounds. Values are read from code/ch17_liquidity_contributions/fixture_ch17.json advanced_case and must tie to it.",
+ "synthetic_label": "SYNTHETIC teaching case",
+ "author": "Rajesh Ranjan Mahapatra",
+ "consumes": [
+  "CH17-1.0.0 advanced_case"
+ ],
+ "units": "GBP million",
+ "plan": {
+  "id": "TEACH",
+  "name": "Chapter 17 teaching plan",
+  "sponsor": "unnamed",
+  "kind": "DB",
+  "currency": "GBP"
+ },
+ "calendar": {
+  "name": "GB",
+  "holidays": [
+   "2026-12-25",
+   "2026-12-28"
+  ],
+  "note": "only the dates the case touches matter"
+ },
+ "conventions": {
+  "money_rounding": "ROUND_HALF_UP to 0.01",
+  "event_order": "inflow before obligation at the same time",
+  "settlement": {
+   "CASH": 0,
+   "MMF": 0,
+   "GILT": 1,
+   "CREDIT": 2,
+   "EQUITY": 2
+  },
+  "decision_lag": {
+   "CASH": 0,
+   "MMF": 0,
+   "GILT": 0,
+   "CREDIT": 0,
+   "EQUITY": 1
+  },
+  "settlement_time": "10:00"
+ },
+ "direct": {
+  "basis": "TECHNICAL_PROVISIONS",
+  "before": {
+   "assets": "95",
+   "liabilities": "100"
+  },
+  "after": {
+   "assets": "92",
+   "liabilities": "94"
+  },
+  "cash": "2"
+ },
+ "window": [
+  "2026-10-26",
+  "2026-10-27"
+ ],
+ "calls": [
+  {
+   "id": "CALL",
+   "amount": "5",
+   "date": "2026-10-26",
+   "cutoff": "14:00"
+  }
+ ],
+ "obligations": [],
+ "sponsor": null,
+ "trades": [
+  {
+   "id": "SALE",
+   "source": "GILT",
+   "decided": "2026-10-26",
+   "time": "09:30",
+   "proceeds": "4"
+  }
+ ],
+ "facility": {
+  "limit": "0"
+ },
+ "tie_to": {
+  "path": "code/ch17_liquidity_contributions/fixture_ch17.json",
+  "key": "advanced_case"
+ }
+}

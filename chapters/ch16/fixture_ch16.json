@@ -1,0 +1,992 @@
+{
+  "fixture_id": "CH16-1.0.0",
+  "created": "2026-12-12",
+  "description": "SYNTHETIC accounting-presentation inputs for Chapter 16: the Plan A, MLDB and Aurelia IAS 19 bridges pinned from CH13-1.0.0 (themselves from CH11/CH12), Plan A closing cash flows and revaluations from CH12/CH14 for the disclosure note, and the Chapter 16 presentation policy, US GAAP comparison inputs, IFRIC 14 scenarios, Northbridge DC figures and acceptance panels",
+  "evidence_label": "derived under stated assumptions",
+  "synthetic_label": "SYNTHETIC (teaching values; no financial statements, actuarial report, member, market or regulator figure)",
+  "consumes": {
+    "CH10-1.0.0": "code/ch10_measurement_bases/fixture_ch10.json",
+    "CH11-1.0.0": "code/ch11_asset_data/fixture_ch11.json",
+    "CH12-1.0.0": "code/ch12_roll_forward/fixture_ch12.json",
+    "CH13-1.0.0": "code/ch13_funding_bridge/fixture_ch13.json",
+    "CH14-1.0.0": "code/ch14_hedge_effectiveness/fixture_ch14.json",
+    "CH15-1.0.0": "code/ch15_stale_observations/fixture_ch15.json"
+  },
+  "reporting_period": {
+    "label": "FY2025/26",
+    "start": "2025-04-01",
+    "end": "2026-03-31",
+    "opening_measurement_date": "2025-03-31",
+    "closing_measurement_date": "2026-03-31",
+    "day_count": "ACT/365F",
+    "note": "the sponsor's annual reporting period; opening balances are measured at the close of 31 March 2025 and closing balances at 31 March 2026"
+  },
+  "standards_in_force": {
+    "IAS_19": "IAS 19 (2011, as amended); IFRS 18 consequential amendments to para 134 not applied: IFRS 18 is effective for annual periods beginning on or after 1 January 2027 and the SYNTHETIC sponsor has not early-applied it, so IAS 1 governs line-item presentation for FY2025/26",
+    "ASC_715": "FASB ASC 715 as amended by ASU 2017-07 (service cost with other compensation; other components outside income from operations)",
+    "FRS_102_S28": "FRS 102 Section 28 (September 2024 edition)",
+    "IAS_21": "IAS 21 paras 39-41, 48"
+  },
+  "bases": {
+    "IAS_19": {
+      "statements": [
+        "BS",
+        "PL",
+        "OCI",
+        "CASH",
+        "CTR"
+      ]
+    },
+    "FRS_102_S28": {
+      "statements": [
+        "BS",
+        "PL",
+        "OCI",
+        "CASH",
+        "CTR"
+      ]
+    },
+    "ASC_715": {
+      "statements": [
+        "BS",
+        "PL",
+        "OCI",
+        "CASH",
+        "AOCI"
+      ]
+    },
+    "IAS_19_DC": {
+      "statements": [
+        "BS",
+        "PL",
+        "CASH"
+      ]
+    },
+    "TECHNICAL_PROVISIONS": {
+      "statements": [],
+      "note": "a funding basis: never a basis for a sponsor accounting worksheet"
+    }
+  },
+  "plan_a": {
+    "entity": "Mercia Clearing Bank plc (sponsor of Mercia Staff Plan A)",
+    "plan_type": "DB",
+    "currency": "GBP",
+    "ias19_bridge": {
+      "currency": "GBP",
+      "assets_opening": "4176894",
+      "dbo_opening": "4647598.62",
+      "assets_closing": "4650000",
+      "dbo_closing": "4309847.59",
+      "discount_rate_opening": "0.0555",
+      "items": {
+        "NET_INTEREST": {
+          "assets": "233434.00",
+          "dbo": "256813.96"
+        },
+        "SERVICE_COST": {
+          "assets": "0",
+          "dbo": "104860.00"
+        },
+        "CONTRIBUTIONS": {
+          "assets": "476000",
+          "dbo": "0"
+        },
+        "ADMIN_EXPENSES": {
+          "assets": "-18000",
+          "dbo": "0"
+        },
+        "BENEFITS_PAID": {
+          "assets": "-171300",
+          "dbo": "-171300"
+        },
+        "SETTLEMENT_PAYMENT": {
+          "assets": "-45000",
+          "dbo": "-45000"
+        },
+        "SETTLEMENT_GAIN_LOSS": {
+          "assets": "0",
+          "dbo": "-7360.00"
+        },
+        "PAST_SERVICE_COST": {
+          "assets": "0",
+          "dbo": "0.00"
+        },
+        "RETURN_ON_ASSETS_EXCESS": {
+          "assets": "-2028.00",
+          "dbo": "0"
+        },
+        "EXPERIENCE": {
+          "assets": "0",
+          "dbo": "-10776.58"
+        },
+        "DEMOGRAPHIC_ASSUMPTION": {
+          "assets": "0",
+          "dbo": "-115261.53"
+        },
+        "FINANCIAL_ASSUMPTION_DISCOUNT": {
+          "assets": "0",
+          "dbo": "-336201.48"
+        },
+        "FINANCIAL_ASSUMPTION_INFLATION": {
+          "assets": "0",
+          "dbo": "-13525.40"
+        },
+        "FX_TRANSLATION": {
+          "assets": "0",
+          "dbo": "0"
+        }
+      }
+    },
+    "tp_closing": {
+      "assets": "4650000",
+      "technical_provisions": "4784238.86",
+      "deficit": "-134238.86"
+    },
+    "actual_return_net_of_investment_costs": "231406",
+    "asset_flows": [
+      {
+        "ref": "A-001c",
+        "date": "2025-04-30",
+        "line": "BENEFITS_PAID",
+        "code": "PENSION",
+        "amount": "-9275"
+      },
+      {
+        "ref": "A-001a",
+        "date": "2025-04-30",
+        "line": "CONTRIBUTIONS",
+        "code": "CONTRIB_ER",
+        "amount": "8000"
+      },
+      {
+        "ref": "A-001b",
+        "date": "2025-04-30",
+        "line": "CONTRIBUTIONS",
+        "code": "CONTRIB_EE",
+        "amount": "2500"
+      },
+      {
+        "ref": "A-002c",
+        "date": "2025-05-31",
+        "line": "BENEFITS_PAID",
+        "code": "PENSION",
+        "amount": "-9275"
+      },
+      {
+        "ref": "A-002a",
+        "date": "2025-05-31",
+        "line": "CONTRIBUTIONS",
+        "code": "CONTRIB_ER",
+        "amount": "8000"
+      },
+      {
+        "ref": "A-002b",
+        "date": "2025-05-31",
+        "line": "CONTRIBUTIONS",
+        "code": "CONTRIB_EE",
+        "amount": "2500"
+      },
+      {
+        "ref": "A-X2506",
+        "date": "2025-06-30",
+        "line": "ADMIN_EXPENSES",
+        "code": "ADMIN_EXP",
+        "amount": "-4500"
+      },
+      {
+        "ref": "A-LS01",
+        "date": "2025-06-30",
+        "line": "BENEFITS_PAID",
+        "code": "LUMPSUM",
+        "amount": "-60000"
+      },
+      {
+        "ref": "A-003c",
+        "date": "2025-06-30",
+        "line": "BENEFITS_PAID",
+        "code": "PENSION",
+        "amount": "-9275"
+      },
+      {
+        "ref": "A-003a",
+        "date": "2025-06-30",
+        "line": "CONTRIBUTIONS",
+        "code": "CONTRIB_ER",
+        "amount": "8000"
+      },
+      {
+        "ref": "A-003b",
+        "date": "2025-06-30",
+        "line": "CONTRIBUTIONS",
+        "code": "CONTRIB_EE",
+        "amount": "2500"
+      },
+      {
+        "ref": "A-004c",
+        "date": "2025-07-31",
+        "line": "BENEFITS_PAID",
+        "code": "PENSION",
+        "amount": "-9275"
+      },
+      {
+        "ref": "A-004a",
+        "date": "2025-07-31",
+        "line": "CONTRIBUTIONS",
+        "code": "CONTRIB_ER",
+        "amount": "8000"
+      },
+      {
+        "ref": "A-004b",
+        "date": "2025-07-31",
+        "line": "CONTRIBUTIONS",
+        "code": "CONTRIB_EE",
+        "amount": "2500"
+      },
+      {
+        "ref": "A-005c",
+        "date": "2025-08-31",
+        "line": "BENEFITS_PAID",
+        "code": "PENSION",
+        "amount": "-9275"
+      },
+      {
+        "ref": "A-005a",
+        "date": "2025-08-31",
+        "line": "CONTRIBUTIONS",
+        "code": "CONTRIB_ER",
+        "amount": "8000"
+      },
+      {
+        "ref": "A-005b",
+        "date": "2025-08-31",
+        "line": "CONTRIBUTIONS",
+        "code": "CONTRIB_EE",
+        "amount": "2500"
+      },
+      {
+        "ref": "A-TO01",
+        "date": "2025-08-31",
+        "line": "SETTLEMENT_PAYMENT",
+        "code": "TRANSFER_OUT",
+        "amount": "-45000"
+      },
+      {
+        "ref": "A-X2509",
+        "date": "2025-09-30",
+        "line": "ADMIN_EXPENSES",
+        "code": "ADMIN_EXP",
+        "amount": "-4500"
+      },
+      {
+        "ref": "A-006c",
+        "date": "2025-09-30",
+        "line": "BENEFITS_PAID",
+        "code": "PENSION",
+        "amount": "-9275"
+      },
+      {
+        "ref": "A-006a",
+        "date": "2025-09-30",
+        "line": "CONTRIBUTIONS",
+        "code": "CONTRIB_ER",
+        "amount": "8000"
+      },
+      {
+        "ref": "A-006b",
+        "date": "2025-09-30",
+        "line": "CONTRIBUTIONS",
+        "code": "CONTRIB_EE",
+        "amount": "2500"
+      },
+      {
+        "ref": "A-007c",
+        "date": "2025-10-31",
+        "line": "BENEFITS_PAID",
+        "code": "PENSION",
+        "amount": "-9275"
+      },
+      {
+        "ref": "A-007a",
+        "date": "2025-10-31",
+        "line": "CONTRIBUTIONS",
+        "code": "CONTRIB_ER",
+        "amount": "8000"
+      },
+      {
+        "ref": "A-007b",
+        "date": "2025-10-31",
+        "line": "CONTRIBUTIONS",
+        "code": "CONTRIB_EE",
+        "amount": "2500"
+      },
+      {
+        "ref": "A-008c",
+        "date": "2025-11-30",
+        "line": "BENEFITS_PAID",
+        "code": "PENSION",
+        "amount": "-9275"
+      },
+      {
+        "ref": "A-008a",
+        "date": "2025-11-30",
+        "line": "CONTRIBUTIONS",
+        "code": "CONTRIB_ER",
+        "amount": "8000"
+      },
+      {
+        "ref": "A-008b",
+        "date": "2025-11-30",
+        "line": "CONTRIBUTIONS",
+        "code": "CONTRIB_EE",
+        "amount": "2500"
+      },
+      {
+        "ref": "A-DC01",
+        "date": "2025-12-15",
+        "line": "CONTRIBUTIONS",
+        "code": "CONTRIB_DEFICIT",
+        "amount": "350000"
+      },
+      {
+        "ref": "A-X2512",
+        "date": "2025-12-31",
+        "line": "ADMIN_EXPENSES",
+        "code": "ADMIN_EXP",
+        "amount": "-4500"
+      },
+      {
+        "ref": "A-009c",
+        "date": "2025-12-31",
+        "line": "BENEFITS_PAID",
+        "code": "PENSION",
+        "amount": "-9275"
+      },
+      {
+        "ref": "A-009a",
+        "date": "2025-12-31",
+        "line": "CONTRIBUTIONS",
+        "code": "CONTRIB_ER",
+        "amount": "8000"
+      },
+      {
+        "ref": "A-009b",
+        "date": "2025-12-31",
+        "line": "CONTRIBUTIONS",
+        "code": "CONTRIB_EE",
+        "amount": "2500"
+      },
+      {
+        "ref": "A-010c",
+        "date": "2026-01-31",
+        "line": "BENEFITS_PAID",
+        "code": "PENSION",
+        "amount": "-9275"
+      },
+      {
+        "ref": "A-010a",
+        "date": "2026-01-31",
+        "line": "CONTRIBUTIONS",
+        "code": "CONTRIB_ER",
+        "amount": "8000"
+      },
+      {
+        "ref": "A-010b",
+        "date": "2026-01-31",
+        "line": "CONTRIBUTIONS",
+        "code": "CONTRIB_EE",
+        "amount": "2500"
+      },
+      {
+        "ref": "A-011c",
+        "date": "2026-02-28",
+        "line": "BENEFITS_PAID",
+        "code": "PENSION",
+        "amount": "-9275"
+      },
+      {
+        "ref": "A-011a",
+        "date": "2026-02-28",
+        "line": "CONTRIBUTIONS",
+        "code": "CONTRIB_ER",
+        "amount": "8000"
+      },
+      {
+        "ref": "A-011b",
+        "date": "2026-02-28",
+        "line": "CONTRIBUTIONS",
+        "code": "CONTRIB_EE",
+        "amount": "2500"
+      },
+      {
+        "ref": "A-X2603",
+        "date": "2026-03-31",
+        "line": "ADMIN_EXPENSES",
+        "code": "ADMIN_EXP_ACCRUED",
+        "amount": "-4500"
+      },
+      {
+        "ref": "A-012c",
+        "date": "2026-03-31",
+        "line": "BENEFITS_PAID",
+        "code": "PENSION",
+        "amount": "-9275"
+      },
+      {
+        "ref": "A-012a",
+        "date": "2026-03-31",
+        "line": "CONTRIBUTIONS",
+        "code": "CONTRIB_ER_ACCRUED",
+        "amount": "8000"
+      },
+      {
+        "ref": "A-012b",
+        "date": "2026-03-31",
+        "line": "CONTRIBUTIONS",
+        "code": "CONTRIB_EE_ACCRUED",
+        "amount": "2500"
+      }
+    ],
+    "contributions_split": {
+      "employer_regular": "96000",
+      "employer_deficit": "350000",
+      "member": "30000",
+      "unpaid_at_period_end": {
+        "employer": "8000",
+        "member_withheld": "2500"
+      },
+      "note": "CH11 ledger: 12 x 8,000.00 employer regular (A-001a..A-012a), 12 x 2,500.00 member (A-001b..A-012b), deficit instalment 350,000.00 (A-DC01); March 2026 employer and member amounts unpaid at 31 March 2026"
+    },
+    "presentation_policy": {
+      "member_contributions": "IAS 19 para 93(a) practical expedient: member contributions are a fixed percentage of pay, independent of years of service, so they reduce service cost in the period (SYNTHETIC policy)",
+      "operating_lines": [
+        "CURRENT_SERVICE_COST_NET",
+        "PAST_SERVICE_COST_AND_SETTLEMENT",
+        "ADMINISTRATION_COSTS"
+      ],
+      "finance_lines": [
+        "NET_INTEREST"
+      ],
+      "admin_costs": "IAS 19 para 130: administration costs other than the costs of managing plan assets are not deducted from the return on plan assets; recognised in profit or loss within operating expenses (SYNTHETIC policy)",
+      "net_interest": "presented within finance costs (SYNTHETIC IAS 1 policy; IAS 19 para 134 leaves the line item to the entity)"
+    },
+    "ceiling": {
+      "opening_effect": "0",
+      "scenarios": {
+        "BASE_UNCONDITIONAL_REFUND": {
+          "ceiling": "SURPLUS",
+          "basis": "IFRIC 14 para 11(b) (CH13 synthetic deed clause)"
+        },
+        "SENSITIVITY_NO_REFUND": {
+          "ceiling": "0",
+          "basis": "CH13 sensitivity: no unconditional refund right; reduction in future contributions nil because the MFR future-service contribution 96,000.00 exceeds the entity's future service cost 61,900.00 (IFRIC 14 paras 20-21)"
+        }
+      }
+    },
+    "next_year_illustration": {
+      "period_start": "2026-04-01",
+      "period_end": "2027-03-31",
+      "opening_measurement_date": "2026-03-31",
+      "discount_rate": "0.0595",
+      "rate_note": "SYNTHETIC: the CH12 closing IAS 19 single equivalent rate 5.9493% rounded to 4 dp (the CH12 convention for an opening rate)",
+      "scope": "opening-balance interest only (no cash flows), to show where interest on the effect of the ceiling belongs"
+    },
+    "asc715": {
+      "expected_return_rate": "0.0650",
+      "market_related_value": "FAIR_VALUE",
+      "discount_rate": "0.0555",
+      "opening_aoci_net_loss": "612000",
+      "opening_aoci_prior_service_cost": "0",
+      "corridor_percent": "0.10",
+      "average_remaining_service_years": "12",
+      "settlement_accounting": "NOT_TRIGGERED",
+      "settlement_note": "SYNTHETIC policy threshold: settlement accounting only when settlements in the year exceed service cost plus interest cost (45,000.00 < 74,860.00 + 256,813.96); the transfer-out's 7,360.00 gain stays in the net gain or loss",
+      "expected_return_note": "SYNTHETIC long-term rate, net of expected plan administration costs; applied to fair value (market-related value = fair value) with each external flow weighted from its own date by the CH12/CH13 convention",
+      "aoci_note": "SYNTHETIC opening unrecognised net loss carried in AOCI at 31 March 2025 (pre-tax)"
+    },
+    "frs102": {
+      "entity": "Mercia Clearing Bank plc individual financial statements (SYNTHETIC: prepared under FRS 102)",
+      "note": "Section 28 measurement of Plan A matches IAS 19 for this year: same discount rate rule (28.17), projected unit credit (28.18), net interest (28.23(b)), remeasurement in OCI (28.23(d)), surplus to the extent recoverable (28.22)"
+    },
+    "disclosure": {
+      "closing_dbo_revalued": "4309847.5889604086746635723910059927993812293013850",
+      "sensitivity_dbo": {
+        "DISCOUNT_MINUS_50BP": "4734469.5562265777830528949850796388459012905764783",
+        "DISCOUNT_PLUS_50BP": "3939314.2493639831465478412892326938845133936396918",
+        "INFLATION_MINUS_50BP": "4213705.8181282080602505602634576098695211786562574",
+        "INFLATION_PLUS_50BP": "4375614.7106261258040959691414004677492097631602640",
+        "LONGEVITY_ONE_YEAR_SETBACK": "4411268.5345048261975327208637784347510884163458166"
+      },
+      "sensitivity_methods": "full revaluation through the CH10 engine via CH14 scenarios: nominal gilt curve (and so the IAS 19 curve) shifted in parallel; CPI forwards shifted in parallel with LPI caps and floors re-applied; longevity = CH10 IAS 19 basis with the technical-provisions mortality (one-year age setback, roughly one extra year of life expectancy)",
+      "cash_flows": {
+        "0": "112818.26991136194748603305275516121400720467502874",
+        "1": "113688.01732941630460059466516299244680827331316402",
+        "2": "114323.82804230432983369422294138384437581541569601",
+        "3": "114778.67333913041759843271344008892276100504972604",
+        "4": "131516.28130386223267102924046752172734345577962348",
+        "5": "132385.17692947191832805011678433196712456623307416",
+        "6": "133163.11201686851073443867529051947453140351180113",
+        "7": "153035.79209478833920392393521500956632800371450646",
+        "8": "153978.06102386370362061849524254825558959489570977",
+        "9": "205348.32196934065237207448398569551364474063317557",
+        "10": "207088.58378953371614227294166074386178377663202230",
+        "11": "242794.39093437520666453165674105446855624288886093",
+        "12": "244891.69997904812344135368929362081128346826496973",
+        "13": "258748.48418760669119610816322981745379916913421191",
+        "14": "292967.85071319657965262844772551561207744081983997",
+        "15": "308026.81980728165794562974802685063893741971576309",
+        "16": "310164.67024515157065222813141422869211517682987544",
+        "17": "345706.35529341381887202427116411655619360018129143",
+        "18": "347780.22397648171326898543256763786156311147773447",
+        "19": "378163.03101764427495732156526478264549608638604708",
+        "20": "389298.18497285660878541739477303535509089689041614",
+        "21": "412194.29265102171986867008507131882700505547674634",
+        "22": "438442.03797012520053999334314322015454087033507847",
+        "23": "439422.46756075523694891278395354822320300201419736",
+        "24": "459006.88491186894700656768541300700880606210008756",
+        "25": "459068.62031853087602824776863779858033364335464732",
+        "26": "458425.62427469856990715986977900655046853315241050",
+        "27": "457063.39010966428164928367589735453093929768981497",
+        "28": "454972.84094661663144050113880014650158045000513074",
+        "29": "469655.88672457879277285045119060420359335221546500",
+        "30": "466456.56010426287988604718088365448749211309459756",
+        "31": "462481.53056638353351073104840934114100684786106372",
+        "32": "457726.80474131610257257787821954614805692806718365",
+        "33": "452170.72719499384505171212305950985172073433390219",
+        "34": "445805.07058836953277476392998860030560908369643856",
+        "35": "438621.22202709270107812386397039450947404427900698",
+        "36": "430588.43756216187000735704593381041900375114243573",
+        "37": "421688.01156330829131593595741118359733065178710302",
+        "38": "411905.01341160932997979878158107276150551505568478",
+        "39": "401192.52559369906919967184821720907645856929705184",
+        "40": "389525.87915971598774842373217609416825515701969142",
+        "41": "376865.78582949747361083530305794303724265146507753",
+        "42": "363189.64522292844591050268819728648692803367011830",
+        "43": "348490.84430990829559927428788215444285578255153086",
+        "44": "332782.56439457885736143530388630186447717161908921",
+        "45": "316135.19074183784475785090621867333468631424669055",
+        "46": "298613.06157999469207376885593923479232498207537272",
+        "47": "280344.06173319227777072342456321794291065175411047",
+        "48": "261515.07669542891068209116867189507032996458183343",
+        "49": "242331.68262824724644219827951790740811042746206501",
+        "50": "223009.06271898899731199451004898900077272529762992",
+        "51": "204017.86455111707992391744941073792940776408544441",
+        "52": "185246.17041660955752894760178130744152715244698253",
+        "53": "166863.34793217771810565119405298524347459154558026",
+        "54": "149020.21509068519107016338325034088150891385414721",
+        "55": "131853.94062812230449444816960714572704951593680093",
+        "56": "115497.29938431060700019603280951155374301064564632",
+        "57": "100070.77473550264623376002089796722929145273851800",
+        "58": "85693.266463188712556929630397147676037637407894709",
+        "59": "72468.914830631221902186812617214876473155886813560",
+        "60": "60483.572360455708630914126653366652754394745158220",
+        "61": "49798.364345343470571304840550761993628497961082141",
+        "62": "40432.637821366307753034243864058208427757306261361",
+        "63": "32368.812000108282673785958571864301765602151366078",
+        "64": "25551.841769539832519683839761278770987544576969857",
+        "65": "19881.264298448261923486207229325404026941017169956",
+        "66": "15237.878391119802280848573827679766276798890612455",
+        "67": "11486.435632220697549860309470059738452433397042391",
+        "68": "8492.4817163897295315108770224255423490210963982530",
+        "69": "6134.6874043898232844537930835685980120268248064570",
+        "70": "4303.3914066514202766540851274889119840026358505635",
+        "71": "2914.1118648991949705116935143068996373614854991567",
+        "72": "1889.4359318515909942428349899667271327342438062877",
+        "73": "1162.1194276588970093958372228178999551552980547574",
+        "74": "672.53471585738992988633724622444884990361488109272",
+        "75": "361.97419523617158182975877597353691800994760962314",
+        "76": "180.69988141909375783719423733851653808130766771543",
+        "77": "81.576541885526794720817200321688361266264979106693",
+        "78": "32.209230137662096019012544895589865136916152059413",
+        "79": "11.541694281863256141968187157740929492897087787062",
+        "80": "3.7181145933868370279435567006437777288981018359916",
+        "81": "1.0613641068108160309680933427761888664040258325004",
+        "82": "0.26470573948632167242508532776834109584636043108936",
+        "83": "0.056796982458601150935841780569450732818283592861695"
+      },
+      "cash_flow_times": "time t in years after 31 March 2026 (CH9 annuity-due year y paid at t = y - 1)",
+      "single_equivalent_rate": "0.059492836835330800325819182644972509035644710446561",
+      "maturity_buckets": [
+        [
+          "WITHIN_1_YEAR",
+          0,
+          0
+        ],
+        [
+          "YEARS_2_TO_5",
+          1,
+          4
+        ],
+        [
+          "YEARS_6_TO_10",
+          5,
+          9
+        ],
+        [
+          "YEARS_11_TO_20",
+          10,
+          19
+        ],
+        [
+          "OVER_20_YEARS",
+          20,
+          200
+        ]
+      ],
+      "expected_employer_contributions_next_year": "96000",
+      "expected_contributions_note": "schedule of contributions in force: 8,000.00 a month; any revised recovery plan following the 31 March 2026 valuation (technical provisions deficit 134,238.86) not yet agreed at the reporting date (SYNTHETIC)"
+    }
+  },
+  "mldb": {
+    "entity": "Mercia Clearing Bank plc (Mercia Legacy DB Plan, closed to accrual)",
+    "plan_type": "DB",
+    "currency": "GBP",
+    "ias19_bridge": {
+      "currency": "GBP",
+      "assets_opening": "790638",
+      "dbo_opening": "892056.42",
+      "assets_closing": "820000",
+      "dbo_closing": "846647.12",
+      "discount_rate_opening": "0.0546",
+      "items": {
+        "NET_INTEREST": {
+          "assets": "43264.90",
+          "dbo": "48216.26"
+        },
+        "SERVICE_COST": {
+          "assets": "0",
+          "dbo": "0.00"
+        },
+        "CONTRIBUTIONS": {
+          "assets": "25000",
+          "dbo": "0"
+        },
+        "ADMIN_EXPENSES": {
+          "assets": "0",
+          "dbo": "0"
+        },
+        "BENEFITS_PAID": {
+          "assets": "-28500",
+          "dbo": "-28500"
+        },
+        "SETTLEMENT_PAYMENT": {
+          "assets": "0",
+          "dbo": "0"
+        },
+        "SETTLEMENT_GAIN_LOSS": {
+          "assets": "0",
+          "dbo": "0"
+        },
+        "PAST_SERVICE_COST": {
+          "assets": "0",
+          "dbo": "3200.00"
+        },
+        "RETURN_ON_ASSETS_EXCESS": {
+          "assets": "-10402.90",
+          "dbo": "0"
+        },
+        "EXPERIENCE": {
+          "assets": "0",
+          "dbo": "1280"
+        },
+        "DEMOGRAPHIC_ASSUMPTION": {
+          "assets": "0",
+          "dbo": "-21871.59"
+        },
+        "FINANCIAL_ASSUMPTION_DISCOUNT": {
+          "assets": "0",
+          "dbo": "-44255.50"
+        },
+        "FINANCIAL_ASSUMPTION_INFLATION": {
+          "assets": "0",
+          "dbo": "-3478.47"
+        },
+        "FX_TRANSLATION": {
+          "assets": "0",
+          "dbo": "0"
+        }
+      }
+    },
+    "recovery_plan": {
+      "agreed_at": "2026-03-31",
+      "discount_rate": "0.0590",
+      "rate_note": "SYNTHETIC MLDB closing IAS 19 discount rate used only to present-value the committed contributions",
+      "instalments": [
+        {
+          "date": "2026-09-30",
+          "amount": "32000"
+        },
+        {
+          "date": "2027-09-30",
+          "amount": "32000"
+        },
+        {
+          "date": "2028-09-30",
+          "amount": "32000"
+        }
+      ],
+      "note": "SYNTHETIC: recovery plan agreed with the trustees at the 31 March 2026 valuation (technical provisions deficit 91,833.76)"
+    },
+    "scenarios": {
+      "UNCONDITIONAL_REFUND": {
+        "refund_right": "UNCONDITIONAL",
+        "basis": "IFRIC 14 para 11(b) style right on gradual settlement (SYNTHETIC)"
+      },
+      "NO_REFUND": {
+        "refund_right": "NONE",
+        "basis": "trustees hold a unilateral power over surplus (SYNTHETIC); plan closed, so no future service cost and no reduction in contributions (IFRIC 14 para 16 ff.)"
+      }
+    },
+    "opening_effect": "0"
+  },
+  "aurelia": {
+    "entity": "Aurelia Holdings plc (group; presentation currency GBP)",
+    "AUK": {
+      "currency": "GBP",
+      "assets_opening": "38182316",
+      "dbo_opening": "41549788.83",
+      "assets_closing": "39200000",
+      "dbo_closing": "41350000.00",
+      "discount_rate_opening": "0.0540",
+      "items": {
+        "NET_INTEREST": {
+          "assets": "2069744.22",
+          "dbo": "2245211.17"
+        },
+        "SERVICE_COST": {
+          "assets": "0",
+          "dbo": "620000.00"
+        },
+        "CONTRIBUTIONS": {
+          "assets": "1500000",
+          "dbo": "0"
+        },
+        "ADMIN_EXPENSES": {
+          "assets": "0",
+          "dbo": "0"
+        },
+        "BENEFITS_PAID": {
+          "assets": "-1600000",
+          "dbo": "-1600000"
+        },
+        "SETTLEMENT_PAYMENT": {
+          "assets": "0",
+          "dbo": "0"
+        },
+        "SETTLEMENT_GAIN_LOSS": {
+          "assets": "0",
+          "dbo": "0"
+        },
+        "PAST_SERVICE_COST": {
+          "assets": "0",
+          "dbo": "0"
+        },
+        "RETURN_ON_ASSETS_EXCESS": {
+          "assets": "-952060.22",
+          "dbo": "0"
+        },
+        "EXPERIENCE": {
+          "assets": "0",
+          "dbo": "85000"
+        },
+        "DEMOGRAPHIC_ASSUMPTION": {
+          "assets": "0",
+          "dbo": "-310000"
+        },
+        "FINANCIAL_ASSUMPTION_DISCOUNT": {
+          "assets": "0",
+          "dbo": "-1240000"
+        },
+        "FINANCIAL_ASSUMPTION_INFLATION": {
+          "assets": "0",
+          "dbo": "0"
+        },
+        "FX_TRANSLATION": {
+          "assets": "0",
+          "dbo": "0"
+        }
+      }
+    },
+    "ACE_EUR": {
+      "currency": "EUR",
+      "assets_opening": "70771213",
+      "dbo_opening": "67088171.89",
+      "assets_closing": "72295600",
+      "dbo_closing": "68900000.00",
+      "discount_rate_opening": "0.0360",
+      "items": {
+        "NET_INTEREST": {
+          "assets": "2530535.19",
+          "dbo": "2421828.11"
+        },
+        "SERVICE_COST": {
+          "assets": "0",
+          "dbo": "1150000.00"
+        },
+        "CONTRIBUTIONS": {
+          "assets": "2000000",
+          "dbo": "0"
+        },
+        "ADMIN_EXPENSES": {
+          "assets": "0",
+          "dbo": "0"
+        },
+        "BENEFITS_PAID": {
+          "assets": "-2600000",
+          "dbo": "-2600000"
+        },
+        "SETTLEMENT_PAYMENT": {
+          "assets": "0",
+          "dbo": "0"
+        },
+        "SETTLEMENT_GAIN_LOSS": {
+          "assets": "0",
+          "dbo": "0"
+        },
+        "PAST_SERVICE_COST": {
+          "assets": "0",
+          "dbo": "0"
+        },
+        "RETURN_ON_ASSETS_EXCESS": {
+          "assets": "-406148.19",
+          "dbo": "0"
+        },
+        "EXPERIENCE": {
+          "assets": "0",
+          "dbo": "-120000"
+        },
+        "DEMOGRAPHIC_ASSUMPTION": {
+          "assets": "0",
+          "dbo": "0"
+        },
+        "FINANCIAL_ASSUMPTION_DISCOUNT": {
+          "assets": "0",
+          "dbo": "960000"
+        },
+        "FINANCIAL_ASSUMPTION_INFLATION": {
+          "assets": "0",
+          "dbo": "0"
+        },
+        "FX_TRANSLATION": {
+          "assets": "0",
+          "dbo": "0"
+        }
+      }
+    },
+    "ACE_GBP": {
+      "currency": "GBP",
+      "assets_opening": "59222772.38",
+      "dbo_opening": "56140729.62",
+      "assets_closing": "62865739.13",
+      "dbo_closing": "59913043.48",
+      "discount_rate_opening": "0.0360",
+      "items": {
+        "NET_INTEREST": {
+          "assets": "2161003.58",
+          "dbo": "2068170.89"
+        },
+        "SERVICE_COST": {
+          "assets": "0.00",
+          "dbo": "982066.61"
+        },
+        "CONTRIBUTIONS": {
+          "assets": "1724137.93",
+          "dbo": "0"
+        },
+        "ADMIN_EXPENSES": {
+          "assets": "0.00",
+          "dbo": "0"
+        },
+        "BENEFITS_PAID": {
+          "assets": "-2231965.23",
+          "dbo": "-2231965.23"
+        },
+        "SETTLEMENT_PAYMENT": {
+          "assets": "0.00",
+          "dbo": "0"
+        },
+        "SETTLEMENT_GAIN_LOSS": {
+          "assets": "0.00",
+          "dbo": "0"
+        },
+        "PAST_SERVICE_COST": {
+          "assets": "0.00",
+          "dbo": "0.00"
+        },
+        "RETURN_ON_ASSETS_EXCESS": {
+          "assets": "-353172.34",
+          "dbo": "0"
+        },
+        "EXPERIENCE": {
+          "assets": "0.00",
+          "dbo": "-104347.83"
+        },
+        "DEMOGRAPHIC_ASSUMPTION": {
+          "assets": "0.00",
+          "dbo": "0.00"
+        },
+        "FINANCIAL_ASSUMPTION_DISCOUNT": {
+          "assets": "0.00",
+          "dbo": "834782.61"
+        },
+        "FINANCIAL_ASSUMPTION_INFLATION": {
+          "assets": "0.00",
+          "dbo": "0"
+        },
+        "FX_TRANSLATION": {
+          "assets": "2342962.81",
+          "dbo": "2223606.81"
+        }
+      }
+    },
+    "fx": {
+      "pair": "EUR per GBP",
+      "rates": {
+        "2025-03-31": "1.1950",
+        "2025-06-30": "1.1800",
+        "2025-09-30": "1.1700",
+        "2025-12-31": "1.1600",
+        "2026-03-31": "1.1500"
+      },
+      "average_rate": "1.1710",
+      "average_note": "arithmetic mean of the five quarter-end rates (SYNTHETIC policy)",
+      "policy": {
+        "OPENING": "opening rate",
+        "SERVICE_COST": "average rate",
+        "INTEREST_COST": "average rate",
+        "BENEFITS_PAID": "rate on payment date",
+        "EXPERIENCE": "closing rate",
+        "DEMOGRAPHIC_ASSUMPTION": "closing rate",
+        "FINANCIAL_ASSUMPTION": "closing rate",
+        "CLOSING": "closing rate"
+      }
+    },
+    "offset_right": false,
+    "offset_note": "no legally enforceable right to use the ACE surplus to settle AUK obligations (IAS 19 para 131): present gross",
+    "ace_local_year_end": "2025-12-31",
+    "ace_local_measurement_31_dec_2025": {
+      "assets_eur": "71840000",
+      "dbo_eur": "68150000",
+      "note": "SYNTHETIC ACE statutory year-end figures (31 December); valid for ACE's local accounts, not for the 31 March 2026 group worksheet (IFRS 10 B92-B93)"
+    }
+  },
+  "northbridge": {
+    "entity": "Northbridge Retail Bank plc",
+    "plan_type": "DC",
+    "currency": "GBP",
+    "contributions_due_for_service": "1284000",
+    "opening_accrual": "101500",
+    "contributions_paid": "1278500",
+    "note": "SYNTHETIC: employer DC contributions due for service in FY2025/26; March 2025 contributions 101,500.00 (accrued at 31 March 2025) and March 2026 contributions 107,000.00 (paid 15 April 2026) are each paid in the following month",
+    "rule": "IAS 19 paras 50-53: contributions payable for service are expensed, with an accrual for unpaid amounts; there is no obligation, plan asset, net interest or remeasurement, so a DB worksheet is refused with INAPPLICABLE_DC_PLAN"
+  },
+  "estimate_panel": {
+    "source": "CH15-1.0.0 obligation estimate (roll-forward proxy, status ESTIMATED)",
+    "amount": "4805043.59",
+    "note": "a dashboard estimate on the technical-provisions measurement path: never a statutory measurement"
+  },
+  "planted_bugs": {
+    "a": "technical provisions deficit (-134,238.86) placed on the IAS 19 balance sheet instead of the IAS 19 net surplus (+340,152.41)",
+    "b": "remeasurements (return on plan assets excluding interest and all actuarial gains) routed to profit or loss instead of OCI",
+    "c": "Aurelia ACE translated without a separate translation-reserve line: the 119,356.00 exchange difference folded into remeasurements"
+  }
+}

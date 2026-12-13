@@ -1,0 +1,144 @@
+{
+  "fixture_version": "CH3-1.0.0",
+  "evidence_label": "derived under stated assumptions",
+  "units": {
+    "member": "GBP pounds",
+    "plan": "GBP or EUR millions (m)",
+    "rates": "annual effective decimals unless convention stated"
+  },
+  "daniel": {
+    "annual_pension_gbp": "1200",
+    "base_rate": "0.05",
+    "horizons_years": [
+      1,
+      2,
+      5,
+      10,
+      20
+    ],
+    "lifetime_payments": 20,
+    "annuity_rate": "0.03",
+    "ch01_contingent": {
+      "amount": "10000",
+      "survival": [
+        "0.98",
+        "0.97"
+      ],
+      "rate_before": "0.04",
+      "rate_after": "0.03"
+    },
+    "ch01_indexed": {
+      "real_amount": "12000",
+      "years": 10,
+      "nominal_rate": "0.045",
+      "inflation_before": "0.03",
+      "inflation_after": "0.04"
+    }
+  },
+  "compounding_conventions": [
+    "annual",
+    "semiannual",
+    "quarterly",
+    "monthly",
+    "continuous"
+  ],
+  "fisher": {
+    "nominal_rate": "0.05",
+    "inflation": "0.03",
+    "horizons_years": [
+      1,
+      5,
+      10,
+      20,
+      30,
+      40
+    ]
+  },
+  "mercia_ladder": {
+    "plan": "MLDB",
+    "currency": "GBP",
+    "basis": "nominal",
+    "description": "stylised projected nominal benefit outgo, end-year payments, years 1..60, geometric run-off; calibrated so PV at the certified 5.00% single equivalent rate is 100m",
+    "years": 60,
+    "runoff_factor": "0.97",
+    "base_rate": "0.05",
+    "base_pv_m": "100",
+    "target_pv_m": "106",
+    "shifts_bp": [
+      -100,
+      -50,
+      -25,
+      0,
+      25,
+      50,
+      100
+    ],
+    "assets_before_m": "90",
+    "assets_after_m": "93"
+  },
+  "mercia_bases": [
+    {
+      "basis_id": "ACC-HQCB",
+      "purpose": "sponsor accounting (IAS 19 style)",
+      "owner": "Mercia Group Finance with audit",
+      "rate": "0.0550",
+      "note": "AA corporate bond single equivalent rate (synthetic)"
+    },
+    {
+      "basis_id": "FV-2026.1",
+      "purpose": "trustee funding valuation (technical provisions)",
+      "owner": "Trustee Board on Scheme Actuary advice",
+      "rate": "0.0500",
+      "note": "certified basis of Chapter 1"
+    },
+    {
+      "basis_id": "LD-GILTS+0.5",
+      "purpose": "low dependency funding basis",
+      "owner": "Trustee Board on Scheme Actuary advice",
+      "rate": "0.0490",
+      "note": "gilt 4.40% plus 0.50% margin (synthetic)"
+    },
+    {
+      "basis_id": "BUYOUT-EST",
+      "purpose": "insurer buy-out estimate",
+      "owner": "Scheme Actuary (indicative)",
+      "rate": "0.0440",
+      "note": "indicative annuity-pricing rate (synthetic)"
+    }
+  ],
+  "aurelia": {
+    "plans": [
+      {
+        "plan": "AUR-UK",
+        "currency": "GBP",
+        "nominal_rate": "0.048",
+        "inflation": "0.030",
+        "real_cash_first_year_m": "2.4",
+        "years": 40,
+        "runoff_factor": "0.96"
+      },
+      {
+        "plan": "AUR-EU",
+        "currency": "EUR",
+        "nominal_rate": "0.033",
+        "inflation": "0.020",
+        "real_cash_first_year_m": "1.8",
+        "years": 40,
+        "runoff_factor": "0.96"
+      }
+    ],
+    "fx": {
+      "pair": "EURGBP",
+      "rate": "0.85",
+      "source": "synthetic reference rate RS-FX-2026-06-30 (named source required)"
+    }
+  },
+  "northbridge": {
+    "member": "NB-M001",
+    "balance_gbp": "24205.05",
+    "annual_contribution_gbp": "4800",
+    "nominal_return": "0.05",
+    "inflation": "0.025",
+    "years": 10
+  }
+}

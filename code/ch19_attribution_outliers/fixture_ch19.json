@@ -1,0 +1,2243 @@
+{
+ "fixture_id": "CH19-1.0.0",
+ "created": "2026-12-13",
+ "description": "Chapter 19 movement scorecard: attribution residuals, materiality, freshness, robust outliers and governance triggers",
+ "synthetic_label": "SYNTHETIC - all institutions, plans, figures, dates, thresholds and policies are invented for teaching",
+ "consumes": {
+  "CH13-1.0.0": "Plan A technical-provisions bridge items and endpoints",
+  "CH15-1.0.0": "Plan A asset month ends, obligation proxy, F-PM status",
+  "CH18-1.0.0": "closing amounts, FX rates, RAG boundaries; ledger fingerprint a4c10b50ed52892a"
+ },
+ "ch18_fingerprint": "a4c10b50ed52892a",
+ "as_at": "2026-03-31",
+ "reviewer": "Risk committee",
+ "policy": {
+  "label": "SYNTHETIC risk-committee movement policy (Mercia Clearing Bank group risk committee, adopted for the Q1 2026 cycle)",
+  "materiality": {
+   "MERCIA": {
+    "abs": "50000.00",
+    "pct_of_liability": "0.010"
+   },
+   "AURELIA": {
+    "abs": "250000.00",
+    "pct_of_liability": "0.010"
+   },
+   "note": "a residual is quantitatively material when it reaches the absolute amount OR the percentage of closing liabilities, whichever is lower; the same threshold applies to each side's gross residual"
+  },
+  "unexplained_pp": "0.50",
+  "rollforward_deviation": "0.010",
+  "boundary_margin_pp": "0.50",
+  "boundaries": {
+   "FUNDING_RATIO": [
+    "90",
+    "100"
+   ],
+   "DEFICIT_PCT_DBO": [
+    "5"
+   ]
+  },
+  "boundary_source": "Chapter 18 RAG policy (CH18-1.0.0): funding >=100 GREEN, >=90 AMBER; IAS 19 deficit <=5% of DBO AMBER",
+  "stale_statuses": [
+   "STALE",
+   "EXPIRED",
+   "UNAVAILABLE"
+  ],
+  "robust": {
+   "constant": "0.6745",
+   "threshold": "3.5",
+   "source": "Iglewicz and Hoaglin modified z-score as quoted by the NIST/SEMATECH e-Handbook, section 1.3.5.17"
+  },
+  "classical": {
+   "threshold": "3",
+   "sd": "sample (n-1)"
+  },
+  "dc": {
+   "remittance_tolerance": "0.00",
+   "note": "any late or short remittance is an exception"
+  },
+  "meeting": {
+   "committee": "Risk committee",
+   "date": "2026-04-16",
+   "pack_cut_off": "2026-04-09"
+  }
+ },
+ "plan_a_monthly": [
+  {
+   "month_end": "2025-04-30",
+   "assets": "4228241.73",
+   "liability_proxy": "5026831.63",
+   "cash_flows": {
+    "BENEFITS_PAID": "-9275.00",
+    "CONTRIBUTIONS": "10500.00"
+   }
+  },
+  {
+   "month_end": "2025-05-31",
+   "assets": "4263292.66",
+   "liability_proxy": "4964418.00",
+   "cash_flows": {
+    "BENEFITS_PAID": "-9275.00",
+    "CONTRIBUTIONS": "10500.00"
+   }
+  },
+  {
+   "month_end": "2025-06-30",
+   "assets": "4175051.20",
+   "liability_proxy": "5015988.63",
+   "cash_flows": {
+    "ADMIN_EXPENSES": "-4500.00",
+    "BENEFITS_PAID": "-69275.00",
+    "CONTRIBUTIONS": "10500.00"
+   }
+  },
+  {
+   "month_end": "2025-07-31",
+   "assets": "4238901.97",
+   "liability_proxy": "4954215.08",
+   "cash_flows": {
+    "BENEFITS_PAID": "-9275.00",
+    "CONTRIBUTIONS": "10500.00"
+   }
+  },
+  {
+   "month_end": "2025-08-31",
+   "assets": "4220560.38",
+   "liability_proxy": "4899037.51",
+   "cash_flows": {
+    "BENEFITS_PAID": "-9275.00",
+    "CONTRIBUTIONS": "10500.00",
+    "SETTLEMENT_PAYMENT": "-45000.00"
+   }
+  },
+  {
+   "month_end": "2025-09-30",
+   "assets": "4175650.34",
+   "liability_proxy": "4830666.88",
+   "cash_flows": {
+    "ADMIN_EXPENSES": "-4500.00",
+    "BENEFITS_PAID": "-9275.00",
+    "CONTRIBUTIONS": "10500.00"
+   }
+  },
+  {
+   "month_end": "2025-10-31",
+   "assets": "4222807.49",
+   "liability_proxy": "4878342.12",
+   "cash_flows": {
+    "BENEFITS_PAID": "-9275.00",
+    "CONTRIBUTIONS": "10500.00"
+   }
+  },
+  {
+   "month_end": "2025-11-30",
+   "assets": "4283151.79",
+   "liability_proxy": "4951293.92",
+   "cash_flows": {
+    "BENEFITS_PAID": "-9275.00",
+    "CONTRIBUTIONS": "10500.00"
+   }
+  },
+  {
+   "month_end": "2025-12-31",
+   "assets": "4674861.39",
+   "liability_proxy": "4882435.60",
+   "cash_flows": {
+    "ADMIN_EXPENSES": "-4500.00",
+    "BENEFITS_PAID": "-9275.00",
+    "CONTRIBUTIONS": "360500.00"
+   }
+  },
+  {
+   "month_end": "2026-01-31",
+   "assets": "4591938.88",
+   "liability_proxy": "4730587.54",
+   "cash_flows": {
+    "BENEFITS_PAID": "-9275.00",
+    "CONTRIBUTIONS": "10500.00"
+   }
+  },
+  {
+   "month_end": "2026-02-28",
+   "assets": "4565612.25",
+   "liability_proxy": "4699668.39",
+   "cash_flows": {
+    "BENEFITS_PAID": "-9275.00",
+    "CONTRIBUTIONS": "10500.00"
+   }
+  },
+  {
+   "month_end": "2026-03-31",
+   "assets": "4650000.00",
+   "liability_proxy": "4805043.59",
+   "cash_flows": {
+    "ADMIN_EXPENSES": "-4500.00",
+    "BENEFITS_PAID": "-9275.00",
+    "CONTRIBUTIONS": "10500.00"
+   }
+  }
+ ],
+ "plan_a_q1_explained": {
+  "assets": {
+   "CASH_FLOWS": "-825.00",
+   "RETURN_ON_ASSETS": "-24036.39"
+  },
+  "liability": {
+   "EXPECTED_ACCRUAL": "37672.45",
+   "MARKET_CURVES": "-115064.46"
+  }
+ },
+ "movements": [
+  {
+   "id": "PA-FY-TP",
+   "label": "Plan A year to 31 March 2026, technical provisions (Chapter 13 bridge)",
+   "plan": "PLAN_A",
+   "institution": "MERCIA",
+   "kind": "DB_MOVEMENT",
+   "period": {
+    "from": "2025-03-31",
+    "to": "2026-03-31"
+   },
+   "basis": "TECHNICAL_PROVISIONS",
+   "currency": "GBP",
+   "opening": {
+    "assets": "4176894.00",
+    "liability": "5066309.60"
+   },
+   "closing": {
+    "assets": "4650000.00",
+    "liability": "4784238.86"
+   },
+   "explained_assets": {
+    "NET_INTEREST": "215773.72",
+    "CONTRIBUTIONS": "476000.00",
+    "ADMIN_EXPENSES": "-18000.00",
+    "BENEFITS_PAID": "-171300.00",
+    "SETTLEMENT_PAYMENT": "-45000.00",
+    "RETURN_ON_ASSETS_EXCESS": "15632.28"
+   },
+   "explained_liability": {
+    "NET_INTEREST": "259509.79",
+    "SERVICE_COST": "121390.00",
+    "BENEFITS_PAID": "-171300.00",
+    "SETTLEMENT_PAYMENT": "-45000.00",
+    "SETTLEMENT_GAIN_LOSS": "-13910.00",
+    "EXPERIENCE": "-21022.50",
+    "FINANCIAL_ASSUMPTION_DISCOUNT": "-396033.21",
+    "FINANCIAL_ASSUMPTION_INFLATION": "-15704.82"
+   },
+   "rollforward_liability": "4805043.59",
+   "basis_meta": {
+    "open": {
+     "liability_series": "TP_CERTIFIED",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    },
+    "close": {
+     "liability_series": "TP_CERTIFIED",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    }
+   },
+   "method_meta": {
+    "open": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    },
+    "close": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    }
+   },
+   "change_log": [],
+   "closing_old_basis": null,
+   "data_corrections": [],
+   "feeds": [
+    {
+     "id": "F-EQ",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-GILT",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-LDI",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-CRED",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-PM",
+     "status": "STALE",
+     "material": true,
+     "vintage": false,
+     "value": "542000.00",
+     "exposure_pct": "0.05",
+     "exposure_note": "SYNTHETIC: a Level 3 NAV one quarter old may be wrong by up to 5% of its value"
+    },
+    {
+     "id": "L-CURVE",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "L-MORT",
+     "status": "STALE",
+     "material": true,
+     "vintage": true
+    }
+   ],
+   "challenge": false,
+   "note": "items pinned from the live Chapter 13 engine (CH13-1.0.0); roll-forward expectation is the Chapter 15 proxy at month 12"
+  },
+  {
+   "id": "PA-Q1-TP",
+   "label": "Plan A quarter to 31 March 2026 on the Chapter 15 proxy basis",
+   "plan": "PLAN_A",
+   "institution": "MERCIA",
+   "kind": "DB_MOVEMENT",
+   "period": {
+    "from": "2025-12-31",
+    "to": "2026-03-31"
+   },
+   "basis": "TECHNICAL_PROVISIONS",
+   "currency": "GBP",
+   "opening": {
+    "assets": "4674861.39",
+    "liability": "4882435.60"
+   },
+   "closing": {
+    "assets": "4650000.00",
+    "liability": "4805043.59"
+   },
+   "explained_assets": {
+    "CASH_FLOWS": "-825.00",
+    "RETURN_ON_ASSETS": "-24036.39"
+   },
+   "explained_liability": {
+    "EXPECTED_ACCRUAL": "37672.45",
+    "MARKET_CURVES": "-115064.46"
+   },
+   "rollforward_liability": "4805043.59",
+   "basis_meta": {
+    "open": {
+     "liability_series": "TP_PROXY_CH15",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    },
+    "close": {
+     "liability_series": "TP_PROXY_CH15",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    }
+   },
+   "method_meta": {
+    "open": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    },
+    "close": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    }
+   },
+   "change_log": [],
+   "closing_old_basis": null,
+   "data_corrections": [],
+   "feeds": [
+    {
+     "id": "F-EQ",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-GILT",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-LDI",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-CRED",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-PM",
+     "status": "STALE",
+     "material": true,
+     "vintage": false,
+     "value": "542000.00",
+     "exposure_pct": "0.05",
+     "exposure_note": "SYNTHETIC: a Level 3 NAV one quarter old may be wrong by up to 5% of its value"
+    },
+    {
+     "id": "L-CURVE",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "L-MORT",
+     "status": "STALE",
+     "material": true,
+     "vintage": true
+    }
+   ],
+   "challenge": false,
+   "note": ""
+  },
+  {
+   "id": "PA-Q1-MEMBER",
+   "label": "Plan A quarter with a three-member census correction",
+   "plan": "PLAN_A",
+   "institution": "MERCIA",
+   "kind": "DB_MOVEMENT",
+   "period": {
+    "from": "2025-12-31",
+    "to": "2026-03-31"
+   },
+   "basis": "TECHNICAL_PROVISIONS",
+   "currency": "GBP",
+   "opening": {
+    "assets": "4674861.39",
+    "liability": "4882435.60"
+   },
+   "closing": {
+    "assets": "4650000.00",
+    "liability": "4811283.59"
+   },
+   "explained_assets": {
+    "CASH_FLOWS": "-825.00",
+    "RETURN_ON_ASSETS": "-24036.39"
+   },
+   "explained_liability": {
+    "EXPECTED_ACCRUAL": "37672.45",
+    "MARKET_CURVES": "-115064.46",
+    "MEMBERSHIP_CORRECTION": "6240.00"
+   },
+   "rollforward_liability": "4805043.59",
+   "basis_meta": {
+    "open": {
+     "liability_series": "TP_PROXY_CH15",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    },
+    "close": {
+     "liability_series": "TP_PROXY_CH15",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    }
+   },
+   "method_meta": {
+    "open": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    },
+    "close": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    }
+   },
+   "change_log": [],
+   "closing_old_basis": null,
+   "data_corrections": [
+    {
+     "kind": "MEMBERSHIP",
+     "members": 3,
+     "impact": "6240.00",
+     "detail": "two deferred members found to be in payment since 2024 and one date of birth corrected; root cause not yet identified",
+     "root_cause_known": false
+    }
+   ],
+   "feeds": [
+    {
+     "id": "F-EQ",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-GILT",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-LDI",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-CRED",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-PM",
+     "status": "STALE",
+     "material": true,
+     "vintage": false,
+     "value": "542000.00",
+     "exposure_pct": "0.05",
+     "exposure_note": "SYNTHETIC: a Level 3 NAV one quarter old may be wrong by up to 5% of its value"
+    },
+    {
+     "id": "L-CURVE",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "L-MORT",
+     "status": "STALE",
+     "material": true,
+     "vintage": true
+    }
+   ],
+   "challenge": false,
+   "note": "the correction is identified and booked, so the residual is nil; the control failure behind it is not explained"
+  },
+  {
+   "id": "PA-Q1-GROSS",
+   "label": "Plan A quarter with an asset error and a liability error that offset",
+   "plan": "PLAN_A",
+   "institution": "MERCIA",
+   "kind": "DB_MOVEMENT",
+   "period": {
+    "from": "2025-12-31",
+    "to": "2026-03-31"
+   },
+   "basis": "TECHNICAL_PROVISIONS",
+   "currency": "GBP",
+   "opening": {
+    "assets": "4674861.39",
+    "liability": "4882435.60"
+   },
+   "closing": {
+    "assets": "4768400.00",
+    "liability": "4918943.59"
+   },
+   "explained_assets": {
+    "CASH_FLOWS": "-825.00",
+    "RETURN_ON_ASSETS": "-24036.39"
+   },
+   "explained_liability": {
+    "EXPECTED_ACCRUAL": "37672.45",
+    "MARKET_CURVES": "-115064.46"
+   },
+   "rollforward_liability": "4805043.59",
+   "basis_meta": {
+    "open": {
+     "liability_series": "TP_PROXY_CH15",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    },
+    "close": {
+     "liability_series": "TP_PROXY_CH15",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    }
+   },
+   "method_meta": {
+    "open": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    },
+    "close": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    }
+   },
+   "change_log": [],
+   "closing_old_basis": null,
+   "data_corrections": [],
+   "feeds": [
+    {
+     "id": "F-EQ",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-GILT",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-LDI",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-CRED",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-PM",
+     "status": "STALE",
+     "material": true,
+     "vintage": false,
+     "value": "542000.00",
+     "exposure_pct": "0.05",
+     "exposure_note": "SYNTHETIC: a Level 3 NAV one quarter old may be wrong by up to 5% of its value"
+    },
+    {
+     "id": "L-CURVE",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "L-MORT",
+     "status": "STALE",
+     "material": true,
+     "vintage": true
+    }
+   ],
+   "challenge": false,
+   "note": "custodian booked an LDI subscription in both cash and the LDI fund (+118,400.00); a benefit tranche was mapped twice in the proxy (+113,900.00)"
+  },
+  {
+   "id": "AC-PA-INTERP",
+   "label": "Panel: unexplained switch of discount-curve interpolation",
+   "plan": "PLAN_A",
+   "institution": "MERCIA",
+   "kind": "DB_MOVEMENT",
+   "period": {
+    "from": "2025-12-31",
+    "to": "2026-03-31"
+   },
+   "basis": "TECHNICAL_PROVISIONS",
+   "currency": "GBP",
+   "opening": {
+    "assets": "4674861.39",
+    "liability": "4882435.60"
+   },
+   "closing": {
+    "assets": "4650000.00",
+    "liability": "4796543.59"
+   },
+   "explained_assets": {
+    "CASH_FLOWS": "-825.00",
+    "RETURN_ON_ASSETS": "-24036.39"
+   },
+   "explained_liability": {
+    "EXPECTED_ACCRUAL": "37672.45",
+    "MARKET_CURVES": "-115064.46"
+   },
+   "rollforward_liability": "4805043.59",
+   "basis_meta": {
+    "open": {
+     "liability_series": "TP_PROXY_CH15",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    },
+    "close": {
+     "liability_series": "TP_PROXY_CH15",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "MONOTONE_CONVEX_FORWARD",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    }
+   },
+   "method_meta": {
+    "open": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    },
+    "close": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    }
+   },
+   "change_log": [],
+   "closing_old_basis": {
+    "assets": "4650000.00",
+    "liability": "4805043.59"
+   },
+   "data_corrections": [],
+   "feeds": [
+    {
+     "id": "F-EQ",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-GILT",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-LDI",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-CRED",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-PM",
+     "status": "STALE",
+     "material": true,
+     "vintage": false,
+     "value": "542000.00",
+     "exposure_pct": "0.05",
+     "exposure_note": "SYNTHETIC: a Level 3 NAV one quarter old may be wrong by up to 5% of its value"
+    },
+    {
+     "id": "L-CURVE",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "L-MORT",
+     "status": "STALE",
+     "material": true,
+     "vintage": true
+    }
+   ],
+   "challenge": true,
+   "note": "closing liability produced on monotone-convex forward interpolation; the opening used linear interpolation of zero rates; no change-log entry"
+  },
+  {
+   "id": "AC-PA-WEDGE",
+   "label": "Panel: unexplained change in the RPI-CPI wedge",
+   "plan": "PLAN_A",
+   "institution": "MERCIA",
+   "kind": "DB_MOVEMENT",
+   "period": {
+    "from": "2025-12-31",
+    "to": "2026-03-31"
+   },
+   "basis": "TECHNICAL_PROVISIONS",
+   "currency": "GBP",
+   "opening": {
+    "assets": "4674861.39",
+    "liability": "4882435.60"
+   },
+   "closing": {
+    "assets": "4650000.00",
+    "liability": "4812963.59"
+   },
+   "explained_assets": {
+    "CASH_FLOWS": "-825.00",
+    "RETURN_ON_ASSETS": "-24036.39"
+   },
+   "explained_liability": {
+    "EXPECTED_ACCRUAL": "37672.45",
+    "MARKET_CURVES": "-115064.46"
+   },
+   "rollforward_liability": "4805043.59",
+   "basis_meta": {
+    "open": {
+     "liability_series": "TP_PROXY_CH15",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    },
+    "close": {
+     "liability_series": "TP_PROXY_CH15",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "95",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    }
+   },
+   "method_meta": {
+    "open": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    },
+    "close": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    }
+   },
+   "change_log": [],
+   "closing_old_basis": {
+    "assets": "4650000.00",
+    "liability": "4805043.59"
+   },
+   "data_corrections": [],
+   "feeds": [
+    {
+     "id": "F-EQ",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-GILT",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-LDI",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-CRED",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-PM",
+     "status": "STALE",
+     "material": true,
+     "vintage": false,
+     "value": "542000.00",
+     "exposure_pct": "0.05",
+     "exposure_note": "SYNTHETIC: a Level 3 NAV one quarter old may be wrong by up to 5% of its value"
+    },
+    {
+     "id": "L-CURVE",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "L-MORT",
+     "status": "STALE",
+     "material": true,
+     "vintage": true
+    }
+   ],
+   "challenge": true,
+   "note": "wedge narrowed from 1.00% to 0.95%, raising the CPI assumption"
+  },
+  {
+   "id": "AC-PA-APPROVED",
+   "label": "Panel: the same interpolation switch, approved and shown as its own line",
+   "plan": "PLAN_A",
+   "institution": "MERCIA",
+   "kind": "DB_MOVEMENT",
+   "period": {
+    "from": "2025-12-31",
+    "to": "2026-03-31"
+   },
+   "basis": "TECHNICAL_PROVISIONS",
+   "currency": "GBP",
+   "opening": {
+    "assets": "4674861.39",
+    "liability": "4882435.60"
+   },
+   "closing": {
+    "assets": "4650000.00",
+    "liability": "4796543.59"
+   },
+   "explained_assets": {
+    "CASH_FLOWS": "-825.00",
+    "RETURN_ON_ASSETS": "-24036.39"
+   },
+   "explained_liability": {
+    "EXPECTED_ACCRUAL": "37672.45",
+    "MARKET_CURVES": "-115064.46",
+    "BASIS_CHANGE": "-8500.00"
+   },
+   "rollforward_liability": "4805043.59",
+   "basis_meta": {
+    "open": {
+     "liability_series": "TP_PROXY_CH15",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    },
+    "close": {
+     "liability_series": "TP_PROXY_CH15",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "MONOTONE_CONVEX_FORWARD",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    }
+   },
+   "method_meta": {
+    "open": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    },
+    "close": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    }
+   },
+   "change_log": [
+    {
+     "key": "curve_interpolation",
+     "from": "LINEAR_ZERO",
+     "to": "MONOTONE_CONVEX_FORWARD",
+     "approved_by": "Scheme Actuary and trustee board",
+     "ref": "TPC-2026-03",
+     "impact": "-8500.00"
+    }
+   ],
+   "closing_old_basis": {
+    "assets": "4650000.00",
+    "liability": "4805043.59"
+   },
+   "data_corrections": [],
+   "feeds": [
+    {
+     "id": "F-EQ",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-GILT",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-LDI",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-CRED",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-PM",
+     "status": "STALE",
+     "material": true,
+     "vintage": false,
+     "value": "542000.00",
+     "exposure_pct": "0.05",
+     "exposure_note": "SYNTHETIC: a Level 3 NAV one quarter old may be wrong by up to 5% of its value"
+    },
+    {
+     "id": "L-CURVE",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "L-MORT",
+     "status": "STALE",
+     "material": true,
+     "vintage": true
+    }
+   ],
+   "challenge": true,
+   "note": ""
+  },
+  {
+   "id": "AC-PA-TWO-SWITCH",
+   "label": "Panel: two unexplained switches that nearly cancel",
+   "plan": "PLAN_A",
+   "institution": "MERCIA",
+   "kind": "DB_MOVEMENT",
+   "period": {
+    "from": "2025-12-31",
+    "to": "2026-03-31"
+   },
+   "basis": "TECHNICAL_PROVISIONS",
+   "currency": "GBP",
+   "opening": {
+    "assets": "4674861.39",
+    "liability": "4882435.60"
+   },
+   "closing": {
+    "assets": "4650000.00",
+    "liability": "4804463.59"
+   },
+   "explained_assets": {
+    "CASH_FLOWS": "-825.00",
+    "RETURN_ON_ASSETS": "-24036.39"
+   },
+   "explained_liability": {
+    "EXPECTED_ACCRUAL": "37672.45",
+    "MARKET_CURVES": "-115064.46"
+   },
+   "rollforward_liability": "4805043.59",
+   "basis_meta": {
+    "open": {
+     "liability_series": "TP_PROXY_CH15",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    },
+    "close": {
+     "liability_series": "TP_PROXY_CH15",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "MONOTONE_CONVEX_FORWARD",
+     "inflation_wedge_bp": "95",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    }
+   },
+   "method_meta": {
+    "open": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    },
+    "close": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    }
+   },
+   "change_log": [],
+   "closing_old_basis": {
+    "assets": "4650000.00",
+    "liability": "4805043.59"
+   },
+   "data_corrections": [],
+   "feeds": [
+    {
+     "id": "F-EQ",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-GILT",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-LDI",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-CRED",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-PM",
+     "status": "STALE",
+     "material": true,
+     "vintage": false,
+     "value": "542000.00",
+     "exposure_pct": "0.05",
+     "exposure_note": "SYNTHETIC: a Level 3 NAV one quarter old may be wrong by up to 5% of its value"
+    },
+    {
+     "id": "L-CURVE",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "L-MORT",
+     "status": "STALE",
+     "material": true,
+     "vintage": true
+    }
+   ],
+   "challenge": true,
+   "note": "interpolation -8,500.00 and wedge +7,920.00; net -580.00"
+  },
+  {
+   "id": "AC-PA-MORT",
+   "label": "Panel: undeclared mortality-table update",
+   "plan": "PLAN_A",
+   "institution": "MERCIA",
+   "kind": "DB_MOVEMENT",
+   "period": {
+    "from": "2025-12-31",
+    "to": "2026-03-31"
+   },
+   "basis": "TECHNICAL_PROVISIONS",
+   "currency": "GBP",
+   "opening": {
+    "assets": "4674861.39",
+    "liability": "4882435.60"
+   },
+   "closing": {
+    "assets": "4650000.00",
+    "liability": "4800943.59"
+   },
+   "explained_assets": {
+    "CASH_FLOWS": "-825.00",
+    "RETURN_ON_ASSETS": "-24036.39"
+   },
+   "explained_liability": {
+    "EXPECTED_ACCRUAL": "37672.45",
+    "MARKET_CURVES": "-115064.46"
+   },
+   "rollforward_liability": "4805043.59",
+   "basis_meta": {
+    "open": {
+     "liability_series": "TP_PROXY_CH15",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    },
+    "close": {
+     "liability_series": "TP_PROXY_CH15",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2024_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    }
+   },
+   "method_meta": {
+    "open": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    },
+    "close": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    }
+   },
+   "change_log": [],
+   "closing_old_basis": {
+    "assets": "4650000.00",
+    "liability": "4805043.59"
+   },
+   "data_corrections": [],
+   "feeds": [
+    {
+     "id": "F-EQ",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-GILT",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-LDI",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-CRED",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-PM",
+     "status": "STALE",
+     "material": true,
+     "vintage": false,
+     "value": "542000.00",
+     "exposure_pct": "0.05",
+     "exposure_note": "SYNTHETIC: a Level 3 NAV one quarter old may be wrong by up to 5% of its value"
+    },
+    {
+     "id": "L-CURVE",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "L-MORT",
+     "status": "STALE",
+     "material": true,
+     "vintage": true
+    }
+   ],
+   "challenge": true,
+   "note": "the submission's own 'basis changed' flag says no; the metadata says otherwise"
+  },
+  {
+   "id": "AC-PA-METHOD",
+   "label": "Panel: unexplained change of attribution order (no change in totals)",
+   "plan": "PLAN_A",
+   "institution": "MERCIA",
+   "kind": "DB_MOVEMENT",
+   "period": {
+    "from": "2025-12-31",
+    "to": "2026-03-31"
+   },
+   "basis": "TECHNICAL_PROVISIONS",
+   "currency": "GBP",
+   "opening": {
+    "assets": "4674861.39",
+    "liability": "4882435.60"
+   },
+   "closing": {
+    "assets": "4650000.00",
+    "liability": "4805043.59"
+   },
+   "explained_assets": {
+    "CASH_FLOWS": "-825.00",
+    "RETURN_ON_ASSETS": "-24036.39"
+   },
+   "explained_liability": {
+    "EXPECTED_ACCRUAL": "37672.45",
+    "MARKET_CURVES": "-115064.46"
+   },
+   "rollforward_liability": "4805043.59",
+   "basis_meta": {
+    "open": {
+     "liability_series": "TP_PROXY_CH15",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    },
+    "close": {
+     "liability_series": "TP_PROXY_CH15",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    }
+   },
+   "method_meta": {
+    "open": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    },
+    "close": {
+     "attribution_order": "SHAPLEY",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    }
+   },
+   "change_log": [],
+   "closing_old_basis": null,
+   "data_corrections": [],
+   "feeds": [
+    {
+     "id": "F-EQ",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-GILT",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-LDI",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-CRED",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-PM",
+     "status": "STALE",
+     "material": true,
+     "vintage": false,
+     "value": "542000.00",
+     "exposure_pct": "0.05",
+     "exposure_note": "SYNTHETIC: a Level 3 NAV one quarter old may be wrong by up to 5% of its value"
+    },
+    {
+     "id": "L-CURVE",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "L-MORT",
+     "status": "STALE",
+     "material": true,
+     "vintage": true
+    }
+   ],
+   "challenge": true,
+   "note": ""
+  },
+  {
+   "id": "AC-PA-STALE-MASK",
+   "label": "Panel: small asset residual beside a stale private-markets NAV",
+   "plan": "PLAN_A",
+   "institution": "MERCIA",
+   "kind": "DB_MOVEMENT",
+   "period": {
+    "from": "2025-12-31",
+    "to": "2026-03-31"
+   },
+   "basis": "TECHNICAL_PROVISIONS",
+   "currency": "GBP",
+   "opening": {
+    "assets": "4674861.39",
+    "liability": "4882435.60"
+   },
+   "closing": {
+    "assets": "4626000.00",
+    "liability": "4805043.59"
+   },
+   "explained_assets": {
+    "CASH_FLOWS": "-825.00",
+    "RETURN_ON_ASSETS": "-24036.39"
+   },
+   "explained_liability": {
+    "EXPECTED_ACCRUAL": "37672.45",
+    "MARKET_CURVES": "-115064.46"
+   },
+   "rollforward_liability": "4805043.59",
+   "basis_meta": {
+    "open": {
+     "liability_series": "TP_PROXY_CH15",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    },
+    "close": {
+     "liability_series": "TP_PROXY_CH15",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    }
+   },
+   "method_meta": {
+    "open": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    },
+    "close": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    }
+   },
+   "change_log": [],
+   "closing_old_basis": null,
+   "data_corrections": [],
+   "feeds": [
+    {
+     "id": "F-EQ",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-GILT",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-LDI",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-CRED",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-PM",
+     "status": "STALE",
+     "material": true,
+     "vintage": false,
+     "value": "542000.00",
+     "exposure_pct": "0.05",
+     "exposure_note": "SYNTHETIC: a Level 3 NAV one quarter old may be wrong by up to 5% of its value"
+    },
+    {
+     "id": "L-CURVE",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "L-MORT",
+     "status": "STALE",
+     "material": true,
+     "vintage": true
+    }
+   ],
+   "challenge": true,
+   "note": ""
+  },
+  {
+   "id": "AC-PA-LARGE",
+   "label": "Panel: large unexplained liability residual (control)",
+   "plan": "PLAN_A",
+   "institution": "MERCIA",
+   "kind": "DB_MOVEMENT",
+   "period": {
+    "from": "2025-12-31",
+    "to": "2026-03-31"
+   },
+   "basis": "TECHNICAL_PROVISIONS",
+   "currency": "GBP",
+   "opening": {
+    "assets": "4674861.39",
+    "liability": "4882435.60"
+   },
+   "closing": {
+    "assets": "4650000.00",
+    "liability": "4866343.59"
+   },
+   "explained_assets": {
+    "CASH_FLOWS": "-825.00",
+    "RETURN_ON_ASSETS": "-24036.39"
+   },
+   "explained_liability": {
+    "EXPECTED_ACCRUAL": "37672.45",
+    "MARKET_CURVES": "-115064.46"
+   },
+   "rollforward_liability": "4805043.59",
+   "basis_meta": {
+    "open": {
+     "liability_series": "TP_PROXY_CH15",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    },
+    "close": {
+     "liability_series": "TP_PROXY_CH15",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    }
+   },
+   "method_meta": {
+    "open": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    },
+    "close": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    }
+   },
+   "change_log": [],
+   "closing_old_basis": null,
+   "data_corrections": [],
+   "feeds": [
+    {
+     "id": "F-EQ",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-GILT",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-LDI",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-CRED",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "F-PM",
+     "status": "STALE",
+     "material": true,
+     "vintage": false,
+     "value": "542000.00",
+     "exposure_pct": "0.05",
+     "exposure_note": "SYNTHETIC: a Level 3 NAV one quarter old may be wrong by up to 5% of its value"
+    },
+    {
+     "id": "L-CURVE",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "L-MORT",
+     "status": "STALE",
+     "material": true,
+     "vintage": true
+    }
+   ],
+   "challenge": true,
+   "note": ""
+  },
+  {
+   "plan": "MLDB",
+   "institution": "MERCIA",
+   "kind": "DB_MOVEMENT",
+   "period": {
+    "from": "2025-12-31",
+    "to": "2026-03-31"
+   },
+   "basis": "TECHNICAL_PROVISIONS",
+   "currency": "GBP",
+   "opening": {
+    "assets": "812000.00",
+    "liability": "898000.00"
+   },
+   "explained_assets": {
+    "RETURN_ON_ASSETS": "15125.00",
+    "BENEFITS_PAID": "-7125.00"
+   },
+   "explained_liability": {
+    "INTEREST": "10350.00",
+    "BENEFITS_PAID": "-7125.00",
+    "FINANCIAL_ASSUMPTIONS": "10175.00"
+   },
+   "method_meta": {
+    "open": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    },
+    "close": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    }
+   },
+   "change_log": [],
+   "data_corrections": [],
+   "feeds": [
+    {
+     "id": "M-NAV",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "L-CURVE",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    }
+   ],
+   "id": "MLDB-Q1-TP",
+   "label": "Mercia Legacy DB Plan quarter: small explained fall across the 90% boundary",
+   "closing": {
+    "assets": "820000.00",
+    "liability": "911833.76"
+   },
+   "rollforward_liability": "911400.00",
+   "basis_meta": {
+    "open": {
+     "liability_series": "TP_MLDB_ROLLFORWARD",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    },
+    "close": {
+     "liability_series": "TP_MLDB_ROLLFORWARD",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    }
+   },
+   "closing_old_basis": null,
+   "challenge": false,
+   "note": "closing amounts pinned from CH18-1.0.0; benefits MLDB-B4 7,125.00 from Chapter 12"
+  },
+  {
+   "plan": "MLDB",
+   "institution": "MERCIA",
+   "kind": "DB_MOVEMENT",
+   "period": {
+    "from": "2025-12-31",
+    "to": "2026-03-31"
+   },
+   "basis": "TECHNICAL_PROVISIONS",
+   "currency": "GBP",
+   "opening": {
+    "assets": "812000.00",
+    "liability": "898000.00"
+   },
+   "explained_assets": {
+    "RETURN_ON_ASSETS": "15125.00",
+    "BENEFITS_PAID": "-7125.00"
+   },
+   "explained_liability": {
+    "INTEREST": "10350.00",
+    "BENEFITS_PAID": "-7125.00",
+    "FINANCIAL_ASSUMPTIONS": "10175.00"
+   },
+   "method_meta": {
+    "open": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    },
+    "close": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    }
+   },
+   "change_log": [],
+   "data_corrections": [],
+   "feeds": [
+    {
+     "id": "M-NAV",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "L-CURVE",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    }
+   ],
+   "id": "AC-MLDB-CURVE",
+   "label": "Panel: MLDB discount-curve source switched without approval",
+   "closing": {
+    "assets": "820000.00",
+    "liability": "909483.76"
+   },
+   "rollforward_liability": "911400.00",
+   "basis_meta": {
+    "open": {
+     "liability_series": "TP_MLDB_ROLLFORWARD",
+     "discount_curve": "GILT_NOMINAL_RPI",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    },
+    "close": {
+     "liability_series": "TP_MLDB_ROLLFORWARD",
+     "discount_curve": "SONIA_SWAP",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    }
+   },
+   "closing_old_basis": {
+    "assets": "820000.00",
+    "liability": "911833.76"
+   },
+   "challenge": true,
+   "note": "the switch lifts the closing ratio from 89.93% to 90.16%, so the panel shows AMBER instead of RED"
+  },
+  {
+   "plan": "AUK",
+   "institution": "AURELIA",
+   "kind": "DB_MOVEMENT",
+   "basis": "IAS_19",
+   "currency": "GBP",
+   "method_meta": {
+    "open": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    },
+    "close": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    }
+   },
+   "change_log": [],
+   "data_corrections": [],
+   "closing_old_basis": null,
+   "feeds": [
+    {
+     "id": "AUK-CUSTODY",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "AUK-CURVE",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    }
+   ],
+   "basis_meta": {
+    "open": {
+     "liability_series": "IAS19_DBO",
+     "discount_curve": "AA_CORP_INDEX_X",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    },
+    "close": {
+     "liability_series": "IAS19_DBO",
+     "discount_curve": "AA_CORP_INDEX_X",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    }
+   },
+   "id": "AUK-Q1-IAS19",
+   "label": "Aurelia UK quarter: explained movement across the 5% deficit boundary",
+   "period": {
+    "from": "2025-12-31",
+    "to": "2026-03-31"
+   },
+   "opening": {
+    "assets": "38970000.00",
+    "liability": "41000000.00"
+   },
+   "closing": {
+    "assets": "39200000.00",
+    "liability": "41350000.00"
+   },
+   "explained_assets": {
+    "CONTRIBUTIONS": "400000.00",
+    "RETURN_ON_ASSETS": "410000.00",
+    "BENEFITS_PAID": "-580000.00"
+   },
+   "explained_liability": {
+    "INTEREST": "530000.00",
+    "SERVICE_COST": "120000.00",
+    "BENEFITS_PAID": "-580000.00",
+    "FINANCIAL_ASSUMPTIONS": "280000.00"
+   },
+   "rollforward_liability": "41290000.00",
+   "challenge": false,
+   "note": "contribution AUK-B4 400,000.00 from Chapter 12"
+  },
+  {
+   "plan": "AUK",
+   "institution": "AURELIA",
+   "kind": "DB_MOVEMENT",
+   "basis": "IAS_19",
+   "currency": "GBP",
+   "method_meta": {
+    "open": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    },
+    "close": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    }
+   },
+   "change_log": [],
+   "data_corrections": [],
+   "closing_old_basis": null,
+   "feeds": [
+    {
+     "id": "AUK-CUSTODY",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "AUK-CURVE",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    }
+   ],
+   "basis_meta": {
+    "open": {
+     "liability_series": "IAS19_DBO",
+     "discount_curve": "AA_CORP_INDEX_X",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    },
+    "close": {
+     "liability_series": "IAS19_DBO",
+     "discount_curve": "AA_CORP_INDEX_X",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "NOT_APPLICABLE"
+    }
+   },
+   "id": "AC-AUK-CONTROL",
+   "label": "Panel: Aurelia UK March month, small explained movement, all feeds fresh (control)",
+   "period": {
+    "from": "2026-02-28",
+    "to": "2026-03-31"
+   },
+   "opening": {
+    "assets": "39120000.00",
+    "liability": "41290000.00"
+   },
+   "closing": {
+    "assets": "39200000.00",
+    "liability": "41350000.00"
+   },
+   "explained_assets": {
+    "RETURN_ON_ASSETS": "273200.00",
+    "BENEFITS_PAID": "-193400.00"
+   },
+   "explained_liability": {
+    "INTEREST": "176700.00",
+    "SERVICE_COST": "40000.00",
+    "BENEFITS_PAID": "-193400.00",
+    "FINANCIAL_ASSUMPTIONS": "36700.00"
+   },
+   "rollforward_liability": "41350000.00",
+   "challenge": true
+  },
+  {
+   "plan": "ACE",
+   "institution": "AURELIA",
+   "kind": "DB_MOVEMENT",
+   "basis": "IAS_19",
+   "currency": "EUR",
+   "period": {
+    "from": "2025-12-31",
+    "to": "2026-03-31"
+   },
+   "opening_local": {
+    "assets": "71840000.00",
+    "liability": "68150000.00"
+   },
+   "closing_local": {
+    "assets": "72295600.00",
+    "liability": "68900000.00"
+   },
+   "explained_assets_local": {
+    "RETURN_ON_ASSETS": "612600.00",
+    "CONTRIBUTIONS": "455000.00",
+    "BENEFITS_PAID": "-612000.00"
+   },
+   "explained_liability_local": {
+    "INTEREST": "598000.00",
+    "SERVICE_COST": "214000.00",
+    "BENEFITS_PAID": "-612000.00",
+    "FINANCIAL_ASSUMPTIONS": "550000.00"
+   },
+   "method_meta": {
+    "open": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    },
+    "close": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    }
+   },
+   "change_log": [],
+   "data_corrections": [],
+   "feeds": [
+    {
+     "id": "ACE-CUSTODY",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "FX-ECB-REF",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    }
+   ],
+   "rollforward_liability_local": "68900000.00",
+   "series_ref": {
+    "series": "ACE_RESIDUAL_GBP",
+    "point": "2026-03-31"
+   },
+   "id": "ACE-Q1-GBP",
+   "label": "Aurelia Continental quarter in GBP: outlier triage between FX translation and market",
+   "fx": {
+    "open_rate": "1.1600",
+    "close_rate": "1.1500",
+    "close_rate_used": "1.1500"
+   },
+   "basis_meta": {
+    "open": {
+     "liability_series": "IAS19_DBO",
+     "discount_curve": "EUR_AA_CORP",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "MEASUREMENT_DATE"
+    },
+    "close": {
+     "liability_series": "IAS19_DBO",
+     "discount_curve": "EUR_AA_CORP",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "MEASUREMENT_DATE"
+    }
+   },
+   "closing_old_basis": null,
+   "challenge": false,
+   "note": "explained items arrive in EUR; the GBP attribution file omitted the translation line"
+  },
+  {
+   "plan": "ACE",
+   "institution": "AURELIA",
+   "kind": "DB_MOVEMENT",
+   "basis": "IAS_19",
+   "currency": "EUR",
+   "period": {
+    "from": "2025-12-31",
+    "to": "2026-03-31"
+   },
+   "opening_local": {
+    "assets": "71840000.00",
+    "liability": "68150000.00"
+   },
+   "closing_local": {
+    "assets": "72295600.00",
+    "liability": "68900000.00"
+   },
+   "explained_assets_local": {
+    "RETURN_ON_ASSETS": "612600.00",
+    "CONTRIBUTIONS": "455000.00",
+    "BENEFITS_PAID": "-612000.00"
+   },
+   "explained_liability_local": {
+    "INTEREST": "598000.00",
+    "SERVICE_COST": "214000.00",
+    "BENEFITS_PAID": "-612000.00",
+    "FINANCIAL_ASSUMPTIONS": "550000.00"
+   },
+   "method_meta": {
+    "open": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    },
+    "close": {
+     "attribution_order": "ASSETS_FIRST_SEQUENTIAL",
+     "rollforward_method": "CH15_PROXY_CONVEXITY",
+     "asset_pricing_source": "CUSTODIAN_CH11"
+    }
+   },
+   "change_log": [],
+   "data_corrections": [],
+   "feeds": [
+    {
+     "id": "ACE-CUSTODY",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    },
+    {
+     "id": "FX-ECB-REF",
+     "status": "FRESH",
+     "material": true,
+     "vintage": false
+    }
+   ],
+   "rollforward_liability_local": "68900000.00",
+   "series_ref": null,
+   "id": "AC-ACE-FXDATE",
+   "label": "Panel: ACE closing amounts translated at the 31 December rate",
+   "fx": {
+    "open_rate": "1.1600",
+    "close_rate": "1.1500",
+    "close_rate_used": "1.1600"
+   },
+   "basis_meta": {
+    "open": {
+     "liability_series": "IAS19_DBO",
+     "discount_curve": "EUR_AA_CORP",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "MEASUREMENT_DATE"
+    },
+    "close": {
+     "liability_series": "IAS19_DBO",
+     "discount_curve": "EUR_AA_CORP",
+     "curve_interpolation": "LINEAR_ZERO",
+     "inflation_wedge_bp": "100",
+     "mortality_table": "S3PMA_CMI2023_1.50",
+     "fx_rate_rule": "PRIOR_QUARTER_END"
+    }
+   },
+   "closing_old_basis": "RECOMPUTE_AT_CLOSE_RATE",
+   "challenge": true
+  },
+  {
+   "id": "PA-D-0310",
+   "label": "Plan A daily residual on the 10 March gilt-shock day",
+   "plan": "PLAN_A",
+   "institution": "MERCIA",
+   "kind": "DAILY_RESIDUAL",
+   "basis": "TP_PROXY",
+   "currency": "GBP",
+   "reference_liability": "4805043.59",
+   "series_ref": {
+    "series": "PA_DAILY_RESIDUAL",
+    "point": "2026-03-10"
+   },
+   "challenge": false
+  },
+  {
+   "id": "PA-D-0319",
+   "label": "Plan A daily residual on 19 March",
+   "plan": "PLAN_A",
+   "institution": "MERCIA",
+   "kind": "DAILY_RESIDUAL",
+   "basis": "TP_PROXY",
+   "currency": "GBP",
+   "reference_liability": "4805043.59",
+   "series_ref": {
+    "series": "PA_DAILY_RESIDUAL",
+    "point": "2026-03-19"
+   },
+   "challenge": false
+  },
+  {
+   "id": "NB-DC-REMIT",
+   "label": "Northbridge March 2026 contribution remittance",
+   "plan": "NB_DC",
+   "institution": "NORTHBRIDGE",
+   "kind": "DC_REMITTANCE",
+   "basis": "DC",
+   "currency": "GBP",
+   "month": "2026-03",
+   "expected": "107000.00",
+   "deadline": "2026-04-22",
+   "received": "101650.00",
+   "received_on": "2026-04-24",
+   "challenge": false,
+   "note": "SYNTHETIC continuation of the Chapter 18 remittance table (March unpaid at 31 March); scored on 24 April 2026"
+  },
+  {
+   "id": "NB-DC-UNITPRICE",
+   "label": "Northbridge default fund daily tracking difference, March 2026",
+   "plan": "NB_DC",
+   "institution": "NORTHBRIDGE",
+   "kind": "DC_UNIT_PRICE",
+   "basis": "DC",
+   "currency": "GBP",
+   "series_ref": {
+    "series": "NB_DEFAULT_TD_BP",
+    "point": "2026-03-17"
+   },
+   "challenge": false
+  },
+  {
+   "id": "NB-DB-ATTRIB",
+   "label": "Requested liability attribution panel for the Northbridge DC plan",
+   "plan": "NB_DC",
+   "institution": "NORTHBRIDGE",
+   "kind": "DB_ATTRIBUTION_REQUEST",
+   "basis": "TECHNICAL_PROVISIONS",
+   "currency": "GBP",
+   "challenge": false
+  }
+ ],
+ "series": {
+  "PA_DAILY_RESIDUAL": {
+   "label": "Plan A daily funding-proxy attribution residual, March 2026 (GBP)",
+   "unit": "GBP",
+   "values": {
+    "2026-03-02": "1200.00",
+    "2026-03-03": "-2300.00",
+    "2026-03-04": "850.00",
+    "2026-03-05": "-1600.00",
+    "2026-03-06": "2100.00",
+    "2026-03-09": "1900.00",
+    "2026-03-10": "-212400.00",
+    "2026-03-11": "-800.00",
+    "2026-03-12": "2600.00",
+    "2026-03-13": "-1400.00",
+    "2026-03-16": "700.00",
+    "2026-03-17": "-2900.00",
+    "2026-03-18": "1500.00",
+    "2026-03-19": "36800.00",
+    "2026-03-20": "-1100.00",
+    "2026-03-23": "2300.00",
+    "2026-03-24": "-600.00",
+    "2026-03-25": "1800.00",
+    "2026-03-26": "-2200.00",
+    "2026-03-27": "900.00",
+    "2026-03-30": "-1700.00",
+    "2026-03-31": "400.00"
+   },
+   "annotations": {
+    "2026-03-10": {
+     "feed": "L-CURVE",
+     "status": "STALE",
+     "pv01": "10483.29",
+     "bp": "20",
+     "note": "gilt-shock day; the curve feed failed and the proxy carried 9 March curves forward"
+    },
+    "2026-03-19": {
+     "note": "a 36,800.00 benefit payment mapped to the asset side twice (found on investigation)"
+    }
+   }
+  },
+  "NB_DEFAULT_TD_BP": {
+   "label": "Northbridge default lifestyle fund daily tracking difference against benchmark, March 2026 (bp)",
+   "unit": "bp",
+   "values": {
+    "2026-03-02": "2",
+    "2026-03-03": "-3",
+    "2026-03-04": "1",
+    "2026-03-05": "-1",
+    "2026-03-06": "4",
+    "2026-03-09": "-2",
+    "2026-03-10": "0",
+    "2026-03-11": "3",
+    "2026-03-12": "-4",
+    "2026-03-13": "1",
+    "2026-03-16": "2",
+    "2026-03-17": "-380",
+    "2026-03-18": "-1",
+    "2026-03-19": "3",
+    "2026-03-20": "-2",
+    "2026-03-23": "1",
+    "2026-03-24": "0",
+    "2026-03-25": "-3",
+    "2026-03-26": "2",
+    "2026-03-27": "-1",
+    "2026-03-30": "4",
+    "2026-03-31": "-2"
+   },
+   "annotations": {
+    "2026-03-17": {
+     "note": "unit price struck on a stale property-sleeve valuation and a mis-keyed FX rate"
+    }
+   }
+  },
+  "ACE_RESIDUAL_GBP": {
+   "label": "Aurelia Continental quarterly attribution residual in GBP",
+   "unit": "GBP",
+   "values": {
+    "2024-03-31": "1820.00",
+    "2024-06-30": "-2410.00",
+    "2024-09-30": "960.00",
+    "2024-12-31": "-1150.00",
+    "2025-03-31": "2730.00",
+    "2025-06-30": "-640.00",
+    "2025-09-30": "1390.00",
+    "2025-12-31": "-2050.00"
+   },
+   "current": "COMPUTED",
+   "annotations": {}
+  }
+ }
+}

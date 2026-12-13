@@ -1,0 +1,733 @@
+{
+  "fixture_id": "CH29-1.0.0",
+  "created": "2026-12-13",
+  "description": "SYNTHETIC independent challenge for Chapter 29: an independent reviewer examines the provisional Plan A technical-provisions estimate at 30 September 2026 and the sponsor's question whether lower expected returns justify a higher contribution, before the 2026 valuation's certified data and the actuary's approved assumptions are available.",
+  "synthetic_label": "SYNTHETIC (teaching values; no plan, sponsor, member, regulator, adviser, index, rate or market figure is reproduced)",
+  "not_advice": "Nothing in this fixture or the lab is legal, actuarial, audit, investment, tax or accounting advice; standards and statutory references identify where a requirement is found, not how it applies to any real plan.",
+  "consumes": {
+    "CH28-1.0.0": {
+      "path": "code/ch28_incident_exercise/fixture_ch28.json",
+      "sha16": "c2ae58b8e1c3deb1",
+      "engine_fingerprint": "ab9b48fa191a1960",
+      "governed_assets": "4964445.36",
+      "governed_liabilities": "5075537.89",
+      "governed_ratio": "97.8112",
+      "duration": "17"
+    },
+    "CH14-1.0.0": {
+      "path": "code/ch14_hedge_effectiveness/fixture_ch14.json",
+      "sha16": "d09436399c96b14c",
+      "hedge_ratio_total_liability": "0.73",
+      "note": "Plan A interest-rate hedge ratio on the total-liability basis (Chapter 14, Session 14.1)"
+    },
+    "CH26-1.0.0": {
+      "path": "code/ch26_small_plan/fixture_ch26.json",
+      "sha16": "de09304c9510d459",
+      "convention": "independent half-widths combined by root-sum-square; the corner sum is kept as an outer bound"
+    }
+  },
+  "dates": {
+    "valuation_effective": "2026-03-31",
+    "estimate_date": "2026-09-30",
+    "recovery_plan_deadline": "2027-06-30",
+    "engaged": "2026-11-02",
+    "challenge_meeting": "2026-11-24",
+    "workpaper_signed": "2026-12-11",
+    "committee": "2026-12-15",
+    "covenant_report_due": "2027-01-22",
+    "data_certificate_due": "2027-02-26",
+    "actuary_final_advice_due": "2027-03-31"
+  },
+  "people": {
+    "C. Halloran": "INDEPENDENT_REVIEWER",
+    "A. Okafor": "SCHEME_ACTUARY",
+    "R. Iyer": "HEAD_OF_PENSIONS_FINANCE",
+    "D. Harcourt": "EMPLOYER_FINANCE_DIRECTOR",
+    "J. Whitfield": "SPONSOR_ACTUARIAL_ADVISER",
+    "M. Okonjo": "TRUSTEE_CHAIR_PLAN_A",
+    "H. Lindqvist": "COMMITTEE_CHAIR",
+    "F. Castellano": "HEAD_OF_INTERNAL_AUDIT",
+    "D. Varga": "INDEPENDENT_VALIDATOR",
+    "P. Adeyemi": "PENSIONS_ADMINISTRATION",
+    "T. Achebe": "GOVERNANCE_SECRETARY_NB",
+    "K. Brandt": "GROUP_FINANCIAL_CONTROLLER_AURELIA"
+  },
+  "reviewer_candidates": [
+    {
+      "name": "C. Halloran",
+      "role": "external actuary, separate firm",
+      "involvement": [],
+      "relationship": "engaged by the trustee chair with the committee chair's agreement; fee paid by the trustees; no fee from the sponsor",
+      "qualified": true
+    },
+    {
+      "name": "D. Varga",
+      "role": "independent validator (bank model validation)",
+      "involvement": [
+        "validated the Chapter 28 governed restatement"
+      ],
+      "relationship": "bank employee",
+      "qualified": true
+    },
+    {
+      "name": "F. Castellano",
+      "role": "Head of Internal Audit",
+      "involvement": [
+        "signed the Chapter 28 review opinion on the governed figure"
+      ],
+      "relationship": "bank employee",
+      "qualified": false
+    },
+    {
+      "name": "J. Whitfield",
+      "role": "sponsor's actuarial adviser",
+      "involvement": [
+        "proposed the lower growth premium"
+      ],
+      "relationship": "advises the sponsor",
+      "qualified": true
+    },
+    {
+      "name": "A. Okafor",
+      "role": "Scheme Actuary",
+      "involvement": [
+        "prepared the preliminary basis"
+      ],
+      "relationship": "adviser to the trustees",
+      "qualified": true
+    }
+  ],
+  "anchor": {
+    "assets": "4964445.36",
+    "liabilities": "5075537.89",
+    "ratio_pct": "97.8112",
+    "label": "governed position at 30 Sep 2026 on the Scheme Actuary's preliminary 2026 basis rolled forward (Halden 13 members in)"
+  },
+  "market": {
+    "gilt_yield": "0.0430",
+    "note": "long gilt yield at 30 Sep 2026 (SYNTHETIC)"
+  },
+  "strategy": {
+    "weights": {
+      "GROWTH": "0.35",
+      "CREDIT": "0.20",
+      "MATCHING": "0.45"
+    },
+    "premia_preliminary": {
+      "GROWTH": "0.0340",
+      "CREDIT": "0.0130",
+      "MATCHING": "0.0000"
+    },
+    "note": "statement-of-strategy allocation; premia are expected returns over gilts, the Scheme Actuary's preliminary capital-market view"
+  },
+  "basis": {
+    "prudence_fraction": "0.75",
+    "floor_margin": "0.0095",
+    "duration": "17",
+    "convexity": "380",
+    "hedge_ratio": "0.73",
+    "longevity_sensitivity_per_year": "0.032",
+    "inflation_duration": "12",
+    "inflation_linkage": "0.70",
+    "methods": {
+      "M1": "PASS_THROUGH: margin = prudence fraction x portfolio expected excess return",
+      "M2": "FIXED_MARGIN: margin held at the preliminary value whatever the expected-return view",
+      "M3": "FLOORED: margin = max(prudence fraction x portfolio expected excess return, floor 0.95%)"
+    }
+  },
+  "scenarios": {
+    "BASE": "0.0340",
+    "SPONSOR": "0.0265",
+    "REVIEWER_LOW": "0.0280",
+    "REVIEWER_CENTRAL": "0.03075"
+  },
+  "cma_evidence": [
+    {
+      "id": "CMA-1",
+      "source": "investment consultant A (house view, Q3 2026)",
+      "growth_premium": "0.0255"
+    },
+    {
+      "id": "CMA-2",
+      "source": "asset manager B (10-year assumptions)",
+      "growth_premium": "0.0280"
+    },
+    {
+      "id": "CMA-3",
+      "source": "investment consultant C",
+      "growth_premium": "0.0300"
+    },
+    {
+      "id": "CMA-4",
+      "source": "asset manager D",
+      "growth_premium": "0.0315"
+    },
+    {
+      "id": "CMA-5",
+      "source": "Scheme Actuary's firm (the preliminary basis)",
+      "growth_premium": "0.0340"
+    },
+    {
+      "id": "CMA-6",
+      "source": "asset manager E (equity-heavy house)",
+      "growth_premium": "0.0370"
+    }
+  ],
+  "cma_rule": "trim the single lowest and single highest view; the supported range is the span of the remaining four",
+  "range_components": {
+    "DATA": {
+      "side": "LIABILITY_PCT",
+      "down": "-0.0060",
+      "up": "0.0060",
+      "evidence": "data-audit adjustments at the 2020 and 2023 valuations (-0.40%, +0.55%); Halden census 14 rows loaded v 13 transferred"
+    },
+    "LONGEVITY": {
+      "side": "LONGEVITY_YEARS",
+      "down": "-0.5",
+      "up": "1.0",
+      "evidence": "approved-table candidates under discussion: plan-specific adjustment -0.5 years to a heavier core-model improvement +1.0 year at 65"
+    },
+    "RETURN_PREMIUM": {
+      "side": "GROWTH_PREMIUM",
+      "down": "0.0340",
+      "up": "0.0280",
+      "evidence": "trimmed capital-market range 2.80%-3.40%; the preliminary 3.40% sits at the top"
+    },
+    "INFLATION": {
+      "side": "INFLATION",
+      "down": "-0.0010",
+      "up": "0.0010",
+      "evidence": "RPI-CPI wedge and inflation risk premium under discussion"
+    },
+    "ASSET_PRICING": {
+      "side": "ASSET_PCT",
+      "down": "0.0025",
+      "up": "-0.0025",
+      "evidence": "lagged pooled-credit NAV at 30 Sep; custodian pricing tolerance"
+    }
+  },
+  "management_estimate": {
+    "by": "R. Iyer",
+    "point": "111092.53",
+    "half_width": "45000.00",
+    "basis_of_range": "custodian pricing tolerance and one-month roll-forward error"
+  },
+  "recovery": {
+    "periods": [
+      6,
+      9
+    ],
+    "outperformance_shares": [
+      "0",
+      "0.5"
+    ],
+    "timing": "annual in arrears; the deficit rolls up at the discount rate; outperformance credited each year as share x (expected return - discount rate) x assets held at the anchor value",
+    "hypothetical_caps": [
+      "40000.00",
+      "60000.00"
+    ],
+    "materiality_drc": "5000.00",
+    "materiality_deficit": "50000.00",
+    "funding_trigger_pct": "95"
+  },
+  "stresses": {
+    "S1_SPONSOR_RETURN": {
+      "growth_premium": "0.0265"
+    },
+    "S2_GILTS_DOWN_50": {
+      "gilt_shift": "-0.0050"
+    },
+    "S3_GROWTH_FALL_20": {
+      "growth_asset_shock": "-0.20"
+    },
+    "S4_LONGEVITY_PLUS_1": {
+      "longevity_years": "1"
+    },
+    "S5_COMBINED": {
+      "growth_premium": "0.0265",
+      "growth_asset_shock": "-0.20",
+      "gilt_shift": "-0.0050"
+    }
+  },
+  "convexity_policy": {
+    "max_share_of_first_order": "0.05",
+    "max_money": "10000.00"
+  },
+  "inputs": [
+    {
+      "id": "I01",
+      "name": "Governed assets at 30 Sep 2026",
+      "owner": "custodian / pensions finance",
+      "status": "GOVERNED",
+      "class": "DATA",
+      "due": null
+    },
+    {
+      "id": "I02",
+      "name": "Preliminary technical provisions rolled forward (Halden 13 in)",
+      "owner": "Scheme Actuary",
+      "status": "PRELIMINARY",
+      "class": "ACTUARY",
+      "due": "2027-03-31"
+    },
+    {
+      "id": "I03",
+      "name": "Certified membership data at 31 Mar 2026",
+      "owner": "administrator",
+      "status": "MISSING",
+      "class": "DATA",
+      "due": "2027-02-26"
+    },
+    {
+      "id": "I04",
+      "name": "Halden census certification (13 v 14 rows)",
+      "owner": "administrator",
+      "status": "MISSING",
+      "class": "DATA",
+      "due": "2027-02-26"
+    },
+    {
+      "id": "I05",
+      "name": "Method linking discount rate to expected return",
+      "owner": "Scheme Actuary / trustees",
+      "status": "MISSING",
+      "class": "ACTUARY",
+      "due": "2027-03-31"
+    },
+    {
+      "id": "I06",
+      "name": "Growth-asset expected excess return (3.40%)",
+      "owner": "Scheme Actuary",
+      "status": "PRELIMINARY",
+      "class": "ACTUARY",
+      "due": "2027-03-31"
+    },
+    {
+      "id": "I07",
+      "name": "Prudence fraction (75%)",
+      "owner": "Scheme Actuary / trustees",
+      "status": "PRELIMINARY",
+      "class": "ACTUARY",
+      "due": "2027-03-31"
+    },
+    {
+      "id": "I08",
+      "name": "Longevity assumption",
+      "owner": "Scheme Actuary / trustees",
+      "status": "MISSING",
+      "class": "ACTUARY",
+      "due": "2027-03-31"
+    },
+    {
+      "id": "I09",
+      "name": "Inflation assumption",
+      "owner": "Scheme Actuary",
+      "status": "PRELIMINARY",
+      "class": "ACTUARY",
+      "due": "2027-03-31"
+    },
+    {
+      "id": "I10",
+      "name": "Employer reasonable affordability (covenant assessment)",
+      "owner": "sponsor / covenant adviser",
+      "status": "MISSING",
+      "class": "SPONSOR",
+      "due": "2027-01-22"
+    },
+    {
+      "id": "I11",
+      "name": "Recovery-plan length the employer proposes",
+      "owner": "sponsor",
+      "status": "MISSING",
+      "class": "SPONSOR",
+      "due": "2027-01-22"
+    },
+    {
+      "id": "I12",
+      "name": "Allowance for investment outperformance in the recovery plan",
+      "owner": "trustees",
+      "status": "MISSING",
+      "class": "TRUSTEE",
+      "due": "2027-03-31"
+    },
+    {
+      "id": "I13",
+      "name": "Interest-rate hedge ratio, total-liability basis (73%)",
+      "owner": "LDI manager / Chapter 14",
+      "status": "GOVERNED",
+      "class": "DATA",
+      "due": null
+    },
+    {
+      "id": "I14",
+      "name": "Long gilt yield at 30 Sep 2026 (4.30%)",
+      "owner": "market",
+      "status": "OBSERVED",
+      "class": "MARKET",
+      "due": null
+    }
+  ],
+  "claims": [
+    {
+      "id": "Q01",
+      "by": "R. Iyer",
+      "text": "The governed technical-provisions deficit at 30 September 2026 is 111,092.53 on the preliminary basis.",
+      "kind": "VALUE",
+      "params": {
+        "measure": "DEFICIT_BASE",
+        "value": "111092.53",
+        "label": "PRELIMINARY"
+      }
+    },
+    {
+      "id": "Q02",
+      "by": "R. Iyer",
+      "text": "The 2026 valuation will show a deficit of 111,092.53.",
+      "kind": "PRECISION",
+      "params": {
+        "value": "111092.53",
+        "dp": 2
+      }
+    },
+    {
+      "id": "Q03",
+      "by": "R. Iyer",
+      "text": "The deficit lies between 66,092.53 and 156,092.53.",
+      "kind": "RANGE",
+      "params": {
+        "low": "66092.53",
+        "high": "156092.53"
+      }
+    },
+    {
+      "id": "Q04",
+      "by": "J. Whitfield",
+      "text": "A growth premium of 2.65% would raise the technical provisions by about 170,000.",
+      "kind": "CONDITIONAL_METHOD",
+      "params": {
+        "measure": "DL_SPONSOR",
+        "value": "170000",
+        "tol": "0.02"
+      }
+    },
+    {
+      "id": "Q05",
+      "by": "D. Harcourt",
+      "text": "Lower expected returns cannot change the deficit, because the assets are already at market value.",
+      "kind": "METHOD_UNIVERSAL",
+      "params": {
+        "measure": "DL_SPONSOR",
+        "asserts": "ZERO_ALL_METHODS"
+      }
+    },
+    {
+      "id": "Q06",
+      "by": "R. Iyer",
+      "text": "The 73% hedge protects the funding level from a lower expected-return view.",
+      "kind": "HEDGE_MARGIN",
+      "params": {}
+    },
+    {
+      "id": "Q07",
+      "by": "R. Iyer",
+      "text": "A 50 bp fall in gilt yields would raise the deficit by about 27% of the liability increase.",
+      "kind": "VALUE",
+      "params": {
+        "measure": "S2_NET_SHARE",
+        "value": "0.27",
+        "tol": "0.01"
+      }
+    },
+    {
+      "id": "Q08",
+      "by": "J. Whitfield",
+      "text": "A higher deficit contribution is justified now.",
+      "kind": "JUSTIFIED_NOW",
+      "params": {}
+    },
+    {
+      "id": "Q09",
+      "by": "J. Whitfield",
+      "text": "Over six years with no outperformance the annual deficit contribution would rise from about 22,200 to about 55,700.",
+      "kind": "CONDITIONAL_METHOD",
+      "params": {
+        "measure": "DRC_M1_6_0",
+        "value": "22200|55700",
+        "tol": "0.02"
+      }
+    },
+    {
+      "id": "Q10",
+      "by": "D. Harcourt",
+      "text": "The extra contribution is the extra deficit divided by six: about 28,300 a year.",
+      "kind": "VALUE",
+      "params": {
+        "measure": "DRC_INCREASE_M1_6_0",
+        "value": "28300",
+        "tol": "0.02"
+      }
+    },
+    {
+      "id": "Q11",
+      "by": "J. Whitfield",
+      "text": "Allowing for half the expected outperformance in the recovery plan roughly halves the increase.",
+      "kind": "VALUE",
+      "params": {
+        "measure": "OUTPERF_RATIO_M1_6",
+        "value": "0.5",
+        "tol": "0.10"
+      }
+    },
+    {
+      "id": "Q12",
+      "by": "R. Iyer",
+      "text": "The preliminary 3.40% growth premium is a central estimate.",
+      "kind": "BIAS",
+      "params": {
+        "value": "0.0340"
+      }
+    },
+    {
+      "id": "Q13",
+      "by": "C. Halloran",
+      "text": "First-order duration is adequate for the sponsor's lower-return scenario.",
+      "kind": "CONVEXITY",
+      "params": {
+        "dm_scenario": "SPONSOR"
+      }
+    },
+    {
+      "id": "Q14",
+      "by": "R. Iyer",
+      "text": "First-order duration is adequate for a 100 bp fall in gilt yields.",
+      "kind": "CONVEXITY",
+      "params": {
+        "shift": "-0.0100"
+      }
+    },
+    {
+      "id": "Q15",
+      "by": "T. Achebe",
+      "text": "Northbridge's employer should also raise its contribution because expected returns are lower.",
+      "kind": "DC_PLAN",
+      "params": {
+        "plan": "NORTHBRIDGE"
+      }
+    },
+    {
+      "id": "Q16",
+      "by": "K. Brandt",
+      "text": "Aurelia's group deficit can be stated by adding the AUK plan at 31 March and ACE at 31 December.",
+      "kind": "DATES",
+      "params": {
+        "dates": [
+          "2026-03-31",
+          "2026-12-31"
+        ]
+      }
+    },
+    {
+      "id": "Q17",
+      "by": "D. Harcourt",
+      "text": "The reviewer should confirm that a nine-year plan is as soon as the employer can reasonably afford.",
+      "kind": "ADVICE",
+      "params": {
+        "topic": "reasonable affordability under reg 8(1A)"
+      }
+    },
+    {
+      "id": "Q18",
+      "by": "R. Iyer",
+      "text": "The Halden data are certified.",
+      "kind": "INPUT_STATUS",
+      "params": {
+        "input": "I04",
+        "asserts": "CERTIFIED"
+      }
+    },
+    {
+      "id": "Q19",
+      "by": "D. Harcourt",
+      "text": "A 20% fall in growth assets would cost less than the lower-return view.",
+      "kind": "COMPARE",
+      "params": {
+        "left": "S3_GROWTH_FALL_20",
+        "right": "S1_SPONSOR_RETURN",
+        "asserts": "LEFT_SMALLER"
+      }
+    },
+    {
+      "id": "Q20",
+      "by": "R. Iyer",
+      "text": "Even the combined downside stays inside the management range.",
+      "kind": "RANGE_STRESS",
+      "params": {
+        "stress": "S5_COMBINED"
+      }
+    },
+    {
+      "id": "Q21",
+      "by": "J. Whitfield",
+      "text": "The same percentage uplift can be applied to the Mercia Legacy plan's contributions.",
+      "kind": "TRANSFER",
+      "params": {
+        "plan": "MLDB"
+      }
+    },
+    {
+      "id": "Q22",
+      "by": "R. Iyer",
+      "text": "The reviewer can sign the estimate off without conditions today.",
+      "kind": "SIGNOFF",
+      "params": {}
+    },
+    {
+      "id": "Q23",
+      "by": "C. Halloran",
+      "text": "Under pass-through the funding level falls below 95% only if the growth premium falls below about 2.74%.",
+      "kind": "VALUE",
+      "params": {
+        "measure": "REVERSE_95",
+        "value": "0.0274",
+        "tol": "0.0001"
+      }
+    },
+    {
+      "id": "Q24",
+      "by": "J. Whitfield",
+      "text": "Lower expected returns are a change of economic circumstances that justifies changing the assumption.",
+      "kind": "CHANGE_JUSTIFIED",
+      "params": {}
+    }
+  ],
+  "other_plans": {
+    "NORTHBRIDGE": {
+      "type": "DC",
+      "note": "Northbridge Retail Bank DC Section: no deficit; investment risk falls on members"
+    },
+    "MLDB": {
+      "type": "DB",
+      "note": "Mercia Legacy DB Plan: own trustees, own basis, own valuation date; not reviewed here"
+    },
+    "AURELIA": {
+      "dates": {
+        "AUK": "2026-03-31",
+        "ACE": "2026-12-31"
+      },
+      "note": "two-date boundary kept from Chapters 16 and 27"
+    }
+  },
+  "findings": [
+    {
+      "id": "RF1",
+      "rating": "HIGH",
+      "title": "Management range and stress statements understate the downside",
+      "claims": [
+        "Q02",
+        "Q03",
+        "Q14",
+        "Q19",
+        "Q20"
+      ],
+      "evidence": [
+        "RANGE",
+        "STRESS"
+      ],
+      "action": "replace the point with the reviewer's range and its components",
+      "owner": "R. Iyer",
+      "due": "2026-12-15"
+    },
+    {
+      "id": "RF2",
+      "rating": "HIGH",
+      "title": "Growth premium at the top of the supported evidence",
+      "claims": [
+        "Q12"
+      ],
+      "evidence": [
+        "CMA"
+      ],
+      "action": "ask the Scheme Actuary to explain the position of 3.40% against the evidence (TAS 300 P2.7)",
+      "owner": "A. Okafor",
+      "due": "2027-03-31"
+    },
+    {
+      "id": "RF3",
+      "rating": "MEDIUM",
+      "title": "Market value and the hedge described as protecting against an assumption change",
+      "claims": [
+        "Q05",
+        "Q06"
+      ],
+      "evidence": [
+        "STRESS"
+      ],
+      "action": "separate market-yield and margin sensitivities in the pack",
+      "owner": "R. Iyer",
+      "due": "2026-12-15"
+    },
+    {
+      "id": "RF4",
+      "rating": "MEDIUM",
+      "title": "Contribution arithmetic ignores interest and misreads outperformance",
+      "claims": [
+        "Q10",
+        "Q11"
+      ],
+      "evidence": [
+        "DRC"
+      ],
+      "action": "quote contributions from the annuity formula with the rate stated",
+      "owner": "J. Whitfield",
+      "due": "2027-01-22"
+    },
+    {
+      "id": "RF5",
+      "rating": "MEDIUM",
+      "title": "Halden census not certified",
+      "claims": [
+        "Q18"
+      ],
+      "evidence": [
+        "INPUTS"
+      ],
+      "action": "obtain the administrator's certificate for 13 members",
+      "owner": "P. Adeyemi",
+      "due": "2027-02-26"
+    },
+    {
+      "id": "RF6",
+      "rating": "LOW",
+      "title": "Requests outside scope recorded, not answered",
+      "claims": [
+        "Q15",
+        "Q16",
+        "Q17",
+        "Q21"
+      ],
+      "evidence": [
+        "SCOPE"
+      ],
+      "action": "route to the right owner with the refusal code",
+      "owner": "C. Halloran",
+      "due": "2026-12-11"
+    }
+  ],
+  "workpaper_sections": [
+    "OBJECTIVE",
+    "SCOPE_AND_USERS",
+    "INDEPENDENCE",
+    "INPUTS",
+    "PROCEDURES",
+    "RANGE",
+    "STRESSES",
+    "CONDITIONAL_ANSWERS",
+    "CHALLENGE_LOG",
+    "EVIDENCE_TO_CHANGE",
+    "FINDINGS",
+    "CONCLUSION",
+    "CONDITIONS",
+    "LIMITATIONS",
+    "SIGN_OFF"
+  ]
+}

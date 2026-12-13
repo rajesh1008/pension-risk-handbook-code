@@ -1,0 +1,138 @@
+[
+ {
+  "id": "UK_TRUSTEES",
+  "jurisdiction": "UK",
+  "name": "Trustees of the scheme",
+  "role": "decide the funding and investment strategy, the methods and assumptions for technical provisions and the recovery plan",
+  "authority": "Pensions Act 2004 ss222-226",
+  "source": "SRC-PA2004-S222-CP28"
+ },
+ {
+  "id": "UK_EMPLOYER",
+  "jurisdiction": "UK",
+  "name": "Employer (Mercia Clearing Bank plc)",
+  "role": "must agree the strategy, the technical-provisions methods and assumptions, the recovery plan and the schedule of contributions",
+  "authority": "Pensions Act 2004 s229(1)",
+  "source": "SRC-PA2004-S229-CP28"
+ },
+ {
+  "id": "UK_SCHEME_ACTUARY",
+  "jurisdiction": "UK",
+  "name": "Scheme Actuary",
+  "role": "advises and certifies the calculation of technical provisions",
+  "authority": "Pensions Act 2004 s225",
+  "source": "SRC-PA2004-S225"
+ },
+ {
+  "id": "UK_TPR",
+  "jurisdiction": "UK",
+  "name": "The Pensions Regulator",
+  "role": "receives the valuation and recovery plan; may exercise powers where agreement fails",
+  "authority": "Pensions Act 2004 s231",
+  "source": "SRC-PA2004-S229-CP28"
+ },
+ {
+  "id": "UK_PPF",
+  "jurisdiction": "UK",
+  "name": "Pension Protection Fund Board",
+  "role": "sets the s179 assumptions guidance; pays compensation",
+  "authority": "Pensions Act 2004 s179",
+  "source": "SRC-PA2004-S222"
+ },
+ {
+  "id": "UK_SPONSOR_DIRECTORS",
+  "jurisdiction": "UK",
+  "name": "Directors of the sponsor",
+  "role": "prepare the sponsor's IFRS financial statements, including the IAS 19 net defined benefit liability (asset)",
+  "authority": "IAS 19 (UK-adopted IFRS)",
+  "source": "SRC-IAS19-58-60"
+ },
+ {
+  "id": "US_PLAN_SPONSOR",
+  "jurisdiction": "US",
+  "name": "Plan sponsor (the employer)",
+  "role": "makes the minimum required contribution; may elect to use prefunding and carryover balances",
+  "authority": "ERISA s3(16)(B); IRC s430(a), (f)",
+  "source": "SRC-ERISA-3-16-CP28"
+ },
+ {
+  "id": "US_PLAN_ADMINISTRATOR",
+  "jurisdiction": "US",
+  "name": "Plan administrator",
+  "role": "operates the plan, applies benefit restrictions under the plan's terms, files premium returns",
+  "authority": "ERISA s3(16)(A); IRC s436",
+  "source": "SRC-ERISA-3-16-CP28"
+ },
+ {
+  "id": "US_ENROLLED_ACTUARY",
+  "jurisdiction": "US",
+  "name": "Plan's enrolled actuary",
+  "role": "measures the funding target and certifies the adjusted funding target attainment percentage; discloses risk under ASOP No. 51",
+  "authority": "IRC s430, s436; ASOP No. 51 and No. 4",
+  "source": "SRC-ASOP51-CP28"
+ },
+ {
+  "id": "US_FIDUCIARY",
+  "jurisdiction": "US",
+  "name": "Plan fiduciary",
+  "role": "acts solely in the interest of participants with the care of a prudent person",
+  "authority": "ERISA s404(a)(1)",
+  "source": "SRC-ERISA-404-CP28"
+ },
+ {
+  "id": "US_PBGC",
+  "jurisdiction": "US",
+  "name": "Pension Benefit Guaranty Corporation",
+  "role": "insures benefits; charges a variable-rate premium on unfunded vested benefits",
+  "authority": "ERISA s4006 (29 USC 1306)",
+  "source": "SRC-ERISA-4006-CP28"
+ },
+ {
+  "id": "US_SPONSOR_MANAGEMENT",
+  "jurisdiction": "US",
+  "name": "Sponsor management (US GAAP reporting package)",
+  "role": "selects the ASC 715 settlement discount rate and reports the projected benefit obligation",
+  "authority": "FASB ASC 715",
+  "source": "SRC-PWC-ASC715"
+ },
+ {
+  "id": "EU_IORP_BOARD",
+  "jurisdiction": "EU",
+  "name": "Management body of the IORP (ACE)",
+  "role": "holds sufficient and appropriate assets; adopts a recovery plan where cover falls short",
+  "authority": "Directive (EU) 2016/2341 Art. 14 as transposed by the home Member State",
+  "source": "SRC-IORP2-ART13-14-CP28"
+ },
+ {
+  "id": "EU_ACTUARIAL_FUNCTION",
+  "jurisdiction": "EU",
+  "name": "Actuary or actuarial function",
+  "role": "executes and certifies the calculation of technical provisions",
+  "authority": "Directive (EU) 2016/2341 Art. 13(4)",
+  "source": "SRC-IORP2-ART13-14-CP28"
+ },
+ {
+  "id": "EU_COMPETENT_AUTHORITY",
+  "jurisdiction": "EU",
+  "name": "Competent authority of the home Member State",
+  "role": "may approve the recovery plan",
+  "authority": "Directive (EU) 2016/2341 Art. 14(2)(a)",
+  "source": "SRC-IORP2-ART13-14-CP28"
+ },
+ {
+  "id": "DE_EMPLOYER",
+  "jurisdiction": "DE",
+  "name": "Employer under a direct promise (Direktzusage)",
+  "role": "reviews pension adjustments every three years at its equitable discretion",
+  "authority": "BetrAVG s16(1)",
+  "source": "SRC-BETRAVG-16-CP28"
+ },
+ {
+  "id": "DE_PSVAG",
+  "jurisdiction": "DE",
+  "name": "Insolvency protection body (Trager der Insolvenzsicherung)",
+  "role": "pays the promised benefit if the employer becomes insolvent",
+  "authority": "BetrAVG s7(1)",
+  "source": "SRC-BETRAVG-7-CP28"
+ }
+]

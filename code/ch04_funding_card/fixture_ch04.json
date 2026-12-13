@@ -1,0 +1,478 @@
+{
+ "fixture_version": "CH4-1.0.0",
+ "description": "Chapter 4 funding card: Mercia opening packet, denominator-only shock, invalid denominators, DC rejection, basis mismatch, rounding near a trigger, Thought Experiment 2, Required Investigation (1), Simpson weighting trap, Aurelia and Northbridge transfer cases. All amounts synthetic.",
+ "evidence_label": "derived under stated assumptions (synthetic teaching fixture)",
+ "units": "millions of plan currency",
+ "display_rules": {
+  "ratio_decimals": 2,
+  "ratio_rounding_default": "HALF_UP",
+  "amount_decimals": 2,
+  "amount_rounding_default": "HALF_UP",
+  "bp_precision": "ratio stored exactly; displayed to 1bp (0.01 percentage point)"
+ },
+ "cards": [
+  {
+   "case_id": "MLDB-OPEN",
+   "plan_id": "MLDB",
+   "institution": "Mercia Clearing Bank plc",
+   "plan_type": "DB",
+   "valuation_date": "2026-03-31",
+   "position_date": "2026-03-31",
+   "asset_basis": "FV-2026.1",
+   "obligation_basis": "FV-2026.1",
+   "estimate_flag": "CERTIFIED",
+   "method_id": null,
+   "currency": "GBP",
+   "unit": "m",
+   "assets": "90",
+   "obligations": "100",
+   "expected_state": "OK",
+   "expected_ratio_display": "90.00%",
+   "expected_position_display": "-10.00m"
+  },
+  {
+   "case_id": "MLDB-JUN",
+   "plan_id": "MLDB",
+   "institution": "Mercia Clearing Bank plc",
+   "plan_type": "DB",
+   "valuation_date": "2026-03-31",
+   "position_date": "2026-06-30",
+   "asset_basis": "FV-2026.1",
+   "obligation_basis": "FV-2026.1",
+   "estimate_flag": "ROLLED_ESTIMATE",
+   "method_id": "RF-METHOD-MLDB-2026-01",
+   "currency": "GBP",
+   "unit": "m",
+   "assets": "93",
+   "obligations": "106",
+   "expected_state": "OK",
+   "expected_ratio_display": "87.74%",
+   "expected_position_display": "-13.00m"
+  },
+  {
+   "case_id": "MLDB-DENOM-ONLY",
+   "plan_id": "MLDB",
+   "institution": "Mercia Clearing Bank plc",
+   "plan_type": "DB",
+   "valuation_date": "2026-03-31",
+   "position_date": "2026-06-30",
+   "asset_basis": "FV-2026.1",
+   "obligation_basis": "FV-2026.1",
+   "estimate_flag": "ROLLED_ESTIMATE",
+   "method_id": "RF-METHOD-MLDB-2026-01",
+   "currency": "GBP",
+   "unit": "m",
+   "assets": "90",
+   "obligations": "106",
+   "expected_state": "OK",
+   "expected_ratio_display": "84.91%",
+   "expected_position_display": "-16.00m",
+   "note": "counterfactual: assets held at 90, only the denominator moves"
+  },
+  {
+   "case_id": "MLDB-WU-ZERO",
+   "plan_id": "MLDB-WU",
+   "institution": "Mercia Clearing Bank plc",
+   "plan_type": "DB",
+   "valuation_date": "2026-06-30",
+   "position_date": "2026-06-30",
+   "asset_basis": "WU-FINAL",
+   "obligation_basis": "WU-FINAL",
+   "estimate_flag": "CERTIFIED",
+   "method_id": null,
+   "currency": "GBP",
+   "unit": "m",
+   "assets": "0.4",
+   "obligations": "0",
+   "expected_state": "UNAVAILABLE_ZERO_DENOMINATOR",
+   "expected_ratio_display": "n/a",
+   "expected_position_display": "+0.40m",
+   "note": "wound-up section after buy-out; residual cash awaiting distribution"
+  },
+  {
+   "case_id": "MLDB-SIGNFLIP",
+   "plan_id": "MLDB",
+   "institution": "Mercia Clearing Bank plc",
+   "plan_type": "DB",
+   "valuation_date": "2026-03-31",
+   "position_date": "2026-06-30",
+   "asset_basis": "FV-2026.1",
+   "obligation_basis": "FV-2026.1",
+   "estimate_flag": "ROLLED_ESTIMATE",
+   "method_id": "RF-METHOD-MLDB-2026-01",
+   "currency": "GBP",
+   "unit": "m",
+   "assets": "93",
+   "obligations": "-106",
+   "expected_state": "INVALID_NEGATIVE_DENOMINATOR",
+   "expected_ratio_display": "n/a",
+   "expected_position_display": "n/a",
+   "note": "ledger extract stored obligation with accounting sign"
+  },
+  {
+   "case_id": "MSPB-NOOBL",
+   "plan_id": "MSPB",
+   "institution": "Mercia Clearing Bank plc",
+   "plan_type": "DB",
+   "valuation_date": "2025-12-31",
+   "position_date": "2026-06-30",
+   "asset_basis": "FV-MSPB-2025",
+   "obligation_basis": "FV-MSPB-2025",
+   "estimate_flag": "NONE",
+   "method_id": null,
+   "currency": "GBP",
+   "unit": "m",
+   "assets": "47",
+   "obligations": null,
+   "expected_state": "HELD_MISSING_OBLIGATION",
+   "expected_ratio_display": "n/a",
+   "expected_position_display": "n/a",
+   "dated_obligation": {
+    "amount": "50",
+    "as_at": "2025-12-31"
+   },
+   "note": "no approved interim method; dated obligation shown separately"
+  },
+  {
+   "case_id": "NB-DC",
+   "plan_id": "NB-DC",
+   "institution": "Northbridge Retail Bank plc",
+   "plan_type": "DC",
+   "valuation_date": null,
+   "position_date": "2026-06-30",
+   "asset_basis": "DC-MEMBER-ACCOUNTS",
+   "obligation_basis": null,
+   "estimate_flag": "NONE",
+   "method_id": null,
+   "currency": "GBP",
+   "unit": "m",
+   "assets": "18.6",
+   "obligations": "18.6",
+   "expected_state": "INAPPLICABLE_DC_PLAN",
+   "expected_ratio_display": "n/a",
+   "expected_position_display": "n/a",
+   "note": "member account balances entered as both sides would display a meaningless 100.00%"
+  },
+  {
+   "case_id": "MLDB-BASISMIX",
+   "plan_id": "MLDB",
+   "institution": "Mercia Clearing Bank plc",
+   "plan_type": "DB",
+   "valuation_date": "2026-03-31",
+   "position_date": "2026-06-30",
+   "asset_basis": "FV-2026.1",
+   "obligation_basis": "ACC-HQCB",
+   "estimate_flag": "ROLLED_ESTIMATE",
+   "method_id": "RF-METHOD-MLDB-2026-01",
+   "currency": "GBP",
+   "unit": "m",
+   "assets": "93",
+   "obligations": "94.32",
+   "expected_state": "HELD_BASIS_MISMATCH",
+   "expected_ratio_display": "n/a",
+   "expected_position_display": "n/a"
+  },
+  {
+   "case_id": "MLDB-NEGASSET",
+   "plan_id": "MLDB-S2",
+   "institution": "Mercia Clearing Bank plc",
+   "plan_type": "DB",
+   "valuation_date": "2026-03-31",
+   "position_date": "2026-06-30",
+   "asset_basis": "FV-2026.1",
+   "obligation_basis": "FV-2026.1",
+   "estimate_flag": "ROLLED_ESTIMATE",
+   "method_id": "RF-METHOD-MLDB-2026-01",
+   "currency": "GBP",
+   "unit": "m",
+   "assets": "-2",
+   "obligations": "40",
+   "expected_state": "REVIEW_NEGATIVE_ASSETS",
+   "expected_ratio_display": "n/a",
+   "expected_position_display": "-42.00m",
+   "note": "small section: 6m of physical assets less 8m uncollateralised swap liability"
+  },
+  {
+   "case_id": "MLDB-NOASSET",
+   "plan_id": "MLDB",
+   "institution": "Mercia Clearing Bank plc",
+   "plan_type": "DB",
+   "valuation_date": "2026-03-31",
+   "position_date": "2026-07-31",
+   "asset_basis": "FV-2026.1",
+   "obligation_basis": "FV-2026.1",
+   "estimate_flag": "ROLLED_ESTIMATE",
+   "method_id": "RF-METHOD-MLDB-2026-01",
+   "currency": "GBP",
+   "unit": "m",
+   "assets": null,
+   "obligations": "105.2",
+   "expected_state": "HELD_MISSING_ASSETS",
+   "expected_ratio_display": "n/a",
+   "expected_position_display": "n/a",
+   "note": "custodian feed for July not yet received"
+  },
+  {
+   "case_id": "MEDB-OVER",
+   "plan_id": "MEDB",
+   "institution": "Mercia Clearing Bank plc",
+   "plan_type": "DB",
+   "valuation_date": "2026-03-31",
+   "position_date": "2026-03-31",
+   "asset_basis": "FV-MEDB-2026",
+   "obligation_basis": "FV-MEDB-2026",
+   "estimate_flag": "CERTIFIED",
+   "method_id": null,
+   "currency": "GBP",
+   "unit": "m",
+   "assets": "120",
+   "obligations": "100",
+   "expected_state": "OK",
+   "expected_ratio_display": "120.00%",
+   "expected_position_display": "+20.00m",
+   "note": "overfunded synthetic sibling: Mercia Executive DB Plan"
+  }
+ ],
+ "rounding_cases": [
+  {
+   "case_id": "R-TIE",
+   "assets": "87.745",
+   "obligations": "100",
+   "half_up": "87.75%",
+   "half_even": "87.74%"
+  },
+  {
+   "case_id": "R-NEAR-TRIGGER",
+   "assets": "87.996",
+   "obligations": "100",
+   "half_up": "88.00%",
+   "half_even": "88.00%",
+   "trigger": "0.88",
+   "exact_meets_trigger": false
+  },
+  {
+   "case_id": "R-OPENING",
+   "assets": "93",
+   "obligations": "106",
+   "half_up": "87.74%",
+   "half_even": "87.74%",
+   "exact_fraction": "93/106"
+  }
+ ],
+ "thought_experiment_2": [
+  {
+   "case_id": "TE2-MLDB-UNDER",
+   "plan_id": "MLDB",
+   "currency": "GBP",
+   "assets": "93",
+   "obligations": "106",
+   "benefit": "5",
+   "expected_before": "87.74%",
+   "expected_after": "87.13%"
+  },
+  {
+   "case_id": "TE2-MEDB-OVER",
+   "plan_id": "MEDB",
+   "currency": "GBP",
+   "assets": "120",
+   "obligations": "100",
+   "benefit": "5",
+   "expected_before": "120.00%",
+   "expected_after": "121.05%"
+  },
+  {
+   "case_id": "TE2-EXACT",
+   "plan_id": "MLDB-EQ",
+   "currency": "GBP",
+   "assets": "100",
+   "obligations": "100",
+   "benefit": "5",
+   "expected_before": "100.00%",
+   "expected_after": "100.00%"
+  },
+  {
+   "case_id": "TE2-AUR-UK",
+   "plan_id": "AUR-UK",
+   "currency": "GBP",
+   "assets": "40",
+   "obligations": "50",
+   "benefit": "2",
+   "expected_before": "80.00%",
+   "expected_after": "79.17%"
+  },
+  {
+   "case_id": "TE2-AUR-EU",
+   "plan_id": "AUR-EU",
+   "currency": "EUR",
+   "assets": "72.8",
+   "obligations": "65.4",
+   "benefit": "4",
+   "expected_before": "111.31%",
+   "expected_after": "112.05%"
+  }
+ ],
+ "required_investigation_1": {
+  "plans": [
+   {
+    "plan_id": "RI1-P",
+    "plan_type": "DB",
+    "asset_basis": "FUND-X",
+    "obligation_basis": "FUND-X",
+    "currency": "GBP",
+    "unit": "m",
+    "assets": "90",
+    "obligations": "100",
+    "estimate_flag": "CERTIFIED",
+    "valuation_date": "2026-03-31",
+    "position_date": "2026-03-31"
+   },
+   {
+    "plan_id": "RI1-Q",
+    "plan_type": "DB",
+    "asset_basis": "FUND-X",
+    "obligation_basis": "FUND-X",
+    "currency": "GBP",
+    "unit": "m",
+    "assets": "5",
+    "obligations": "10",
+    "estimate_flag": "CERTIFIED",
+    "valuation_date": "2026-03-31",
+    "position_date": "2026-03-31"
+   }
+  ],
+  "expected": {
+   "naive_average": "70.00%",
+   "aggregate": "86.36%",
+   "aggregate_fraction": "19/22",
+   "gross_deficit": "15.00m",
+   "gross_surplus": "0.00m",
+   "net_position": "-15.00m"
+  },
+  "ring_fence_variant": {
+   "plans": [
+    {
+     "plan_id": "RI1-P",
+     "plan_type": "DB",
+     "asset_basis": "FUND-X",
+     "obligation_basis": "FUND-X",
+     "currency": "GBP",
+     "unit": "m",
+     "assets": "90",
+     "obligations": "100",
+     "estimate_flag": "CERTIFIED",
+     "valuation_date": "2026-03-31",
+     "position_date": "2026-03-31"
+    },
+    {
+     "plan_id": "RI1-R",
+     "plan_type": "DB",
+     "asset_basis": "FUND-X",
+     "obligation_basis": "FUND-X",
+     "currency": "GBP",
+     "unit": "m",
+     "assets": "20",
+     "obligations": "10",
+     "estimate_flag": "CERTIFIED",
+     "valuation_date": "2026-03-31",
+     "position_date": "2026-03-31"
+    }
+   ],
+   "expected": {
+    "naive_average": "145.00%",
+    "aggregate": "100.00%",
+    "gross_deficit": "10.00m",
+    "gross_surplus": "10.00m",
+    "net_position": "+0.00m",
+    "warnings": [
+     "RING_FENCED_SURPLUS_NOT_OFFSET"
+    ]
+   }
+  },
+  "simpson": {
+   "period_1": [
+    {
+     "plan_id": "S-P",
+     "assets": "90",
+     "obligations": "100"
+    },
+    {
+     "plan_id": "S-Q",
+     "assets": "5",
+     "obligations": "10"
+    }
+   ],
+   "period_2": [
+    {
+     "plan_id": "S-P",
+     "assets": "46",
+     "obligations": "50"
+    },
+    {
+     "plan_id": "S-Q",
+     "assets": "33",
+     "obligations": "60"
+    }
+   ],
+   "note": "Bulk transfer of 50m of liabilities with 44m of assets from S-P to S-Q (transfer ratio 88%), after which S-Q suffers a 16m investment loss. Each plan's ratio rises (90%->92%, 50%->55%); the obligation-weighted aggregate falls from 86.36% to 71.82% because the 16m loss is real and the plan-level rises are composition effects.",
+   "expected": {
+    "p1_plans": [
+     "90.00%",
+     "50.00%"
+    ],
+    "p2_plans": [
+     "92.00%",
+     "55.00%"
+    ],
+    "p1_aggregate": "86.36%",
+    "p2_aggregate": "71.82%",
+    "p1_naive": "70.00%",
+    "p2_naive": "73.50%"
+   }
+  }
+ },
+ "aurelia": {
+  "fx": {
+   "pair": "EUR per GBP",
+   "rate": "1.17",
+   "source": "synthetic group treasury reference rate RS-FX-2026-06-30 (as Chapter 1, Table 1.11)",
+   "as_at": "2026-06-30"
+  },
+  "plans": [
+   {
+    "plan_id": "AUR-UK",
+    "plan_type": "DB",
+    "institution": "Aurelia UK Bank Ltd",
+    "asset_basis": "TP-AUR-UK-2026",
+    "obligation_basis": "TP-AUR-UK-2026",
+    "estimate_flag": "ROLLED_ESTIMATE",
+    "valuation_date": "2026-03-31",
+    "position_date": "2026-06-30",
+    "currency": "GBP",
+    "unit": "m",
+    "assets": "40",
+    "obligations": "50"
+   },
+   {
+    "plan_id": "AUR-EU",
+    "plan_type": "DB",
+    "institution": "Aurelia Continental SA",
+    "asset_basis": "TP-AUR-EU-2025",
+    "obligation_basis": "TP-AUR-EU-2025",
+    "estimate_flag": "ROLLED_ESTIMATE",
+    "valuation_date": "2025-12-31",
+    "position_date": "2026-06-30",
+    "currency": "EUR",
+    "unit": "m",
+    "assets": "72.8",
+    "obligations": "65.4"
+   }
+  ],
+  "expected": {
+   "uk_ratio": "80.00%",
+   "eu_ratio": "111.31%",
+   "group_aggregate_state": "HELD_UNLIKE_BASES",
+   "uk_deficit_eur": "11.70m",
+   "gross_deficit_eur": "11.70m"
+  }
+ }
+}

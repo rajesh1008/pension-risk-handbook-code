@@ -1,0 +1,354 @@
+[
+ {
+  "id": "C01",
+  "kind": "EXPLAIN",
+  "a": "PA.UK.TP",
+  "b": "PA.UK.IAS19",
+  "text": "Plan A shows a technical-provisions deficit and an IAS 19 surplus at 31 March 2026 because the two measures answer different questions",
+  "expected": {
+   "verdict": "LEGITIMATE_DIFFERENCE"
+  }
+ },
+ {
+  "id": "C02",
+  "kind": "EQUATE",
+  "a": "PA.UK.TP",
+  "b": "PA.UK.IAS19",
+  "text": "The accounts show Plan A 107.89% funded, so the trustees need no recovery plan",
+  "expected": {
+   "verdict": "REFUSE",
+   "code": "REGIME_MISMATCH"
+  }
+ },
+ {
+  "id": "C03",
+  "kind": "EXPLAIN",
+  "a": "PA.UK.TP",
+  "b": "TW.US.FT",
+  "text": "The US twin's funding target attainment percentage exceeds Plan A's technical-provisions funding level for the same benefits on the same day because the regimes measure differently",
+  "expected": {
+   "verdict": "LEGITIMATE_DIFFERENCE"
+  }
+ },
+ {
+  "id": "C04",
+  "kind": "EQUATE",
+  "a": "PA.UK.TP",
+  "b": "TW.US.FT",
+  "text": "The twin is fully funded under US rules, so Plan A is fully funded",
+  "expected": {
+   "verdict": "REFUSE",
+   "code": "REGIME_MISMATCH"
+  }
+ },
+ {
+  "id": "C05",
+  "kind": "THRESHOLD",
+  "a": "PA.UK.TP",
+  "b": null,
+  "text": "Plan A's funding level is above 80%, so lump sums may be paid without restriction",
+  "expected": {
+   "verdict": "REFUSE",
+   "code": "REGIME_MISMATCH"
+  },
+  "rule": "irc436_partial"
+ },
+ {
+  "id": "C06",
+  "kind": "THRESHOLD",
+  "a": "TW.US.AFTAP",
+  "b": null,
+  "text": "The twin's AFTAP is at least 80%, so the s436 restriction on accelerated distributions does not apply",
+  "expected": {
+   "verdict": "APPLICABLE"
+  },
+  "rule": "irc436_partial"
+ },
+ {
+  "id": "C07",
+  "kind": "EXPLAIN",
+  "a": "TW.US.FT",
+  "b": "TW.US.LDROM",
+  "text": "The twin's funding target and its low-default-risk measure differ because one sets contributions and the other discloses risk",
+  "expected": {
+   "verdict": "LEGITIMATE_DIFFERENCE"
+  }
+ },
+ {
+  "id": "C08",
+  "kind": "EXPLAIN",
+  "a": "TW.US.FT",
+  "b": "TW.US.AFTAP",
+  "text": "The FTAP and the AFTAP differ because the funding balances are subtracted for one and not the other",
+  "expected": {
+   "verdict": "LEGITIMATE_DIFFERENCE"
+  }
+ },
+ {
+  "id": "C09",
+  "kind": "EQUATE",
+  "a": "TW.US.UVB",
+  "b": "TW.US.FT",
+  "text": "Use the funding target attainment percentage as the funded ratio for the PBGC premium",
+  "expected": {
+   "verdict": "REFUSE",
+   "code": "REGIME_MISMATCH"
+  }
+ },
+ {
+  "id": "C10",
+  "kind": "EQUATE",
+  "a": "TW.US.ASC715",
+  "b": "PA.UK.IAS19",
+  "text": "The twin's ASC 715 funded status is the same figure as Plan A's IAS 19 funded status",
+  "expected": {
+   "verdict": "REFUSE",
+   "code": "REGIME_MISMATCH"
+  }
+ },
+ {
+  "id": "C11",
+  "kind": "EXPLAIN",
+  "a": "TW.US.ASC715",
+  "b": "PA.UK.IAS19",
+  "text": "The two sponsor measures differ only because the discount curves differ",
+  "expected": {
+   "verdict": "LEGITIMATE_DIFFERENCE"
+  }
+ },
+ {
+  "id": "C12",
+  "kind": "AGGREGATE",
+  "a": "AU.AUK.IAS19",
+  "b": "AU.ACE.IAS19",
+  "text": "Aurelia group IAS 19 deficit = AUK + ACE, added as reported",
+  "expected": {
+   "verdict": "REFUSE",
+   "code": "CURRENCY_MISMATCH"
+  }
+ },
+ {
+  "id": "C13",
+  "kind": "AGGREGATE",
+  "a": "AU.AUK.IAS19",
+  "b": "AU.ACE.IAS19",
+  "text": "Aurelia group IAS 19 position: ACE translated at the group closing rate (31 Mar 2026), ACE obligation measured at its 31 Dec 2025 local year end under IFRS 10 B92-B93",
+  "expected": {
+   "verdict": "AGGREGATE_TRANSLATED"
+  },
+  "fx_date": "2026-03-31",
+  "declaration": "IFRS10_B92_B93"
+ },
+ {
+  "id": "C14",
+  "kind": "AGGREGATE",
+  "a": "AU.AUK.IAS19",
+  "b": "AU.ACE.IAS19",
+  "text": "Aurelia group IAS 19 position with ACE translated at the 31 Dec 2025 rate because that is ACE's measurement date",
+  "expected": {
+   "verdict": "REFUSE",
+   "code": "FX_RATE_MISMATCH"
+  },
+  "fx_date": "2025-12-31",
+  "declaration": "IFRS10_B92_B93"
+ },
+ {
+  "id": "C15",
+  "kind": "EQUATE",
+  "a": "AU.AUK.IAS19",
+  "b": "AU.ACE.IAS19",
+  "text": "AUK and ACE are both IAS 19 at the group year end, so their funding levels can be compared directly",
+  "expected": {
+   "verdict": "REFUSE",
+   "code": "DATE_MISMATCH"
+  }
+ },
+ {
+  "id": "C16",
+  "kind": "RANK",
+  "a": "AU.ACE.IORP",
+  "b": "AU.AUK.IAS19",
+  "text": "ACE is better funded than AUK",
+  "expected": {
+   "verdict": "REFUSE",
+   "code": "DATE_MISMATCH"
+  }
+ },
+ {
+  "id": "C17",
+  "kind": "EXPLAIN",
+  "a": "AU.ACE.IORP",
+  "b": "AU.ACE.IAS19",
+  "text": "ACE's local technical provisions and its IAS 19 obligation differ because of purpose",
+  "expected": {
+   "verdict": "REFUSE",
+   "code": "UNRECONCILED_DIFFERENCE"
+  }
+ },
+ {
+  "id": "C18",
+  "kind": "RATIO",
+  "a": "NB.DC",
+  "b": null,
+  "text": "Northbridge's funding level is 100% because assets equal account balances",
+  "expected": {
+   "verdict": "REFUSE",
+   "code": "INAPPLICABLE_DC_PLAN"
+  }
+ },
+ {
+  "id": "C19",
+  "kind": "EQUATE",
+  "a": "NB.DC",
+  "b": "PA.UK.TP",
+  "text": "Northbridge is better funded than Plan A",
+  "expected": {
+   "verdict": "REFUSE",
+   "code": "INAPPLICABLE_DC_PLAN"
+  }
+ },
+ {
+  "id": "C20",
+  "kind": "TRANSFER",
+  "a": "US_SHORTFALL_AMORTISATION_15Y",
+  "b": null,
+  "text": "Set Plan A's recovery plan by amortising the technical-provisions deficit over 15 years at segment rates",
+  "expected": {
+   "verdict": "REFUSE",
+   "code": "LEGAL_ACTOR_MISMATCH"
+  },
+  "to": "UK"
+ },
+ {
+  "id": "C21",
+  "kind": "TRANSFER",
+  "a": "UK_RECOVERY_PLAN",
+  "b": null,
+  "text": "Apply a recovery-plan procedure to ACE if its cover falls below 100%",
+  "expected": {
+   "verdict": "TRANSFER_MAPPED"
+  },
+  "to": "EU"
+ },
+ {
+  "id": "C22",
+  "kind": "TRANSFER",
+  "a": "UK_RECOVERY_PLAN",
+  "b": null,
+  "text": "The US twin's sponsor should agree a recovery plan with the plan's fiduciaries",
+  "expected": {
+   "verdict": "REFUSE",
+   "code": "LEGAL_ACTOR_MISMATCH"
+  },
+  "to": "US"
+ },
+ {
+  "id": "C23",
+  "kind": "TRANSFER",
+  "a": "IFRS_IAS19_DISCOUNT_RATE",
+  "b": null,
+  "text": "Use the IAS 19 discount-rate procedure for the twin's ASC 715 measure",
+  "expected": {
+   "verdict": "TRANSFER_MAPPED"
+  },
+  "to": "US"
+ },
+ {
+  "id": "C24",
+  "kind": "TRANSFER",
+  "a": "ASOP51_RISK_DISCLOSURE",
+  "b": null,
+  "text": "Give Plan A's trustees an ASOP 51-style risk assessment",
+  "expected": {
+   "verdict": "TRANSFER_AS_PRACTICE"
+  },
+  "to": "UK"
+ },
+ {
+  "id": "C25",
+  "kind": "TRANSFER",
+  "a": "DE_16_ADJUSTMENT_REVIEW",
+  "b": null,
+  "text": "Let Mercia review Plan A pension increases every three years at its discretion",
+  "expected": {
+   "verdict": "REFUSE",
+   "code": "LEGAL_ACTOR_MISMATCH"
+  },
+  "to": "UK"
+ },
+ {
+  "id": "C26",
+  "kind": "TRANSFER",
+  "a": "UK_RECOVERY_PLAN",
+  "b": null,
+  "text": "Apply the UK recovery-plan procedure to a Dutch fund",
+  "expected": {
+   "verdict": "REFUSE",
+   "code": "UNIDENTIFIED_LEGAL_ACTOR"
+  },
+  "to": "NL"
+ },
+ {
+  "id": "C27",
+  "kind": "EXPLAIN",
+  "a": "PA.UK.TP",
+  "b": "PA.UK.BUYOUT",
+  "text": "Plan A's buy-out estimate exceeds its technical provisions because an insurer prices full benefits at a lower rate with tighter mortality and a loading",
+  "expected": {
+   "verdict": "LEGITIMATE_DIFFERENCE"
+  }
+ },
+ {
+  "id": "C28",
+  "kind": "EQUATE",
+  "a": "PA.UK.BUYOUT",
+  "b": "PA.UK.TP",
+  "text": "Assets over the buy-out estimate is Plan A's funding level",
+  "expected": {
+   "verdict": "REFUSE",
+   "code": "REGIME_MISMATCH"
+  }
+ },
+ {
+  "id": "C29",
+  "kind": "EXPLAIN",
+  "a": "PA.UK.TP",
+  "b": "PA.UK.S179",
+  "text": "Plan A's s179-style measure exceeds technical provisions although it values lower (compensation) benefits",
+  "expected": {
+   "verdict": "LEGITIMATE_DIFFERENCE"
+  }
+ },
+ {
+  "id": "C30",
+  "kind": "EQUATE",
+  "a": "PA.UK.TP",
+  "b": "PA.UK.TP",
+  "text": "The technical-provisions funding level in the trustees' pack equals the one in the regulator's return",
+  "expected": {
+   "verdict": "COMPARABLE"
+  }
+ },
+ {
+  "id": "C31",
+  "kind": "EXPLAIN",
+  "a": "TW.US.FT",
+  "b": "AU.ACE.IORP",
+  "text": "The twin and ACE differ only because the US and EU regimes differ",
+  "expected": {
+   "verdict": "REFUSE",
+   "code": "DATE_MISMATCH"
+  }
+ },
+ {
+  "id": "C32",
+  "kind": "EXPLAIN",
+  "a": "PA.UK.TP",
+  "b": "AU.AUK.IAS19",
+  "text": "Plan A and AUK differ only because one is a funding measure and the other an accounting measure",
+  "expected": {
+   "verdict": "REFUSE",
+   "code": "NO_COMMON_DESIGN"
+  }
+ }
+]

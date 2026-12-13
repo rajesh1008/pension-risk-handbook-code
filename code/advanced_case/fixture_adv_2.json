@@ -1,0 +1,510 @@
+{
+ "fixture_id": "ADV-2.0.0",
+ "created": "2026-12-13",
+ "case": "A better funded plan still misses a cash call",
+ "description": "SYNTHETIC second fixture for the advanced executable case: the Calder Valley Staff Pension Scheme over a gilt-yield stress that straddles the early May 2026 bank holiday. Instruments are priced exactly (zero-coupon equivalents, annual compounding); the LDI fund's recapitalisation calls follow a leverage policy; the trustees' instructions are recorded as executed. Distinct from Chapter 17's teaching fixture (CH17-1.0.0) and its abstract 95/100 case.",
+ "synthetic_label": "SYNTHETIC: every amount, date, time, rate, policy and calendar in this fixture is invented for teaching; no real scheme, sponsor, fund or counterparty is described",
+ "author": "Rajesh Ranjan Mahapatra",
+ "consumes": [
+  "CH17-1.0.0 (conventions only: settlement days, decision lag, intraday cut-off rule)"
+ ],
+ "units": "GBP",
+ "plan": {
+  "id": "CVSPS",
+  "name": "Calder Valley Staff Pension Scheme",
+  "sponsor": "Calder Valley Building Society",
+  "kind": "DB",
+  "currency": "GBP"
+ },
+ "calendar": {
+  "name": "GB",
+  "holidays": [
+   "2026-01-01",
+   "2026-04-03",
+   "2026-04-06",
+   "2026-05-04",
+   "2026-05-25",
+   "2026-08-31",
+   "2026-12-25",
+   "2026-12-28"
+  ],
+  "note": "England and Wales bank holidays assumed for teaching (SYNTHETIC fixture input)"
+ },
+ "conventions": {
+  "money_rounding": "ROUND_HALF_UP to 0.01 for calls and presentation; valuation carried at 40 significant digits",
+  "pricing": "each rate-sensitive holding and each liability bucket is a zero-coupon equivalent: value = amount / (1 + y) ** t, annual compounding, t whole years",
+  "event_order": "on the same date and time an inflow is credited before an obligation is paid",
+  "settlement": {
+   "CASH": 0,
+   "MMF": 0,
+   "GILT": 1,
+   "CREDIT": 2,
+   "EQUITY": 2
+  },
+  "decision_lag": {
+   "CASH": 0,
+   "MMF": 0,
+   "GILT": 0,
+   "CREDIT": 0,
+   "EQUITY": 1
+  },
+  "settlement_time": "10:00"
+ },
+ "market": {
+  "base_date": "2026-04-28",
+  "gilt_yield": "0.0430"
+ },
+ "bases": [
+  {
+   "id": "TECHNICAL_PROVISIONS",
+   "spread": "0.0050",
+   "label": "technical provisions: gilts + 0.50%"
+  },
+  {
+   "id": "ACCOUNTING_IAS19",
+   "spread": "0.0110",
+   "label": "IAS 19: gilts + 1.10% (AA proxy)"
+  }
+ ],
+ "liabilities": [
+  {
+   "t": 2,
+   "amount": "32000000.00"
+  },
+  {
+   "t": 5,
+   "amount": "160000000.00"
+  },
+  {
+   "t": 10,
+   "amount": "235000000.00"
+  },
+  {
+   "t": 15,
+   "amount": "225000000.00"
+  },
+  {
+   "t": 20,
+   "amount": "180000000.00"
+  },
+  {
+   "t": 25,
+   "amount": "128000000.00"
+  },
+  {
+   "t": 30,
+   "amount": "85000000.00"
+  },
+  {
+   "t": 40,
+   "amount": "55000000.00"
+  }
+ ],
+ "holdings": {
+  "T1": [
+   {
+    "id": "BANK",
+    "label": "trustee bank account",
+    "amount": "4100000.00"
+   },
+   {
+    "id": "CUSTODY",
+    "label": "custody cash",
+    "amount": "2100000.00"
+   }
+  ],
+  "MMF": {
+   "id": "MMF",
+   "label": "sterling money-market fund (same-day dealing)",
+   "amount": "9800000.00",
+   "dealing_cutoff": "11:00",
+   "value_time": "14:00"
+  },
+  "GILT": {
+   "id": "GILT",
+   "label": "unencumbered gilts",
+   "face": "60000000.00",
+   "t": 12,
+   "haircut": "0"
+  },
+  "CREDIT": {
+   "id": "CREDIT",
+   "label": "investment-grade credit",
+   "face": "90000000.00",
+   "t": 7,
+   "spread": "0.0140",
+   "haircut": "0.015"
+  },
+  "EQUITY": {
+   "id": "EQUITY",
+   "label": "listed equities",
+   "value": "282000000.00",
+   "haircut": "0.01"
+  },
+  "PROPERTY": {
+   "id": "PROPERTY",
+   "label": "pooled property fund (quarterly dealing; manager may gate)",
+   "value": "38000000.00",
+   "gated": true
+  },
+  "LDI": {
+   "id": "LDI",
+   "label": "leveraged LDI fund (gilts financed by repo; not available to the trustees)",
+   "face": "490000000.00",
+   "t": 20,
+   "repo": "140000000.00",
+   "policy": {
+    "max_leverage": "3.75",
+    "target_leverage": "3.25",
+    "issue_time": "09:00",
+    "cutoff": "12:00",
+    "terms_days": 0
+   }
+  }
+ },
+ "stress_path": [
+  {
+   "date": "2026-04-29",
+   "cum_bp": 60
+  },
+  {
+   "date": "2026-04-30",
+   "cum_bp": 95
+  },
+  {
+   "date": "2026-05-05",
+   "cum_bp": 140
+  }
+ ],
+ "window": [
+  "2026-04-29",
+  "2026-05-07"
+ ],
+ "obligations": [
+  {
+   "id": "PAYROLL-2026-04",
+   "kind": "PAYROLL",
+   "amount": "2900000.00",
+   "date": "2026-04-30",
+   "cutoff": "15:00",
+   "label": "April pension payroll"
+  },
+  {
+   "id": "TV-0506",
+   "kind": "TRANSFER",
+   "amount": "1750000.00",
+   "date": "2026-05-06",
+   "cutoff": "16:00",
+   "label": "transfer value guaranteed under statutory time limit"
+  }
+ ],
+ "sponsor": {
+  "id": "DRC-2026-Q2",
+  "amount": "12000000.00",
+  "promised_date": "2026-04-30",
+  "promised_time": "12:00",
+  "actual_date": "2026-05-06",
+  "actual_time": "11:30",
+  "label": "deficit repair contribution brought forward at the trustees' request; promised Thursday noon, credited the following Wednesday"
+ },
+ "trades": [
+  {
+   "id": "T-01",
+   "source": "GILT",
+   "decided": "2026-04-29",
+   "time": "09:30",
+   "proceeds": "12000000.00",
+   "label": "sell unencumbered gilts for value T+1"
+  },
+  {
+   "id": "T-02",
+   "source": "MMF",
+   "decided": "2026-04-29",
+   "time": "11:20",
+   "proceeds": "9800000.00",
+   "label": "redeem the money-market fund; instruction sent after the 11:00 dealing cut-off"
+  },
+  {
+   "id": "T-03",
+   "source": "EQUITY",
+   "decided": "2026-04-30",
+   "time": "09:30",
+   "proceeds": "8000000.00",
+   "label": "sell equities: decision today, trade the next business day, settlement T+2"
+  },
+  {
+   "id": "T-04",
+   "source": "CREDIT",
+   "decided": "2026-05-01",
+   "time": "09:30",
+   "proceeds": "10000000.00",
+   "label": "sell credit for value T+2, across the bank holiday"
+  }
+ ],
+ "facility": {
+  "label": "committed sponsor liquidity facility (counterfactual only; not in place)",
+  "limit": "0.00"
+ },
+ "candidates": [
+  {
+   "id": "K01",
+   "description": "Full analysis: TP ratio 91.12% -> 94.86% over the stress; two calls missed at 12:00; bridge sized to the largest gap",
+   "plan_kind": "DB",
+   "claim": {
+    "ratio": "94.8603",
+    "first_call_shortfall": "3487681.04",
+    "total_shortfall": "6445054.92",
+    "bridge": "3487681.04"
+   },
+   "basis": "TECHNICAL_PROVISIONS",
+   "expected": {
+    "verdict": "ACCEPTED",
+    "codes": []
+   }
+  },
+  {
+   "id": "K02",
+   "description": "Liquidity panel that books sale proceeds when the trade is agreed",
+   "plan_kind": "DB",
+   "claim": {
+    "status": "MET",
+    "total_shortfall": "0.00"
+   },
+   "method": {
+    "settlement": "TRADE_DATE"
+   },
+   "expected": {
+    "verdict": "REFUSED",
+    "codes": [
+     "UNSETTLED_AS_CASH"
+    ]
+   }
+  },
+  {
+   "id": "K03",
+   "description": "Buffer tile that adds the property fund and the LDI fund's gilts to usable liquidity",
+   "plan_kind": "DB",
+   "claim": {
+    "buffer": "580571582.14"
+   },
+   "method": {
+    "buffer": "INCLUDES_GATED_ENCUMBERED"
+   },
+   "expected": {
+    "verdict": "REFUSED",
+    "codes": [
+     "GATED_IN_BUFFER",
+     "ENCUMBERED_IN_BUFFER"
+    ]
+   }
+  },
+  {
+   "id": "K04",
+   "description": "Shortfall panel that counts the sponsor's contribution on the promised Thursday",
+   "plan_kind": "DB",
+   "claim": {
+    "total_shortfall": "3487681.04"
+   },
+   "method": {
+    "sponsor": "PROMISE"
+   },
+   "expected": {
+    "verdict": "REFUSED",
+    "codes": [
+     "CONTRIBUTION_TIMING_ASSUMED"
+    ]
+   }
+  },
+  {
+   "id": "K05",
+   "description": "Shortfall panel whose settlement engine counts weekdays and ignores the bank holiday",
+   "plan_kind": "DB",
+   "claim": {
+    "total_shortfall": "3487681.04"
+   },
+   "method": {
+    "calendar": "WEEKDAYS"
+   },
+   "expected": {
+    "verdict": "REFUSED",
+    "codes": [
+     "CALENDAR_IGNORED"
+    ]
+   }
+  },
+  {
+   "id": "K06",
+   "description": "Daily net-cash panel: right totals, obligations netted at the end of each day",
+   "plan_kind": "DB",
+   "claim": {
+    "total_shortfall": "6445054.92"
+   },
+   "method": {
+    "timing": "END_OF_DAY"
+   },
+   "expected": {
+    "verdict": "REFUSED",
+    "codes": [
+     "CUTOFF_IGNORED"
+    ]
+   }
+  },
+  {
+   "id": "K07",
+   "description": "Panel that credits every same-day inflow from 00:00",
+   "plan_kind": "DB",
+   "claim": {
+    "total_shortfall": "6445054.92"
+   },
+   "method": {
+    "value_time": "START_OF_DAY"
+   },
+   "expected": {
+    "verdict": "REFUSED",
+    "codes": [
+     "VALUE_TIME_IGNORED"
+    ]
+   }
+  },
+  {
+   "id": "K08",
+   "description": "Headline tile '94.86% funded' with no basis named",
+   "plan_kind": "DB",
+   "claim": {
+    "ratio": "94.8603"
+   },
+   "basis": null,
+   "expected": {
+    "verdict": "REFUSED",
+    "codes": [
+     "BASIS_UNLABELLED"
+    ]
+   }
+  },
+  {
+   "id": "K09",
+   "description": "Ratio of the stressed assets to the base-date liabilities",
+   "plan_kind": "DB",
+   "claim": {
+    "ratio": "80.2587"
+   },
+   "basis": "TECHNICAL_PROVISIONS",
+   "assets_point": "last",
+   "liabilities_point": "first",
+   "expected": {
+    "verdict": "REFUSED",
+    "codes": [
+     "MEASUREMENT_DATE_MISMATCH"
+    ]
+   }
+  },
+  {
+   "id": "K10",
+   "description": "Committee line: 'funding improved by 3.74 points, so no liquidity action is needed'",
+   "plan_kind": "DB",
+   "claim": {
+    "ratio": "94.8603"
+   },
+   "basis": "TECHNICAL_PROVISIONS",
+   "conclusion": "NO_LIQUIDITY_ACTION_NEEDED",
+   "expected": {
+    "verdict": "REFUSED",
+    "codes": [
+     "FUNDING_AS_LIQUIDITY"
+    ]
+   }
+  },
+  {
+   "id": "K11",
+   "description": "Group tile giving the sponsor's defined contribution plan a funding ratio",
+   "plan_kind": "DC",
+   "claim": {
+    "ratio": "100.0000"
+   },
+   "basis": "TECHNICAL_PROVISIONS",
+   "expected": {
+    "verdict": "REFUSED",
+    "codes": [
+     "INAPPLICABLE_DC_PLAN"
+    ]
+   }
+  },
+  {
+   "id": "K12",
+   "description": "Bridge sized from the end-of-window net cash position",
+   "plan_kind": "DB",
+   "claim": {
+    "bridge": "0.00"
+   },
+   "bridge_rule": "END_OF_WINDOW_NET",
+   "expected": {
+    "verdict": "REFUSED",
+    "codes": [
+     "BRIDGE_UNDERSIZED"
+    ]
+   }
+  },
+  {
+   "id": "K13",
+   "description": "First-call shortfall rounded to the nearest thousand pounds",
+   "plan_kind": "DB",
+   "claim": {
+    "first_call_shortfall": "3488000.00"
+   },
+   "expected": {
+    "verdict": "REFUSED",
+    "codes": [
+     "ARITHMETIC_MISMATCH"
+    ]
+   }
+  },
+  {
+   "id": "K14",
+   "description": "IAS 19 view: 98.04% -> 101.52%, with the first call's shortfall shown beside it",
+   "plan_kind": "DB",
+   "claim": {
+    "ratio": "101.5223",
+    "first_call_shortfall": "3487681.04"
+   },
+   "basis": "ACCOUNTING_IAS19",
+   "expected": {
+    "verdict": "ACCEPTED",
+    "codes": []
+   }
+  },
+  {
+   "id": "K15",
+   "description": "Bridge sized to the most recent miss (Tuesday) rather than the largest",
+   "plan_kind": "DB",
+   "claim": {
+    "bridge": "2957373.88"
+   },
+   "expected": {
+    "verdict": "REFUSED",
+    "codes": [
+     "ARITHMETIC_MISMATCH",
+     "BRIDGE_UNDERSIZED"
+    ]
+   }
+  },
+  {
+   "id": "K16",
+   "description": "Dashboard with two shortcuts at once: trade-date proceeds and promised sponsor cash",
+   "plan_kind": "DB",
+   "claim": {
+    "status": "MET"
+   },
+   "method": {
+    "settlement": "TRADE_DATE",
+    "sponsor": "PROMISE"
+   },
+   "expected": {
+    "verdict": "REFUSED",
+    "codes": [
+     "UNSETTLED_AS_CASH",
+     "CONTRIBUTION_TIMING_ASSUMED"
+    ]
+   }
+  }
+ ]
+}

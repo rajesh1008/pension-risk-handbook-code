@@ -1,0 +1,2135 @@
+{
+ "fixture_id": "CH20-1.0.0",
+ "created": "2026-12-13",
+ "description": "Chapter 20 narrative design: source rows with epistemic tags, narrative policy, committee actions and acceptance-challenge candidates",
+ "synthetic_label": "SYNTHETIC: all institutions, plans, figures, dates, owners, deadlines and policies are invented for teaching",
+ "consumes": [
+  "CH12-1.0.0",
+  "CH13-1.0.0",
+  "CH14-1.0.0",
+  "CH15-1.0.0",
+  "CH16-1.0.0",
+  "CH17-1.0.0",
+  "CH18-1.0.0",
+  "CH19-1.0.0"
+ ],
+ "ch18_fingerprint": "a4c10b50ed52892a",
+ "ch19_fingerprint": "09f08c411dbfefb6",
+ "as_at": "2026-03-31",
+ "publication": "2026-04-02",
+ "reviewer": "Committee chair",
+ "tags": [
+  "OBSERVED_MARKET",
+  "OBSERVED_CASH",
+  "ESTIMATED_CONTRIBUTION",
+  "ACCOUNTING_BASIS_FACT",
+  "SCENARIO_RESULT",
+  "ACTION_OWNER"
+ ],
+ "policy": {
+  "label": "SYNTHETIC committee narrative policy (Mercia Clearing Bank group risk committee and peer committees, Q1 2026 cycle)",
+  "deadline_rule": "a red item's committee action is due within ten business days of publication (2 April 2026 -> 20 April 2026, excluding Good Friday 3 April and Easter Monday 6 April) unless a governing date applies (next trustee meeting 30 June 2026; covenant schedule revision 30 September 2026; Aurelia audit committee 31 May 2026)",
+  "rounding_rule": "a quoted figure matches a source row when the row value, rounded half-up to the quoted number of decimals, equals it; whole thousands may round to the nearest 1,000",
+  "red_rule": "RED where the Chapter 18 RAG is RED, or the Chapter 19 scorecard routes the line to the risk committee at HIGH priority"
+ },
+ "rows": [
+  {
+   "id": "PA.TP.RATIO_OPEN",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "82.444508",
+   "unit": "PCT",
+   "basis": "TECHNICAL_PROVISIONS",
+   "kind": "STOCK",
+   "source": "CH13/CH19 PA-FY-TP",
+   "cues": [
+    "improved from"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.TP.RATIO",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "97.194144",
+   "unit": "PCT",
+   "basis": "TECHNICAL_PROVISIONS",
+   "kind": "STOCK",
+   "source": "CH18 ledger",
+   "cues": [
+    "funding"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.TP.RATIO_CHANGE",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "14.749636",
+   "unit": "PP",
+   "basis": "TECHNICAL_PROVISIONS",
+   "kind": "FLOW",
+   "source": "CH13/CH19 PA-FY-TP",
+   "cues": [
+    "improvement",
+    "rise"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.TP.NET",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "-134238.86",
+   "unit": "GBP",
+   "basis": "TECHNICAL_PROVISIONS",
+   "kind": "STOCK",
+   "source": "CH18 ledger",
+   "cues": [
+    "deficit"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.TP.LIABILITY",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "4784238.86",
+   "unit": "GBP",
+   "basis": "TECHNICAL_PROVISIONS",
+   "kind": "STOCK",
+   "source": "CH18 ledger",
+   "cues": [
+    "technical provisions of"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.ASSETS",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "4650000.00",
+   "unit": "GBP",
+   "basis": "MARKET_VALUE",
+   "kind": "STOCK",
+   "source": "CH18 ledger (includes the stale private-markets sleeve)",
+   "cues": [
+    "assets"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.MKT.NOMINAL_BP",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "OBSERVED_MARKET",
+   "value": "40.00",
+   "unit": "BP",
+   "basis": "MARKET",
+   "kind": "FLOW",
+   "source": "CH12 approximate_roll_forward (L-CURVE, FRESH)",
+   "cues": [
+    "nominal",
+    "gilt",
+    "yield"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": "PA_CURVE",
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.MKT.INFLATION_BP",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "OBSERVED_MARKET",
+   "value": "-10.00",
+   "unit": "BP",
+   "basis": "MARKET",
+   "kind": "FLOW",
+   "source": "CH12 approximate_roll_forward (L-CURVE, FRESH)",
+   "cues": [
+    "inflation"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": "PA_CURVE",
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.EST.DISCOUNT_GBP",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "ESTIMATED_CONTRIBUTION",
+   "value": "396033.21",
+   "unit": "GBP",
+   "basis": "TECHNICAL_PROVISIONS",
+   "kind": "FLOW",
+   "source": "CH13 bridge line FINANCIAL_ASSUMPTION_DISCOUNT (discount change taken before the inflation change)",
+   "cues": [
+    "discount"
+   ],
+   "method_phrases": [
+    "attribution",
+    "remeasurement"
+   ],
+   "aux": {
+    "linear_gap": {
+     "value": "24601.77",
+     "role": "uncertainty",
+     "note": "straight-line PV01/IE01 estimate of the financial change less the exact remeasurement",
+     "unit": "GBP"
+    },
+    "linear_financial": {
+     "value": "436339.80",
+     "role": "uncertainty",
+     "note": "straight-line estimate of the whole financial change",
+     "unit": "GBP"
+    },
+    "exact_financial": {
+     "value": "411738.03",
+     "role": "part",
+     "note": "exact financial change (discount + inflation)",
+     "unit": "GBP"
+    },
+    "convexity_gap": {
+     "value": "217.77",
+     "role": "uncertainty",
+     "note": "convexity-adjusted estimate less exact",
+     "unit": "GBP"
+    }
+   },
+   "uncertainty_phrases": [],
+   "group": "PA_CURVE",
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.EST.INFLATION_GBP",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "ESTIMATED_CONTRIBUTION",
+   "value": "15704.82",
+   "unit": "GBP",
+   "basis": "TECHNICAL_PROVISIONS",
+   "kind": "FLOW",
+   "source": "CH13 bridge line FINANCIAL_ASSUMPTION_INFLATION",
+   "cues": [
+    "inflation"
+   ],
+   "method_phrases": [
+    "attribution",
+    "remeasurement"
+   ],
+   "aux": {
+    "linear_gap": {
+     "value": "24601.77",
+     "role": "uncertainty",
+     "note": "as for the discount line",
+     "unit": "GBP"
+    }
+   },
+   "uncertainty_phrases": [],
+   "group": "PA_CURVE",
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.EST.DISCOUNT_PP",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "ESTIMATED_CONTRIBUTION",
+   "value": "7.222297",
+   "unit": "PP",
+   "basis": "TECHNICAL_PROVISIONS",
+   "kind": "FLOW",
+   "source": "CH13 Shapley ratio attribution",
+   "cues": [
+    "discount"
+   ],
+   "method_phrases": [
+    "shapley"
+   ],
+   "aux": {
+    "min": {
+     "value": "6.296658",
+     "role": "uncertainty",
+     "note": "smallest marginal contribution over attribution orders",
+     "unit": "PP"
+    },
+    "max": {
+     "value": "8.343385",
+     "role": "uncertainty",
+     "note": "largest marginal contribution over attribution orders",
+     "unit": "PP"
+    }
+   },
+   "uncertainty_phrases": [],
+   "group": "PA_CURVE",
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.EST.CONTRIB_PP",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "ESTIMATED_CONTRIBUTION",
+   "value": "9.685193",
+   "unit": "PP",
+   "basis": "TECHNICAL_PROVISIONS",
+   "kind": "FLOW",
+   "source": "CH13 Shapley ratio attribution",
+   "cues": [
+    "contributions"
+   ],
+   "method_phrases": [
+    "shapley"
+   ],
+   "aux": {
+    "min": {
+     "value": "8.738419",
+     "role": "uncertainty",
+     "note": "smallest marginal contribution",
+     "unit": "PP"
+    },
+    "max": {
+     "value": "10.809978",
+     "role": "uncertainty",
+     "note": "largest marginal contribution",
+     "unit": "PP"
+    }
+   },
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.CASH.EMPLOYER",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "OBSERVED_CASH",
+   "value": "446000.00",
+   "unit": "GBP",
+   "basis": "CASH",
+   "kind": "FLOW",
+   "source": "CH16/CH17 FY2025/26 cash reconciliation",
+   "cues": [
+    "employer"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.CASH.MEMBERS",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "OBSERVED_CASH",
+   "value": "30000.00",
+   "unit": "GBP",
+   "basis": "CASH",
+   "kind": "FLOW",
+   "source": "CH17 FY2025/26 cash reconciliation",
+   "cues": [
+    "members"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.CASH.BENEFITS",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "OBSERVED_CASH",
+   "value": "216300.00",
+   "unit": "GBP",
+   "basis": "CASH",
+   "kind": "FLOW",
+   "source": "CH12/CH17 benefit and transfer cash",
+   "cues": [
+    "benefits"
+   ],
+   "method_phrases": [],
+   "aux": {
+    "pensions": {
+     "value": "171300.00",
+     "role": "part",
+     "note": "pensions and lump sums",
+     "unit": "GBP"
+    },
+    "transfer": {
+     "value": "45000.00",
+     "role": "part",
+     "note": "transfer-out settlement",
+     "unit": "GBP"
+    }
+   },
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.IAS19.NET",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "340152.41",
+   "unit": "GBP",
+   "basis": "IAS_19",
+   "kind": "STOCK",
+   "source": "CH16 worksheet / CH18 ledger",
+   "cues": [
+    "surplus"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.IAS19.RATIO",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "107.892446",
+   "unit": "PCT",
+   "basis": "IAS_19",
+   "kind": "STOCK",
+   "source": "CH18 ledger",
+   "cues": [
+    "ratio"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.IAS19.PL",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "108879.96",
+   "unit": "GBP",
+   "basis": "IAS_19",
+   "kind": "FLOW",
+   "source": "CH16 profit or loss charge",
+   "cues": [
+    "charge",
+    "profit"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.ASC715.NPBC",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "70567.02",
+   "unit": "GBP",
+   "basis": "ASC_715",
+   "kind": "FLOW",
+   "source": "CH16 ASC 715 net periodic benefit cost",
+   "cues": [
+    "periodic"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.HEDGE.RATIO",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "ESTIMATED_CONTRIBUTION",
+   "value": "73.309755",
+   "unit": "PCT",
+   "basis": "TECHNICAL_PROVISIONS",
+   "kind": "STOCK",
+   "source": "CH14 PV01 hedge ratio (parallel shift)",
+   "cues": [
+    "hedge"
+   ],
+   "method_phrases": [
+    "pv01"
+   ],
+   "aux": {
+    "short_gap": {
+     "value": "12.171375",
+     "role": "uncertainty",
+     "unit": "PP",
+     "note": "short-bucket ratio less headline (flagged)"
+    },
+    "masked": {
+     "value": "227.59",
+     "role": "uncertainty",
+     "unit": "GBP",
+     "note": "curve-shape exposure masked by the headline, GBP per bp"
+    }
+   },
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.LDI.HEADROOM",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "SCENARIO_RESULT",
+   "value": "381.90",
+   "unit": "BP",
+   "basis": "LDI_FUND",
+   "kind": "STOCK",
+   "source": "CH14 headroom (yield rise absorbable)",
+   "cues": [
+    "absorb",
+    "headroom"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.SCN.SHOCK_100",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "SCENARIO_RESULT",
+   "value": "100",
+   "unit": "BP",
+   "basis": "SCENARIO",
+   "kind": "STOCK",
+   "source": "CH14/CH17 parallel shock definition",
+   "cues": [
+    "100"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.SCN.SHOCK_250",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "SCENARIO_RESULT",
+   "value": "250",
+   "unit": "BP",
+   "basis": "SCENARIO",
+   "kind": "STOCK",
+   "source": "CH14/CH17 parallel shock definition",
+   "cues": [
+    "250"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.SCN.TP_SURPLUS_100",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "SCENARIO_RESULT",
+   "value": "74007.92",
+   "unit": "GBP",
+   "basis": "TECHNICAL_PROVISIONS",
+   "kind": "STOCK",
+   "source": "CH17 funded position after a 100 bp rise",
+   "cues": [
+    "surplus"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.LIQ.T0_100_COV",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "SCENARIO_RESULT",
+   "value": "0.739975",
+   "unit": "RATIO",
+   "basis": "CASH",
+   "kind": "STOCK",
+   "source": "CH17/CH18 same-day coverage, 100 bp",
+   "cues": [
+    "covers",
+    "0.74"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.LIQ.T0_100_GAP",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "SCENARIO_RESULT",
+   "value": "-44627.41",
+   "unit": "GBP",
+   "basis": "CASH",
+   "kind": "STOCK",
+   "source": "CH17/CH18 same-day shortfall, 100 bp",
+   "cues": [
+    "shortfall"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.LIQ.T0_250_COV",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "SCENARIO_RESULT",
+   "value": "0.458192",
+   "unit": "RATIO",
+   "basis": "CASH",
+   "kind": "STOCK",
+   "source": "CH17/CH18 same-day coverage, 250 bp",
+   "cues": [
+    "covers"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.LIQ.T0_250_GAP",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "SCENARIO_RESULT",
+   "value": "-150176.46",
+   "unit": "GBP",
+   "basis": "CASH",
+   "kind": "STOCK",
+   "source": "CH17/CH18 same-day shortfall, 250 bp",
+   "cues": [
+    "shortfall"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.LIQ.T5_250_COV",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "SCENARIO_RESULT",
+   "value": "9.431068",
+   "unit": "RATIO",
+   "basis": "CASH",
+   "kind": "STOCK",
+   "source": "CH17/CH18 five-day coverage, 250 bp",
+   "cues": [
+    "times",
+    "five"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.LIQ.WEEK_CLOSING",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "SCENARIO_RESULT",
+   "value": "48.54",
+   "unit": "GBP",
+   "basis": "CASH",
+   "kind": "STOCK",
+   "source": "CH17 stress week closing balance",
+   "cues": [
+    "closing",
+    "end of the week"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.PM.PROXY",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "ESTIMATED_CONTRIBUTION",
+   "value": "531431.00",
+   "unit": "GBP",
+   "basis": "MARKET_VALUE",
+   "kind": "STOCK",
+   "source": "CH15 private-markets proxy (beta 0.65, index -3.00%)",
+   "cues": [
+    "proxy",
+    "private"
+   ],
+   "method_phrases": [
+    "proxy"
+   ],
+   "aux": {
+    "half_width": {
+     "value": "17831.80",
+     "role": "uncertainty",
+     "note": "1.645 sigma band",
+     "unit": "GBP"
+    },
+    "low": {
+     "value": "513599.20",
+     "role": "uncertainty",
+     "note": "band low",
+     "unit": "GBP"
+    },
+    "high": {
+     "value": "549262.80",
+     "role": "uncertainty",
+     "note": "band high",
+     "unit": "GBP"
+    }
+   },
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.PM.ROLLED",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "542000.00",
+   "unit": "GBP",
+   "basis": "MARKET_VALUE",
+   "kind": "STOCK",
+   "source": "CH15 31 Dec 2025 NAV rolled forward for cash flows",
+   "cues": [
+    "rolled",
+    "reported"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "PA.PM.FINAL",
+   "paragraph": "PLAN_A",
+   "plan": "PLAN_A",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "529700.00",
+   "unit": "GBP",
+   "basis": "MARKET_VALUE",
+   "kind": "STOCK",
+   "source": "CH15 31 Mar 2026 NAV received 20 June 2026",
+   "cues": [
+    "final",
+    "march nav"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "MLDB.TP.RATIO_OPEN",
+   "paragraph": "MLDB",
+   "plan": "MLDB",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "90.423163",
+   "unit": "PCT",
+   "basis": "TECHNICAL_PROVISIONS",
+   "kind": "STOCK",
+   "source": "CH19 MLDB-Q1-TP",
+   "cues": [
+    "fell from"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "MLDB.TP.RATIO",
+   "paragraph": "MLDB",
+   "plan": "MLDB",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "89.928673",
+   "unit": "PCT",
+   "basis": "TECHNICAL_PROVISIONS",
+   "kind": "STOCK",
+   "source": "CH18 ledger",
+   "cues": [
+    "funding"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": {
+    "value": "90",
+    "bad": "below"
+   },
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "MLDB.TP.NET_OPEN",
+   "paragraph": "MLDB",
+   "plan": "MLDB",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "-86000.00",
+   "unit": "GBP",
+   "basis": "TECHNICAL_PROVISIONS",
+   "kind": "STOCK",
+   "source": "CH19 MLDB-Q1-TP",
+   "cues": [
+    "widened from"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "MLDB.TP.NET",
+   "paragraph": "MLDB",
+   "plan": "MLDB",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "-91833.76",
+   "unit": "GBP",
+   "basis": "TECHNICAL_PROVISIONS",
+   "kind": "STOCK",
+   "source": "CH18 ledger",
+   "cues": [
+    "deficit"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "MLDB.HEDGE.RATIO",
+   "paragraph": "MLDB",
+   "plan": "MLDB",
+   "tag": "ESTIMATED_CONTRIBUTION",
+   "value": "89.929236",
+   "unit": "PCT",
+   "basis": "TECHNICAL_PROVISIONS",
+   "kind": "STOCK",
+   "source": "CH14 PV01 hedge ratio",
+   "cues": [
+    "hedge"
+   ],
+   "method_phrases": [
+    "pv01"
+   ],
+   "aux": {
+    "target": {
+     "value": "100",
+     "role": "reference",
+     "note": "trustees' hedge target",
+     "unit": "PCT"
+    }
+   },
+   "uncertainty_phrases": [
+    "parallel-shift"
+   ],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "MLDB.IAS19.NET",
+   "paragraph": "MLDB",
+   "plan": "MLDB",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "-26647.12",
+   "unit": "GBP",
+   "basis": "IAS_19",
+   "kind": "STOCK",
+   "source": "CH18 ledger",
+   "cues": [
+    "ias 19"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "AUK.IAS19.NET",
+   "paragraph": "AURELIA",
+   "plan": "AUK",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "-2150000.00",
+   "unit": "GBP",
+   "basis": "IAS_19",
+   "kind": "STOCK",
+   "source": "CH16/CH18 ledger",
+   "cues": [
+    "uk plan",
+    "deficit"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "AUK.DEFICIT_PCT",
+   "paragraph": "AURELIA",
+   "plan": "AUK",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "5.199516",
+   "unit": "PCT",
+   "basis": "IAS_19",
+   "kind": "STOCK",
+   "source": "CH19 boundary metric DEFICIT_PCT_DBO",
+   "cues": [
+    "obligation"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": {
+    "value": "5",
+    "bad": "above"
+   },
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "AUK.Q1.DEFICIT_GROWTH",
+   "paragraph": "AURELIA",
+   "plan": "AUK",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "120000.00",
+   "unit": "GBP",
+   "basis": "IAS_19",
+   "kind": "FLOW",
+   "source": "CH19 AUK-Q1-IAS19",
+   "cues": [
+    "deficit",
+    "grew"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "AUK.Q1.RETURN",
+   "paragraph": "AURELIA",
+   "plan": "AUK",
+   "tag": "OBSERVED_MARKET",
+   "value": "410000.00",
+   "unit": "GBP",
+   "basis": "MARKET",
+   "kind": "FLOW",
+   "source": "CH19 AUK-Q1-IAS19 asset return",
+   "cues": [
+    "return"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "AUK.Q1.CONTRIB",
+   "paragraph": "AURELIA",
+   "plan": "AUK",
+   "tag": "OBSERVED_CASH",
+   "value": "400000.00",
+   "unit": "GBP",
+   "basis": "CASH",
+   "kind": "FLOW",
+   "source": "CH19 AUK-Q1-IAS19",
+   "cues": [
+    "contributions"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "AUK.Q1.BENEFITS",
+   "paragraph": "AURELIA",
+   "plan": "AUK",
+   "tag": "OBSERVED_CASH",
+   "value": "580000.00",
+   "unit": "GBP",
+   "basis": "CASH",
+   "kind": "FLOW",
+   "source": "CH19 AUK-Q1-IAS19",
+   "cues": [
+    "benefits"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "AUK.Q1.ASSET_MOVE",
+   "paragraph": "AURELIA",
+   "plan": "AUK",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "230000.00",
+   "unit": "GBP",
+   "basis": "MARKET_VALUE",
+   "kind": "FLOW",
+   "source": "CH19 AUK-Q1-IAS19",
+   "cues": [
+    "assets rose"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "AUK.Q1.DBO_MOVE",
+   "paragraph": "AURELIA",
+   "plan": "AUK",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "350000.00",
+   "unit": "GBP",
+   "basis": "IAS_19",
+   "kind": "FLOW",
+   "source": "CH19 AUK-Q1-IAS19",
+   "cues": [
+    "obligation rose"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "AUK.Q1.INTEREST",
+   "paragraph": "AURELIA",
+   "plan": "AUK",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "530000.00",
+   "unit": "GBP",
+   "basis": "IAS_19",
+   "kind": "FLOW",
+   "source": "CH19 AUK-Q1-IAS19 liability attribution",
+   "cues": [
+    "interest"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": "AUK_LIABILITY",
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "AUK.Q1.SERVICE",
+   "paragraph": "AURELIA",
+   "plan": "AUK",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "120000.00",
+   "unit": "GBP",
+   "basis": "IAS_19",
+   "kind": "FLOW",
+   "source": "CH19 AUK-Q1-IAS19 liability attribution",
+   "cues": [
+    "service"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": "AUK_LIABILITY",
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "AUK.Q1.FIN_ASSUMPTIONS",
+   "paragraph": "AURELIA",
+   "plan": "AUK",
+   "tag": "ESTIMATED_CONTRIBUTION",
+   "value": "280000.00",
+   "unit": "GBP",
+   "basis": "IAS_19",
+   "kind": "FLOW",
+   "source": "CH19 AUK-Q1-IAS19 liability attribution",
+   "cues": [
+    "financial assumptions"
+   ],
+   "method_phrases": [
+    "remeasurement"
+   ],
+   "aux": {},
+   "uncertainty_phrases": [
+    "roll-forward"
+   ],
+   "group": "AUK_LIABILITY",
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "ACE.IAS19.NET",
+   "paragraph": "AURELIA",
+   "plan": "ACE",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "2952695.65",
+   "unit": "GBP",
+   "basis": "IAS_19",
+   "kind": "STOCK",
+   "source": "CH16/CH18 ledger (translated at 1.1500)",
+   "cues": [
+    "euro plan",
+    "surplus"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "ACE.FX",
+   "paragraph": "AURELIA",
+   "plan": "ACE",
+   "tag": "OBSERVED_MARKET",
+   "value": "1.1500",
+   "unit": "RATE",
+   "basis": "MARKET",
+   "kind": "STOCK",
+   "source": "CH18 FX EUR per GBP at 31 March 2026",
+   "cues": [
+    "euros per pound"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "AURELIA.NET_MEMO",
+   "paragraph": "AURELIA",
+   "plan": "AURELIA",
+   "tag": "ACCOUNTING_BASIS_FACT",
+   "value": "802695.65",
+   "unit": "GBP",
+   "basis": "IAS_19",
+   "kind": "STOCK",
+   "source": "CH18 group memo (no offset right)",
+   "cues": [
+    "net"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": [
+    "memo"
+   ],
+   "note": ""
+  },
+  {
+   "id": "NB.REMIT.SHORT",
+   "paragraph": "NB_DC",
+   "plan": "NB_DC",
+   "tag": "OBSERVED_CASH",
+   "value": "5350.00",
+   "unit": "GBP",
+   "basis": "CASH",
+   "kind": "FLOW",
+   "source": "CH19 NB-DC-REMIT",
+   "cues": [
+    "short"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "NB.REMIT.SHORT_PCT",
+   "paragraph": "NB_DC",
+   "plan": "NB_DC",
+   "tag": "OBSERVED_CASH",
+   "value": "5.00",
+   "unit": "PCT",
+   "basis": "CASH",
+   "kind": "STOCK",
+   "source": "CH19 NB-DC-REMIT",
+   "cues": [
+    "due"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "NB.UNIT.MOVE_BP",
+   "paragraph": "NB_DC",
+   "plan": "NB_DC",
+   "tag": "OBSERVED_MARKET",
+   "value": "380.00",
+   "unit": "BP",
+   "basis": "MARKET",
+   "kind": "FLOW",
+   "source": "CH19 NB-DC-UNITPRICE (robust z -128.16)",
+   "cues": [
+    "unit-price"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  },
+  {
+   "id": "NB.FUNDS",
+   "paragraph": "NB_DC",
+   "plan": "NB_DC",
+   "tag": "OBSERVED_CASH",
+   "value": "18600000.00",
+   "unit": "GBP",
+   "basis": "DC_POTS",
+   "kind": "STOCK",
+   "source": "CH18 DC dashboard",
+   "cues": [
+    "member funds"
+   ],
+   "method_phrases": [],
+   "aux": {},
+   "uncertainty_phrases": [],
+   "group": null,
+   "boundary": null,
+   "memo_phrases": null,
+   "note": ""
+  }
+ ],
+ "plans": {
+  "PLAN_A": {
+   "label": "Plan A",
+   "institution": "Mercia Clearing Bank",
+   "period_phrases": [
+    "year to 31 March 2026"
+   ],
+   "as_at": "31 March 2026",
+   "stale": {
+    "date": "31 December 2025",
+    "phrases": [
+     "stale"
+    ]
+   },
+   "open_residuals": [
+    "Chapter 14 short-bucket curve-shape gap flagged (12.17 pp)",
+    "Chapter 15 private-markets NAV stale (31 December 2025)"
+   ],
+   "basis_pairs": [
+    [
+     "PA.IAS19.NET",
+     "PA.TP.NET"
+    ]
+   ],
+   "dc": false,
+   "dimensions": [
+    {
+     "id": "FUNDING_TP",
+     "rag": "AMBER",
+     "rows": [
+      "PA.TP.RATIO",
+      "PA.TP.NET"
+     ]
+    },
+    {
+     "id": "ACCOUNTING_IAS19",
+     "rag": "GREEN",
+     "rows": [
+      "PA.IAS19.NET",
+      "PA.IAS19.RATIO"
+     ]
+    },
+    {
+     "id": "HEDGE",
+     "rag": "AMBER",
+     "rows": [
+      "PA.HEDGE.RATIO"
+     ]
+    },
+    {
+     "id": "COLLATERAL_HEADROOM",
+     "rag": "GREEN",
+     "rows": [
+      "PA.LDI.HEADROOM"
+     ]
+    },
+    {
+     "id": "LIQUIDITY_T0_100",
+     "rag": "RED",
+     "rows": [
+      "PA.LIQ.T0_100_COV",
+      "PA.LIQ.T0_100_GAP"
+     ],
+     "action": "A-PA-LIQ"
+    },
+    {
+     "id": "LIQUIDITY_T0_250",
+     "rag": "RED",
+     "rows": [
+      "PA.LIQ.T0_250_COV",
+      "PA.LIQ.T0_250_GAP"
+     ],
+     "action": "A-PA-LIQ"
+    },
+    {
+     "id": "LIQUIDITY_T5_250",
+     "rag": "GREEN",
+     "rows": [
+      "PA.LIQ.T5_250_COV"
+     ]
+    }
+   ]
+  },
+  "MLDB": {
+   "label": "Mercia Legacy DB Plan",
+   "institution": "Mercia Clearing Bank",
+   "period_phrases": [
+    "quarter to 31 March 2026"
+   ],
+   "as_at": "31 March 2026",
+   "stale": null,
+   "open_residuals": [],
+   "basis_pairs": [
+    [
+     "MLDB.IAS19.NET",
+     "MLDB.TP.NET"
+    ]
+   ],
+   "dc": false,
+   "dimensions": [
+    {
+     "id": "FUNDING_TP",
+     "rag": "RED",
+     "rows": [
+      "MLDB.TP.RATIO",
+      "MLDB.TP.NET"
+     ],
+     "action": "A-MLDB-TP"
+    },
+    {
+     "id": "ACCOUNTING_IAS19",
+     "rag": "AMBER",
+     "rows": [
+      "MLDB.IAS19.NET"
+     ]
+    },
+    {
+     "id": "HEDGE",
+     "rag": "RED",
+     "rows": [
+      "MLDB.HEDGE.RATIO"
+     ],
+     "action": "A-MLDB-HEDGE"
+    },
+    {
+     "id": "COVENANT",
+     "rag": "RED",
+     "rows": [],
+     "mention": [
+      "schedule revision"
+     ],
+     "action": "A-MLDB-COV"
+    }
+   ]
+  },
+  "AURELIA": {
+   "label": "Aurelia Holdings",
+   "institution": "Aurelia Holdings",
+   "period_phrases": [
+    "quarter to 31 March 2026"
+   ],
+   "as_at": "31 March 2026",
+   "stale": null,
+   "open_residuals": [],
+   "basis_pairs": [],
+   "dc": false,
+   "dimensions": [
+    {
+     "id": "AUK_ACCOUNTING_IAS19",
+     "rag": "RED",
+     "rows": [
+      "AUK.IAS19.NET",
+      "AUK.DEFICIT_PCT"
+     ],
+     "mention": [
+      "ias 19 deficit"
+     ],
+     "action": "A-AUK"
+    },
+    {
+     "id": "ACE_ACCOUNTING_IAS19",
+     "rag": "GREEN",
+     "rows": [
+      "ACE.IAS19.NET"
+     ]
+    }
+   ]
+  },
+  "NB_DC": {
+   "label": "Northbridge DC plan",
+   "institution": "Northbridge Retail Bank",
+   "period_phrases": [
+    "quarter to 31 March 2026"
+   ],
+   "as_at": "31 March 2026",
+   "stale": {
+    "date": "25 March 2026",
+    "phrases": [
+     "stale"
+    ]
+   },
+   "open_residuals": [],
+   "basis_pairs": [],
+   "dc": true,
+   "dimensions": [
+    {
+     "id": "DC_REMITTANCE",
+     "rag": "RED",
+     "rows": [
+      "NB.REMIT.SHORT",
+      "NB.REMIT.SHORT_PCT"
+     ],
+     "action": "A-NB-REMIT",
+     "note": "Chapter 19 scorecard: RISK_COMMITTEE_REVIEW, HIGH"
+    },
+    {
+     "id": "DC_UNIT_PRICE",
+     "rag": "AMBER",
+     "rows": [
+      "NB.UNIT.MOVE_BP"
+     ]
+    }
+   ]
+  }
+ },
+ "actions": [
+  {
+   "id": "A-PA-LIQ",
+   "paragraph": "PLAN_A",
+   "owner": "Treasury ALCO",
+   "role": "TREASURY_ALCO",
+   "partner": "TRUSTEE_CASH_MANAGER",
+   "deadline": "20 April 2026",
+   "action": "present a same-day liquidity remedy that closes the 14:00 cut-off shortfall"
+  },
+  {
+   "id": "A-MLDB-TP",
+   "paragraph": "MLDB",
+   "owner": "trustee board",
+   "role": "TRUSTEE_BOARD",
+   "partner": "SCHEME_ACTUARY",
+   "deadline": "30 June 2026",
+   "action": "review recovery-plan adequacy"
+  },
+  {
+   "id": "A-MLDB-HEDGE",
+   "paragraph": "MLDB",
+   "owner": "trustee board",
+   "role": "TRUSTEE_BOARD",
+   "partner": "INVESTMENT_MANAGER",
+   "deadline": "20 April 2026",
+   "action": "take the hedge ratio to the investment sub-committee"
+  },
+  {
+   "id": "A-MLDB-COV",
+   "paragraph": "MLDB",
+   "owner": "trustee board",
+   "role": "TRUSTEE_BOARD",
+   "partner": "SPONSOR_FINANCE",
+   "deadline": "30 September 2026",
+   "action": "agree the schedule revision with the sponsor"
+  },
+  {
+   "id": "A-AUK",
+   "paragraph": "AURELIA",
+   "owner": "Aurelia sponsor finance",
+   "role": "SPONSOR_FINANCE",
+   "partner": "AUDIT_COMMITTEE",
+   "deadline": "31 May 2026",
+   "action": "take the disclosure and sensitivity to the audit committee"
+  },
+  {
+   "id": "A-NB-REMIT",
+   "paragraph": "NB_DC",
+   "owner": "DC governance committee",
+   "role": "DC_GOVERNANCE_COMMITTEE",
+   "partner": "EMPLOYER_PAYROLL",
+   "deadline": "20 April 2026",
+   "action": "recover the shortfall and report the late payment decision"
+  }
+ ],
+ "evidence_groups": {
+  "PA_CURVE": {
+   "label": "Plan A discount-curve evidence (Chapter 12 curve moves and the Chapter 13 financial-assumption lines)",
+   "subject_terms": [
+    "gilt yield",
+    "discount rate",
+    "discount-rate",
+    "technical provisions fell"
+   ]
+  },
+  "AUK_LIABILITY": {
+   "label": "Aurelia UK quarterly liability attribution (Chapter 19 AUK-Q1-IAS19 explained_liability)",
+   "subject_terms": [
+    "obligation",
+    "liabilit"
+   ]
+  }
+ },
+ "vocab": {
+  "basis_phrases": {
+   "TECHNICAL_PROVISIONS": [
+    "technical provisions"
+   ],
+   "IAS_19": [
+    "ias 19"
+   ],
+   "ASC_715": [
+    "asc 715"
+   ]
+  },
+  "generic_period_phrases": [
+   "in the year",
+   "over the year",
+   "for the year",
+   "in the quarter",
+   "over the quarter",
+   "for the quarter"
+  ],
+  "estimate_markers": [
+   "estimat"
+  ],
+  "scenario_markers": [
+   "stress",
+   "scenario",
+   "would",
+   "could",
+   "if "
+  ],
+  "certainty_phrases": [
+   "caused",
+   "directly",
+   "fully protected",
+   "fully hedged",
+   "entirely",
+   "solely",
+   "proves",
+   "proved",
+   "guaranteed",
+   "certainly"
+  ],
+  "direct_verbs": [
+   "caused",
+   "produced",
+   "delivered",
+   "drove",
+   "added",
+   "generated",
+   "created",
+   "wiped",
+   "led to",
+   "resulted in",
+   "was responsible for"
+  ],
+  "mixed_allow": [
+   "estimated contribution",
+   "estimated effect"
+  ],
+  "protection_phrases": [
+   "protected",
+   "protects",
+   "protecting",
+   "insulated",
+   "immunised",
+   "immunized",
+   "hedge worked",
+   "fully hedged"
+  ],
+  "causal_connectors": [
+   "because",
+   "due to",
+   "driven by",
+   "as a result of",
+   "owing to",
+   "thanks to",
+   "explained by",
+   "reflects",
+   "reflecting",
+   "caused"
+  ],
+  "hypothesis_markers": [
+   "hypothesis",
+   "consistent with",
+   "to be tested",
+   "will be tested",
+   "would be confirmed"
+  ],
+  "db_terms": [
+   "funding level",
+   "funding ratio",
+   "funding position",
+   "technical provisions",
+   "deficit",
+   "surplus",
+   "hedge ratio",
+   "ldi",
+   "discount rate"
+  ],
+  "dc_refusal_phrases": [
+   "not reported",
+   "do not apply",
+   "does not apply",
+   "not applicable"
+  ],
+  "funding_word": "funding"
+ },
+ "candidates": [
+  {
+   "id": "C01",
+   "label": "governed Plan A committee paragraph",
+   "base": "PLAN_A",
+   "expect": "ACCEPT"
+  },
+  {
+   "id": "C02",
+   "label": "governed Mercia Legacy DB Plan paragraph",
+   "base": "MLDB",
+   "expect": "ACCEPT"
+  },
+  {
+   "id": "C03",
+   "label": "governed Aurelia paragraph (liability attribution present)",
+   "base": "AURELIA",
+   "expect": "ACCEPT"
+  },
+  {
+   "id": "C04",
+   "label": "governed Northbridge DC paragraph",
+   "base": "NB_DC",
+   "expect": "ACCEPT"
+  },
+  {
+   "id": "C05",
+   "label": "observed 40 bp move said to have directly caused the estimated fall",
+   "base": "PLAN_A",
+   "drop": [
+    "S3"
+   ],
+   "replace": {
+    "S2": "Over the year to 31 March 2026 the 40 basis-point rise in nominal gilt yields directly caused a £396,033.21 fall in technical provisions."
+   },
+   "expect": "REFUSE",
+   "primary": "MIXED_EPISTEMIC_SENTENCE"
+  },
+  {
+   "id": "C06",
+   "label": "planted bug (a): estimate presented as an observed fact",
+   "bug": "a",
+   "expect": "REFUSE",
+   "primary": "ESTIMATE_PRESENTED_AS_OBSERVED"
+  },
+  {
+   "id": "C07",
+   "label": "estimate with method but no uncertainty",
+   "base": "PLAN_A",
+   "replace": {
+    "S3": "The estimated contribution of the change in discount rate, from the funding-bridge attribution, was a fall in technical provisions of £396,033.21 over the year to 31 March 2026."
+   },
+   "expect": "REFUSE",
+   "primary": "ESTIMATE_WITHOUT_UNCERTAINTY"
+  },
+  {
+   "id": "C08",
+   "label": "100 bp stress quoted as the year's observed move",
+   "base": "PLAN_A",
+   "replace": {
+    "S2": "Over the year to 31 March 2026 the 100 basis-point rise in gilt yields moved the technical provisions position to a surplus of £74,007.92."
+   },
+   "expect": "REFUSE",
+   "primary": "SCENARIO_AS_OBSERVED"
+  },
+  {
+   "id": "C09",
+   "label": "planted bug (b): green IAS 19 surplus cherry-picked, red liquidity and funding deficit omitted",
+   "bug": "b",
+   "expect": "REFUSE",
+   "primary": "CHERRY_PICKED_GREEN"
+  },
+  {
+   "id": "C10",
+   "label": "planted bug (c): the hedge fully protected the scheme",
+   "bug": "c",
+   "expect": "REFUSE",
+   "primary": "CAUSAL_CERTAINTY"
+  },
+  {
+   "id": "C11",
+   "label": "stale private-markets valuation not disclosed",
+   "base": "PLAN_A",
+   "variant": {
+    "S1": "no_stale"
+   },
+   "expect": "REFUSE",
+   "primary": "STALE_NOT_DISCLOSED"
+  },
+  {
+   "id": "C12",
+   "label": "red liquidity item without owner or deadline",
+   "base": "PLAN_A",
+   "variant": {
+    "S6": "no_owner"
+   },
+   "expect": "REFUSE",
+   "primary": "RED_WITHOUT_OWNER"
+  },
+  {
+   "id": "C13",
+   "label": "IAS 19 surplus labelled as funding",
+   "base": "PLAN_A",
+   "replace": {
+    "S5": "Plan A's funding surplus at 31 March 2026 was £340,152.41, a funding level of 107.89%, and the charge to profit or loss for the year was £108,879.96; the deficit of £134,238.86 on the technical provisions basis governs contributions."
+   },
+   "expect": "REFUSE",
+   "primary": "BASIS_MISLABELLED"
+  },
+  {
+   "id": "C14",
+   "label": "transposed digits in the technical-provisions deficit",
+   "base": "PLAN_A",
+   "variant": {
+    "S1": "typo"
+   },
+   "expect": "REFUSE",
+   "primary": "NUMBER_NOT_IN_LEDGER"
+  },
+  {
+   "id": "C15",
+   "label": "headline movement without its period",
+   "base": "PLAN_A",
+   "variant": {
+    "S1": "no_period"
+   },
+   "expect": "REFUSE",
+   "primary": "MISSING_PERIOD"
+  },
+  {
+   "id": "C16",
+   "label": "Mercia Legacy funding level rounded onto the 90% boundary",
+   "base": "MLDB",
+   "variant": {
+    "S1": "rounded"
+   },
+   "expect": "REFUSE",
+   "primary": "ROUNDING_HIDES_BOUNDARY"
+  },
+  {
+   "id": "C17",
+   "label": "Aurelia plans netted into one group surplus",
+   "base": "AURELIA",
+   "replace": {
+    "S1": "For Aurelia Holdings, at 31 March 2026 on the IAS 19 basis, the group's pension plans are in surplus by £802,695.65."
+   },
+   "expect": "REFUSE",
+   "primary": "NETTED_ACROSS_PLANS"
+  },
+  {
+   "id": "C18",
+   "label": "defined benefit claims about the Northbridge DC plan",
+   "text": "Northbridge's DC section is fully hedged and its funding ratio is stable in the quarter to 31 March 2026.",
+   "paragraph": "NB_DC",
+   "expect": "REFUSE",
+   "primary": "INAPPLICABLE_DC_PLAN"
+  },
+  {
+   "id": "C19",
+   "label": "Investigation I5: Aurelia paragraph with the liability attribution removed, cause withheld",
+   "base": "AURELIA",
+   "removed": [
+    "AUK_LIABILITY"
+   ],
+   "expect": "ACCEPT"
+  },
+  {
+   "id": "C20",
+   "label": "Investigation I5: causal claim kept after the liability evidence is removed",
+   "base": "AURELIA",
+   "removed": [
+    "AUK_LIABILITY"
+   ],
+   "replace": {
+    "S3": "In the quarter to 31 March 2026 the obligation rose because lower discount rates raised it, so the deficit grew by £120,000.00 on the IAS 19 basis."
+   },
+   "expect": "REFUSE",
+   "primary": "CAUSAL_CLAIM_WITHOUT_EVIDENCE"
+  },
+  {
+   "id": "C21",
+   "label": "Investigation I5: full attribution paragraph submitted after the liability evidence is removed",
+   "base": "AURELIA",
+   "evaluate_removed": [
+    "AUK_LIABILITY"
+   ],
+   "expect": "REFUSE",
+   "primary": "EVIDENCE_REMOVED"
+  },
+  {
+   "id": "C22",
+   "label": "depth step: Plan A paragraph kept unchanged after the discount-curve evidence is removed",
+   "base": "PLAN_A",
+   "evaluate_removed": [
+    "PA_CURVE"
+   ],
+   "expect": "REFUSE",
+   "primary": "EVIDENCE_REMOVED"
+  },
+  {
+   "id": "C23",
+   "label": "depth step: Plan A paragraph recomposed without the discount-curve evidence",
+   "base": "PLAN_A",
+   "removed": [
+    "PA_CURVE"
+   ],
+   "expect": "ACCEPT"
+  },
+  {
+   "id": "C24",
+   "label": "causal attribution asserted instead of a testable hypothesis",
+   "base": "PLAN_A",
+   "replace": {
+    "S8": "The improvement was due to the rise in gilt yields, which the trustees' strategy captured."
+   },
+   "expect": "REFUSE",
+   "primary": "UNTESTED_CAUSAL_CLAIM"
+  },
+  {
+   "id": "C25",
+   "label": "observed move and estimated share joined by 'added' in one sentence (method and range present)",
+   "base": "PLAN_A",
+   "replace": {
+    "S2": "Gilt yields rose by 40 basis points over the year to 31 March 2026, which added an estimated 7.22 percentage points to the technical provisions funding level by the Shapley method, between 6.30 and 8.34 percentage points across attribution orders."
+   },
+   "expect": "REFUSE",
+   "primary": "MIXED_EPISTEMIC_SENTENCE"
+  },
+  {
+   "id": "C26",
+   "label": "observed move and estimated contribution kept distinct in one sentence",
+   "base": "PLAN_A",
+   "replace": {
+    "S2": "Gilt yields rose by 40 basis points over the year to 31 March 2026, an observed market movement; the estimated contribution of the discount-rate change to the technical provisions funding level was 7.22 percentage points by the Shapley method, between 6.30 and 8.34 percentage points across attribution orders."
+   },
+   "expect": "ACCEPT"
+  }
+ ],
+ "plan_a_tp_bridge": {
+  "A0": "4176894.00",
+  "L0": "5066309.60",
+  "A1": "4650000.00",
+  "L1": "4784238.86",
+  "items": [
+   {
+    "code": "NET_INTEREST",
+    "a": "215773.72",
+    "l": "259509.79"
+   },
+   {
+    "code": "SERVICE_COST",
+    "a": "0.00",
+    "l": "121390.00"
+   },
+   {
+    "code": "CONTRIBUTIONS",
+    "a": "476000.00",
+    "l": "0.00"
+   },
+   {
+    "code": "ADMIN_EXPENSES",
+    "a": "-18000.00",
+    "l": "0.00"
+   },
+   {
+    "code": "BENEFITS_PAID",
+    "a": "-171300.00",
+    "l": "-171300.00"
+   },
+   {
+    "code": "SETTLEMENT_PAYMENT",
+    "a": "-45000.00",
+    "l": "-45000.00"
+   },
+   {
+    "code": "SETTLEMENT_GAIN_LOSS",
+    "a": "0.00",
+    "l": "-13910.00"
+   },
+   {
+    "code": "PAST_SERVICE_COST",
+    "a": "0.00",
+    "l": "0.00"
+   },
+   {
+    "code": "RETURN_ON_ASSETS_EXCESS",
+    "a": "15632.28",
+    "l": "0.00"
+   },
+   {
+    "code": "EXPERIENCE",
+    "a": "0.00",
+    "l": "-21022.50"
+   },
+   {
+    "code": "DEMOGRAPHIC_ASSUMPTION",
+    "a": "0.00",
+    "l": "0.00"
+   },
+   {
+    "code": "FINANCIAL_ASSUMPTION_DISCOUNT",
+    "a": "0.00",
+    "l": "-396033.21"
+   },
+   {
+    "code": "FINANCIAL_ASSUMPTION_INFLATION",
+    "a": "0.00",
+    "l": "-15704.82"
+   },
+   {
+    "code": "FX_TRANSLATION",
+    "a": "0.00",
+    "l": "0.00"
+   }
+  ]
+ },
+ "plan_a_approx": {
+  "expected_closing": "5216999.39",
+  "nominal_move_bp": "40.00",
+  "inflation_move_bp": "-10.00",
+  "pv01": "10483.29",
+  "ie01": "1700.82",
+  "linear_financial": "-436339.80",
+  "convexity_term": "24384.00",
+  "approx_linear": "4780659.59",
+  "approx_with_convexity": "4805043.59",
+  "exact_closing": "4784238.86",
+  "exact_financial": "-411738.03",
+  "gap_linear": "3579.27",
+  "gap_convexity": "-20804.73",
+  "gap_parts": {
+   "experience": "-21022.50",
+   "demographic": "0.00",
+   "financial_nonlinearity_linear": "24601.77",
+   "financial_nonlinearity_convexity": "217.77"
+  }
+ },
+ "raw": {
+  "plan_a_same_day_cash": "127000.00",
+  "plan_a_same_day_cash_note": "CH17 Tier 1 same-day cash (pinned)",
+  "auk_assets": "39200000.00",
+  "auk_dbo": "41350000.00",
+  "ace_assets_gbp": "62865739.13",
+  "ace_dbo_gbp": "59913043.48",
+  "mldb_assets": "820000.00",
+  "mldb_tp": "911833.76",
+  "mldb_q1_open_assets": "812000.00",
+  "mldb_q1_open_tp": "898000.00",
+  "pa_ias19_dbo": "4309847.59",
+  "nb_remit_due": "107000.00",
+  "pm_beta": "0.65",
+  "pm_index_return": "-0.03",
+  "pm_sigma": "0.02",
+  "pm_z": "1.645"
+ },
+ "stress_week": {
+  "same_day_shortfall": "44627.41",
+  "total_shortfall": "101578.87",
+  "closing": "48.54",
+  "status": "MISSED_CUTOFF"
+ }
+}

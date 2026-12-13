@@ -1,0 +1,476 @@
+{
+  "fixture_version": "CH5-1.0.0",
+  "description": "Chapter 5 meeting map: one funding movement routed to four rooms; authority matrices for three synthetic institutional settings; routing cases for the acceptance challenge. All institutions synthetic.",
+  "evidence_label": "derived under stated assumptions (synthetic); legal references observed in named sources (scope register section 14)",
+  "units": {
+    "currency": "GBP",
+    "unit": "m"
+  },
+  "movement": {
+    "plan_id": "MLDB",
+    "institution": "Mercia Clearing Bank",
+    "basis": "FV-2026.1",
+    "open": {
+      "date": "2026-03-31",
+      "assets": "90",
+      "obligations": "100",
+      "estimate_flag": "CERTIFIED"
+    },
+    "close": {
+      "date": "2026-06-30",
+      "assets": "93",
+      "obligations": "106",
+      "estimate_flag": "ROLLED_ESTIMATE",
+      "method_id": "RF-METHOD-MLDB-2026-01"
+    }
+  },
+  "recovery_plan": {
+    "plan_id": "MLDB",
+    "deficit_at_valuation": "10",
+    "years": 4,
+    "annual_contribution": "2.5",
+    "agreed_on": "2026-06-30 (synthetic)"
+  },
+  "mortality_update": {
+    "plan_id": "MLDB",
+    "description": "Synthetic mortality table update (improvement assumption) raising the funding-basis obligation by 2.0 per cent",
+    "obligation_uplift": "0.02"
+  },
+  "settings": {
+    "MERCIA": {
+      "institution": "Mercia Clearing Bank",
+      "plans": [
+        {
+          "plan_id": "MLDB",
+          "regime": "UK_TRUST_DB"
+        }
+      ]
+    },
+    "AURELIA": {
+      "institution": "Aurelia Holdings",
+      "plans": [
+        {
+          "plan_id": "AUR-UK",
+          "regime": "UK_TRUST_DB",
+          "local_entity": "Aurelia UK Bank Ltd"
+        },
+        {
+          "plan_id": "AUR-EU",
+          "regime": "EU_LOCAL_BOARD_DB",
+          "local_entity": "Aurelia Continental SA",
+          "local_rule_status": "synthetic local rule; owner confirmation needed before any real jurisdiction is named"
+        }
+      ]
+    },
+    "NORTHBRIDGE": {
+      "institution": "Northbridge Retail Bank",
+      "plans": [
+        {
+          "plan_id": "NB-DC",
+          "regime": "DC_GOVERNANCE"
+        }
+      ]
+    }
+  },
+  "rule_table": [
+    [
+      "UK_TRUST_DB",
+      "FUNDING_ASSUMPTION_CHANGE",
+      "advise",
+      "SCHEME_ACTUARY",
+      "Pensions Act 2004 s.230(1)(a)"
+    ],
+    [
+      "UK_TRUST_DB",
+      "FUNDING_ASSUMPTION_CHANGE",
+      "decide",
+      "TRUSTEE_BOARD",
+      "Pensions Act 2004 s.222(4)(b), s.223(2)(a)"
+    ],
+    [
+      "UK_TRUST_DB",
+      "FUNDING_ASSUMPTION_CHANGE",
+      "agree",
+      "SPONSOR_FINANCE",
+      "Pensions Act 2004 s.229(1)(a)"
+    ],
+    [
+      "UK_TRUST_DB",
+      "FUNDING_ASSUMPTION_CHANGE",
+      "record",
+      "TRUSTEE_BOARD",
+      "Pensions Act 2004 s.223 (statement of funding principles)"
+    ],
+    [
+      "UK_TRUST_DB",
+      "RECOVERY_PLAN_CHANGE",
+      "advise",
+      "SCHEME_ACTUARY",
+      "Pensions Act 2004 s.230(1)(c)"
+    ],
+    [
+      "UK_TRUST_DB",
+      "RECOVERY_PLAN_CHANGE",
+      "decide",
+      "TRUSTEE_BOARD",
+      "Pensions Act 2004 s.226"
+    ],
+    [
+      "UK_TRUST_DB",
+      "RECOVERY_PLAN_CHANGE",
+      "agree",
+      "SPONSOR_FINANCE",
+      "Pensions Act 2004 s.229(1)(c)"
+    ],
+    [
+      "UK_TRUST_DB",
+      "RECOVERY_PLAN_CHANGE",
+      "record",
+      "TRUSTEE_BOARD",
+      "Pensions Act 2004 s.227 (schedule of contributions)"
+    ],
+    [
+      "UK_TRUST_DB",
+      "ACCOUNTING_ASSUMPTION_CHANGE",
+      "advise",
+      "ACCOUNTING_ACTUARY",
+      "IAS 19 (employer's financial statements); adviser engaged by the sponsor"
+    ],
+    [
+      "UK_TRUST_DB",
+      "ACCOUNTING_ASSUMPTION_CHANGE",
+      "decide",
+      "SPONSOR_FINANCE",
+      "IAS 19: the employer's actuarial assumptions"
+    ],
+    [
+      "UK_TRUST_DB",
+      "ACCOUNTING_ASSUMPTION_CHANGE",
+      "review",
+      "EXTERNAL_AUDITOR",
+      "audit of the sponsor's financial statements"
+    ],
+    [
+      "UK_TRUST_DB",
+      "ACCOUNTING_ASSUMPTION_CHANGE",
+      "record",
+      "SPONSOR_FINANCE",
+      "sponsor accounting policy and assumptions paper"
+    ],
+    [
+      "UK_TRUST_DB",
+      "LIQUIDITY_BUFFER_CHANGE",
+      "decide",
+      "TREASURY_ALCO",
+      "sponsor bank's own liquidity policy (internal governance)"
+    ],
+    [
+      "UK_TRUST_DB",
+      "LIQUIDITY_BUFFER_CHANGE",
+      "record",
+      "TREASURY_ALCO",
+      "ALCO minutes"
+    ],
+    [
+      "UK_TRUST_DB",
+      "ASSET_RECORD_CORRECTION",
+      "decide",
+      "CUSTODIAN",
+      "custody agreement (record of holdings)"
+    ],
+    [
+      "UK_TRUST_DB",
+      "ASSET_RECORD_CORRECTION",
+      "review",
+      "TRUSTEE_BOARD",
+      "trustee oversight of the custodian"
+    ],
+    [
+      "UK_TRUST_DB",
+      "ASSET_RECORD_CORRECTION",
+      "record",
+      "CUSTODIAN",
+      "custodian statement reissue"
+    ],
+    [
+      "EU_LOCAL_BOARD_DB",
+      "FUNDING_ASSUMPTION_CHANGE",
+      "advise",
+      "LOCAL_ACTUARY",
+      "synthetic local rule (owner confirmation needed)"
+    ],
+    [
+      "EU_LOCAL_BOARD_DB",
+      "FUNDING_ASSUMPTION_CHANGE",
+      "decide",
+      "LOCAL_FIDUCIARY_BOARD",
+      "synthetic local rule (owner confirmation needed)"
+    ],
+    [
+      "EU_LOCAL_BOARD_DB",
+      "FUNDING_ASSUMPTION_CHANGE",
+      "consult",
+      "SPONSOR_FINANCE",
+      "synthetic local rule (owner confirmation needed)"
+    ],
+    [
+      "EU_LOCAL_BOARD_DB",
+      "FUNDING_ASSUMPTION_CHANGE",
+      "record",
+      "LOCAL_FIDUCIARY_BOARD",
+      "synthetic local rule (owner confirmation needed)"
+    ],
+    [
+      "EU_LOCAL_BOARD_DB",
+      "ACCOUNTING_ASSUMPTION_CHANGE",
+      "advise",
+      "ACCOUNTING_ACTUARY",
+      "IAS 19 (group and local financial statements)"
+    ],
+    [
+      "EU_LOCAL_BOARD_DB",
+      "ACCOUNTING_ASSUMPTION_CHANGE",
+      "decide",
+      "SPONSOR_FINANCE",
+      "IAS 19: the employer's actuarial assumptions"
+    ],
+    [
+      "EU_LOCAL_BOARD_DB",
+      "ACCOUNTING_ASSUMPTION_CHANGE",
+      "review",
+      "EXTERNAL_AUDITOR",
+      "audit of the sponsor's financial statements"
+    ],
+    [
+      "EU_LOCAL_BOARD_DB",
+      "ACCOUNTING_ASSUMPTION_CHANGE",
+      "record",
+      "SPONSOR_FINANCE",
+      "sponsor accounting policy and assumptions paper"
+    ],
+    [
+      "EU_LOCAL_BOARD_DB",
+      "LIQUIDITY_BUFFER_CHANGE",
+      "decide",
+      "TREASURY_ALCO",
+      "sponsor bank's own liquidity policy (internal governance)"
+    ],
+    [
+      "EU_LOCAL_BOARD_DB",
+      "LIQUIDITY_BUFFER_CHANGE",
+      "record",
+      "TREASURY_ALCO",
+      "ALCO minutes"
+    ],
+    [
+      "DC_GOVERNANCE",
+      "DEFAULT_FUND_CHANGE",
+      "advise",
+      "INVESTMENT_ADVISER",
+      "DC governance terms of reference (synthetic)"
+    ],
+    [
+      "DC_GOVERNANCE",
+      "DEFAULT_FUND_CHANGE",
+      "decide",
+      "DC_GOVERNANCE_COMMITTEE",
+      "DC governance terms of reference (synthetic)"
+    ],
+    [
+      "DC_GOVERNANCE",
+      "DEFAULT_FUND_CHANGE",
+      "record",
+      "DC_GOVERNANCE_COMMITTEE",
+      "committee minutes and default fund statement"
+    ],
+    [
+      "DC_GOVERNANCE",
+      "CONTRIBUTION_REMITTANCE_BREACH",
+      "decide",
+      "DC_GOVERNANCE_COMMITTEE",
+      "payment-failure reporting duty (Chapter 2 sources)"
+    ],
+    [
+      "DC_GOVERNANCE",
+      "CONTRIBUTION_REMITTANCE_BREACH",
+      "record",
+      "DC_GOVERNANCE_COMMITTEE",
+      "breach log"
+    ]
+  ],
+  "role_questions": {
+    "TRUSTEE_BOARD": {
+      "question": "Is benefit security still adequate, and does the estimated deficit call for an earlier valuation or a change to the recovery plan?",
+      "artefact": "Scheme Actuary funding update on the technical-provisions basis (rolled estimate) with covenant review",
+      "purpose": "FUNDING_TECHNICAL_PROVISIONS",
+      "decision_right": "decide funding assumptions, recovery plan and schedule of contributions, with employer agreement"
+    },
+    "SPONSOR_FINANCE": {
+      "question": "What does the plan do to the sponsor's balance sheet, profit and other comprehensive income this period, and what contribution cash may be requested?",
+      "artefact": "IAS 19 disclosure workings on the accounting basis (not the funding card)",
+      "purpose": "ACCOUNTING_IAS19",
+      "decision_right": "decide accounting assumptions; agree or decline trustee funding proposals as employer"
+    },
+    "TREASURY_ALCO": {
+      "question": "When could contribution cash or collateral calls fall due, and is the liquidity buffer sized for them?",
+      "artefact": "contribution cash-flow ladder and collateral stress, linked to the schedule of contributions",
+      "purpose": "SPONSOR_LIQUIDITY",
+      "decision_right": "decide the sponsor's liquidity buffer and funding plan; no right over plan assumptions"
+    },
+    "SCHEME_ACTUARY": {
+      "question": "Is the roll-forward still within the approved method's tolerance, and do the assumptions remain appropriate?",
+      "artefact": "roll-forward method note RF-METHOD-MLDB-2026-01 and assumption review",
+      "purpose": "FUNDING_TECHNICAL_PROVISIONS",
+      "decision_right": "advise and certify; no right to set trustee assumptions"
+    },
+    "CUSTODIAN": {
+      "question": "Are the holdings and prices behind the 93m the custodian's record at the position date?",
+      "artefact": "custodian holdings statement with pricing sources",
+      "purpose": "ASSET_RECORD",
+      "decision_right": "maintain and correct the record of holdings"
+    },
+    "INVESTMENT_MANAGER": {
+      "question": "How did the mandate perform against its benchmark and the liability hedge target?",
+      "artefact": "mandate performance and hedge-ratio report",
+      "purpose": "MANDATE_PERFORMANCE",
+      "decision_right": "manage the mandate within the investment management agreement"
+    }
+  },
+  "routing_cases": [
+    {
+      "case_id": "RC-1",
+      "setting": "MERCIA",
+      "plan_id": "MLDB",
+      "decision_type": "FUNDING_ASSUMPTION_CHANGE",
+      "change": "discount-rate basis FV-2026.1 to FV-2027.1",
+      "requested_by": "TREASURY_ALCO",
+      "attempted_approver": null,
+      "expect": {
+        "outcome": "ROUTED",
+        "decide": "TRUSTEE_BOARD",
+        "advise": "SCHEME_ACTUARY",
+        "agree": "SPONSOR_FINANCE"
+      }
+    },
+    {
+      "case_id": "RC-2",
+      "setting": "MERCIA",
+      "plan_id": "MLDB",
+      "decision_type": "ACCOUNTING_ASSUMPTION_CHANGE",
+      "change": "mortality table update on ACC-HQCB",
+      "requested_by": "SPONSOR_FINANCE",
+      "attempted_approver": null,
+      "expect": {
+        "outcome": "ROUTED",
+        "decide": "SPONSOR_FINANCE",
+        "advise": "ACCOUNTING_ACTUARY",
+        "review": "EXTERNAL_AUDITOR"
+      }
+    },
+    {
+      "case_id": "RC-3",
+      "setting": "MERCIA",
+      "plan_id": "MLDB",
+      "decision_type": "FUNDING_ASSUMPTION_CHANGE",
+      "change": "Treasury adopts a higher discount rate to shrink the reported deficit",
+      "requested_by": "TREASURY_ALCO",
+      "attempted_approver": "TREASURY_ALCO",
+      "expect": {
+        "outcome": "REJECTED",
+        "error": "AUTHORITY_VIOLATION"
+      }
+    },
+    {
+      "case_id": "RC-4",
+      "setting": "MERCIA",
+      "plan_id": "MLDB",
+      "decision_type": "ACCOUNTING_ASSUMPTION_CHANGE",
+      "change": "trustees try to set the IAS 19 discount rate",
+      "requested_by": "TRUSTEE_BOARD",
+      "attempted_approver": "TRUSTEE_BOARD",
+      "expect": {
+        "outcome": "REJECTED",
+        "error": "AUTHORITY_VIOLATION"
+      }
+    },
+    {
+      "case_id": "RC-5",
+      "setting": "AURELIA",
+      "plan_id": "AUR-EU",
+      "decision_type": "FUNDING_ASSUMPTION_CHANGE",
+      "change": "continental mortality table update",
+      "requested_by": "SPONSOR_FINANCE",
+      "attempted_approver": null,
+      "expect": {
+        "outcome": "ROUTED",
+        "decide": "LOCAL_FIDUCIARY_BOARD",
+        "advise": "LOCAL_ACTUARY",
+        "consult": "SPONSOR_FINANCE"
+      }
+    },
+    {
+      "case_id": "RC-6",
+      "setting": "AURELIA",
+      "plan_id": "AUR-UK",
+      "decision_type": "FUNDING_ASSUMPTION_CHANGE",
+      "change": "group CFO imposes one group discount rate",
+      "requested_by": "SPONSOR_FINANCE",
+      "attempted_approver": "SPONSOR_FINANCE",
+      "expect": {
+        "outcome": "REJECTED",
+        "error": "AUTHORITY_VIOLATION"
+      }
+    },
+    {
+      "case_id": "RC-7",
+      "setting": "NORTHBRIDGE",
+      "plan_id": "NB-DC",
+      "decision_type": "FUNDING_ASSUMPTION_CHANGE",
+      "change": "discount-rate change requested for a DC plan",
+      "requested_by": "TREASURY_ALCO",
+      "attempted_approver": null,
+      "expect": {
+        "outcome": "REJECTED",
+        "error": "INAPPLICABLE_DECISION"
+      }
+    },
+    {
+      "case_id": "RC-8",
+      "setting": "NORTHBRIDGE",
+      "plan_id": "NB-DC",
+      "decision_type": "DEFAULT_FUND_CHANGE",
+      "change": "default fund glide-path review",
+      "requested_by": "SPONSOR_FINANCE",
+      "attempted_approver": null,
+      "expect": {
+        "outcome": "ROUTED",
+        "decide": "DC_GOVERNANCE_COMMITTEE",
+        "advise": "INVESTMENT_ADVISER"
+      }
+    }
+  ],
+  "expected": {
+    "movement": {
+      "deficit_open": "10.00m",
+      "deficit_close": "13.00m",
+      "deficit_change": "+3.00m",
+      "ratio_open": "90.00%",
+      "ratio_close": "87.74%",
+      "asset_change": "+3.00m",
+      "obligation_change": "+6.00m",
+      "asset_change_pct": "3.33%",
+      "obligation_change_pct": "6.00%"
+    },
+    "recovery_illustration": {
+      "current_annual": "2.50m",
+      "spread_13_over_4": "3.25m",
+      "extra_per_year": "0.75m",
+      "extra_over_4": "3.00m"
+    },
+    "mortality": {
+      "obligation_after": "108.12m",
+      "ratio_after": "86.02%",
+      "deficit_after": "15.12m"
+    }
+  }
+}

@@ -1,0 +1,548 @@
+{
+  "fixture_id": "CH18-1.0.0",
+  "created": "2026-12-12",
+  "description": "SYNTHETIC composite (group) dashboard inputs for Chapter 18: verified outputs of Chapters 13-17 for Plan A, the Mercia Legacy DB Plan, Aurelia's GBP and EUR plans and Northbridge's DC plan at 31 March 2026, with the dashboard's RAG policy, audience view contracts and freshness rows",
+  "evidence_label": "SYNTHETIC teaching fixture; governance references verified 12 December 2026 (scope register section 27)",
+  "synthetic_label": "SYNTHETIC: every amount, date, threshold, target and policy in this fixture is invented for teaching",
+  "consumes": [
+    "CH4-1.0.0",
+    "CH5-1.0.0",
+    "CH13-1.0.0",
+    "CH14-1.0.0",
+    "CH15-1.0.0",
+    "CH16-1.0.0",
+    "CH17-1.0.0"
+  ],
+  "dashboard": {
+    "as_at": "2026-03-31",
+    "publication": "2026-04-02",
+    "presentation_currency": "GBP",
+    "reviewer": "Group Pensions Steering Committee",
+    "offset_right": {
+      "MERCIA": false,
+      "AURELIA": false
+    },
+    "offset_note": "separate trusts: no legally enforceable right to use one plan's surplus to settle another plan's obligations (IAS 19 para 131); and trust assets cannot be moved between schemes"
+  },
+  "fx": {
+    "pair": "EUR per GBP",
+    "rates": {
+      "2025-03-31": "1.1950",
+      "2025-06-30": "1.1800",
+      "2025-09-30": "1.1700",
+      "2025-12-31": "1.1600",
+      "2026-03-31": "1.1500"
+    },
+    "average_rate": "1.1710"
+  },
+  "rag_policy": {
+    "score": {
+      "GREEN": 3,
+      "AMBER": 2,
+      "RED": 1
+    },
+    "FUNDING_TP": {
+      "green_min_pct": "100",
+      "amber_min_pct": "90"
+    },
+    "ACCOUNTING_IAS19": {
+      "amber_max_deficit_share": "0.05"
+    },
+    "HEDGE": {
+      "green_band_pp": "5",
+      "amber_band_pp": "10"
+    },
+    "COLLATERAL_HEADROOM": {
+      "green_min_bp": "350",
+      "amber_min_bp": "250"
+    },
+    "LIQUIDITY": {
+      "green_min": "1.25",
+      "amber_min": "1.00"
+    },
+    "FRESHNESS": {
+      "FRESH": "GREEN",
+      "AGING": "AMBER",
+      "STALE": "AMBER",
+      "EXPIRED": "RED",
+      "UNAVAILABLE": "RED"
+    },
+    "COVENANT": {
+      "ON_TRACK": "GREEN",
+      "WATCH": "AMBER",
+      "SCHEDULE_REVISION_REQUIRED": "RED"
+    },
+    "label": "SYNTHETIC steering-committee policy; every dimension is rated separately and no overall light is computed"
+  },
+  "i1": {
+    "label": "Required Investigation I1 (Chapter 4 preview)",
+    "plans": [
+      {
+        "plan": "X",
+        "assets": "90",
+        "liability": "100"
+      },
+      {
+        "plan": "Y",
+        "assets": "5",
+        "liability": "10"
+      }
+    ]
+  },
+  "plans": {
+    "PLAN_A": {
+      "name": "Mercia Staff Plan A",
+      "group": "MERCIA",
+      "sponsor": "Mercia Clearing Bank plc",
+      "plan_type": "DB",
+      "currency": "GBP",
+      "measured": "2026-03-31",
+      "leveraged_ldi": true,
+      "bases": {
+        "IAS_19": {
+          "assets": "4650000.00",
+          "liability": "4309847.59"
+        },
+        "TECHNICAL_PROVISIONS": {
+          "assets": "4650000.00",
+          "liability": "4784238.86"
+        }
+      },
+      "asset_classes": {
+        "EQUITIES": "1200000.00",
+        "GILTS": "1020000.00",
+        "LDI": "820000.00",
+        "CREDIT": "945600.00",
+        "PRIVATE": "542000.00",
+        "CASH_ACCRUED": "140050.00",
+        "PENDING": "-20000.00",
+        "OTHER_NET": "2350.00"
+      },
+      "liquidity_view": {
+        "T1_same_day_cash": "127000.00",
+        "T2_gilts": "1020000.00",
+        "T3_credit": "945600.00",
+        "T3_equities": "1200000.00",
+        "T4_private_markets_gated": "542000.00",
+        "LDI_fund_encumbered": "820000.00",
+        "other_non_cash": "-4600.00",
+        "note": "market values at 31 March 2026 by liquidity tier; other_non_cash = cash, accrued and other Chapter 11 lines (122,400.00) less same-day cash"
+      },
+      "hedge": {
+        "basis": "TECHNICAL_PROVISIONS",
+        "hedged_pv01": "6823.6184",
+        "liability_pv01": "9307.9269",
+        "target_pct": "80",
+        "funded_basis_pct": "75.4261",
+        "ias19_hedged_pv01": "6823.6184",
+        "ias19_liability_pv01": "7921.5624"
+      },
+      "ldi": {
+        "headroom_bp": "381.90",
+        "minimum_bp": "350",
+        "target_bp": "450"
+      },
+      "liquidity_stress": {
+        "same_day_cash": "127000.00",
+        "call_100bp": "171627.41",
+        "call_250bp": "277176.46",
+        "usable_5d_250bp": "2614070.14",
+        "cut_off": "14:00",
+        "label": "policy stresses from Chapters 14 and 17 on the 31 March 2026 positions: +100 bp overnight (same day, 14:00 cut-off) and +250 bp (same day and five business days)"
+      },
+      "ias19_movement": {
+        "opening": "-470704.62",
+        "pl_charge": "108879.96",
+        "oci": "473736.99",
+        "contributions": "446000.00",
+        "closing": "340152.41"
+      },
+      "freshness": [
+        {
+          "id": "F-EQ",
+          "label": "Listed equities (Level 1)",
+          "side": "ASSETS",
+          "measured": "2026-03-31",
+          "status": "FRESH",
+          "material": true,
+          "vintage": false,
+          "panel": "LIABILITY"
+        },
+        {
+          "id": "F-GILT",
+          "label": "Gilts (Level 1)",
+          "side": "ASSETS",
+          "measured": "2026-03-31",
+          "status": "FRESH",
+          "material": true,
+          "vintage": false,
+          "panel": "LIABILITY"
+        },
+        {
+          "id": "F-LDI",
+          "label": "LDI pooled fund (Level 2, daily NAV)",
+          "side": "ASSETS",
+          "measured": "2026-03-31",
+          "status": "FRESH",
+          "material": true,
+          "vintage": false,
+          "panel": "LIABILITY"
+        },
+        {
+          "id": "F-CRED",
+          "label": "Investment-grade credit (Level 2, evaluated prices)",
+          "side": "ASSETS",
+          "measured": "2026-03-31",
+          "status": "FRESH",
+          "material": true,
+          "vintage": false,
+          "panel": "LIABILITY"
+        },
+        {
+          "id": "F-PM",
+          "label": "Private markets fund I (Level 3, 31 Dec NAV rolled forward for cash flows)",
+          "side": "ASSETS",
+          "measured": "2025-12-31",
+          "status": "STALE",
+          "material": true,
+          "vintage": false,
+          "panel": "LIABILITY"
+        },
+        {
+          "id": "F-CASH",
+          "label": "Cash, accruals, pending settlements and net current assets",
+          "side": "ASSETS",
+          "measured": "2026-03-31",
+          "status": "FRESH",
+          "material": false,
+          "vintage": false,
+          "panel": "LIABILITY"
+        },
+        {
+          "id": "L-CURVE",
+          "label": "Nominal gilt and RPI curves (31 March 2026 close)",
+          "side": "OBLIGATION",
+          "measured": "2026-03-31",
+          "status": "FRESH",
+          "material": true,
+          "vintage": false,
+          "panel": "LIABILITY"
+        },
+        {
+          "id": "L-ANCHOR",
+          "label": "Technical provisions at 31 March 2025 (actuarial figure; roll-forward anchor)",
+          "side": "OBLIGATION",
+          "measured": "2025-03-31",
+          "status": "AGING",
+          "material": true,
+          "vintage": false,
+          "panel": "LIABILITY"
+        },
+        {
+          "id": "L-CENSUS",
+          "label": "Membership data extract used by the anchor",
+          "side": "OBLIGATION",
+          "measured": "2025-03-31",
+          "status": "AGING",
+          "material": true,
+          "vintage": false,
+          "panel": "LIABILITY"
+        },
+        {
+          "id": "L-MORT",
+          "label": "Demographic (mortality) basis last set",
+          "side": "OBLIGATION",
+          "measured": "2023-03-31",
+          "status": "STALE",
+          "material": false,
+          "vintage": true,
+          "panel": "LIABILITY"
+        },
+        {
+          "id": "L-PROXY",
+          "label": "Technical provisions roll-forward estimate",
+          "side": "OBLIGATION",
+          "measured": "2026-03-31",
+          "status": "FRESH",
+          "material": true,
+          "vintage": false,
+          "panel": "LIABILITY"
+        }
+      ]
+    },
+    "MLDB": {
+      "name": "Mercia Legacy DB Plan",
+      "group": "MERCIA",
+      "sponsor": "Mercia Clearing Bank plc",
+      "plan_type": "DB",
+      "currency": "GBP",
+      "measured": "2026-03-31",
+      "leveraged_ldi": false,
+      "bases": {
+        "IAS_19": {
+          "assets": "820000.00",
+          "liability": "846647.12"
+        },
+        "TECHNICAL_PROVISIONS": {
+          "assets": "820000.00",
+          "liability": "911833.76"
+        }
+      },
+      "hedge": {
+        "basis": "TECHNICAL_PROVISIONS",
+        "hedged_pv01": "1080.7701",
+        "liability_pv01": "1201.8006",
+        "target_pct": "100",
+        "claimed_pct": "100",
+        "claim_note": "the adviser's '100% hedged' is measured on the funded (assets) basis (Chapter 14)"
+      },
+      "covenant": {
+        "status": "SCHEDULE_REVISION_REQUIRED",
+        "deadline": "2026-09-30",
+        "label": "Chapter 17 covenant-affordability tracker under the capital-stress budget",
+        "detail": {
+          "plan_a_pv": "135165.0093",
+          "plan_a_deficit": "134238.8600",
+          "plan_a_cover": "1.0069",
+          "plan_a_status": "PENDING",
+          "mldb_pv": "86870.3952",
+          "mldb_deficit": "91833.7600",
+          "fy_regular": "96000.0000",
+          "fy_plan_a_rp": "48500.0000",
+          "fy_mldb_rp": "0.0000",
+          "required": "144500.0000",
+          "budget": "150000.0000",
+          "ratio": "0.9633",
+          "unrevised_required": "176500.0000",
+          "unrevised_ratio": "1.1767",
+          "status": "SCHEDULE_REVISION_REQUIRED",
+          "stress": "True"
+        }
+      },
+      "freshness": [
+        {
+          "id": "M-ASSETS",
+          "label": "MLDB gilt holdings (custodian)",
+          "side": "ASSET",
+          "measured": "2026-03-31",
+          "status": "FRESH",
+          "material": true,
+          "panel": "ASSETS"
+        },
+        {
+          "id": "M-TP",
+          "label": "MLDB technical provisions (31 March 2026 valuation, draft)",
+          "side": "LIABILITY",
+          "measured": "2026-03-31",
+          "status": "FRESH",
+          "material": true,
+          "panel": "LIABILITY"
+        },
+        {
+          "id": "M-COV",
+          "label": "Mercia Treasury contribution budget (capital plan)",
+          "side": "COVENANT",
+          "measured": "2026-02-28",
+          "status": "AGING",
+          "material": true,
+          "panel": "COVENANT"
+        }
+      ]
+    },
+    "AUK": {
+      "name": "Aurelia UK Pension Plan",
+      "group": "AURELIA",
+      "sponsor": "Aurelia UK Bank Ltd",
+      "plan_type": "DB",
+      "currency": "GBP",
+      "measured": "2026-03-31",
+      "leveraged_ldi": false,
+      "bases": {
+        "IAS_19": {
+          "assets": "39200000.00",
+          "liability": "41350000.00"
+        }
+      },
+      "hedge": {
+        "basis": "IAS_19",
+        "currency": "GBP",
+        "hedged_pv01": "57600.0000",
+        "liability_pv01": "72350.0000",
+        "target_pct": "80"
+      },
+      "freshness": [
+        {
+          "id": "AUK-ASSETS",
+          "label": "AUK custodian valuation",
+          "side": "ASSET",
+          "measured": "2026-03-31",
+          "status": "FRESH",
+          "material": true,
+          "panel": "ASSETS"
+        },
+        {
+          "id": "AUK-DBO",
+          "label": "AUK IAS 19 obligation (roll-forward, actuary)",
+          "side": "LIABILITY",
+          "measured": "2026-03-31",
+          "status": "FRESH",
+          "material": true,
+          "panel": "LIABILITY"
+        }
+      ]
+    },
+    "ACE": {
+      "name": "Aurelia Continental Pension Plan",
+      "group": "AURELIA",
+      "sponsor": "Aurelia Continental SA",
+      "plan_type": "DB",
+      "currency": "EUR",
+      "measured": "2026-03-31",
+      "leveraged_ldi": false,
+      "bases": {
+        "IAS_19": {
+          "assets": "72295600.00",
+          "liability": "68900000.00"
+        }
+      },
+      "local_31_dec_2025": {
+        "measured": "2025-12-31",
+        "assets": "71840000.00",
+        "liability": "68150000.00"
+      },
+      "hedge": {
+        "basis": "IAS_19",
+        "currency": "EUR",
+        "hedged_pv01": "62000.0000",
+        "liability_pv01": "96400.0000",
+        "target_pct": "70"
+      },
+      "opening": {
+        "assets": "70771213.00",
+        "liability": "67088171.89"
+      },
+      "returns_eur": {
+        "interest_income": "2530535.19",
+        "excess_return": "-406148.19"
+      },
+      "freshness": [
+        {
+          "id": "ACE-ASSETS",
+          "label": "ACE custodian valuation",
+          "side": "ASSET",
+          "measured": "2026-03-31",
+          "status": "FRESH",
+          "material": true,
+          "panel": "ASSETS"
+        },
+        {
+          "id": "ACE-DBO",
+          "label": "ACE IAS 19 obligation (rolled from 31 December 2025)",
+          "side": "LIABILITY",
+          "measured": "2026-03-31",
+          "status": "FRESH",
+          "material": true,
+          "panel": "LIABILITY"
+        },
+        {
+          "id": "FX-EURGBP",
+          "label": "EUR per GBP closing rate",
+          "side": "FX",
+          "measured": "2026-03-31",
+          "status": "FRESH",
+          "material": true,
+          "panel": "FX"
+        }
+      ]
+    },
+    "NB_DC": {
+      "name": "Northbridge DC Plan",
+      "group": "NORTHBRIDGE",
+      "sponsor": "Northbridge Retail Bank plc",
+      "plan_type": "DC",
+      "currency": "GBP",
+      "measured": "2026-03-31",
+      "contributions_fy": {
+        "due": "1284000.00",
+        "paid": "1278500.00",
+        "opening_accrual": "101500.00"
+      },
+      "remittances": [
+        {
+          "month": "2026-01",
+          "amount": "107000.00",
+          "deadline": "2026-02-22",
+          "paid": "2026-02-13"
+        },
+        {
+          "month": "2026-02",
+          "amount": "107000.00",
+          "deadline": "2026-03-22",
+          "paid": "2026-03-13"
+        },
+        {
+          "month": "2026-03",
+          "amount": "107000.00",
+          "deadline": "2026-04-22",
+          "paid": null
+        }
+      ],
+      "unit_prices": [
+        {
+          "fund": "DEFAULT_LIFESTYLE",
+          "label": "Default lifestyle fund (daily dealing)",
+          "priced": "2026-03-31",
+          "default": true,
+          "members_share": "0.86"
+        },
+        {
+          "fund": "GLOBAL_EQUITY",
+          "label": "Global equity index fund (daily dealing)",
+          "priced": "2026-03-31",
+          "default": false,
+          "members_share": "0.11"
+        },
+        {
+          "fund": "UK_PROPERTY",
+          "label": "UK property fund (daily dealing; valuation deferred)",
+          "priced": "2026-03-25",
+          "default": false,
+          "members_share": "0.03"
+        }
+      ],
+      "member_funds": "18600000.00",
+      "unit_price_policy": {
+        "fresh_max_bd": 0,
+        "aging_max_bd": 1,
+        "label": "SYNTHETIC: daily-dealt fund prices older than one business day are STALE"
+      },
+      "default_oversight": {
+        "last_review": "2025-09-30",
+        "policy_months": 12,
+        "charge_pct": "0.42",
+        "label": "SYNTHETIC committee policy: default arrangement reviewed at least every 12 months; charge shown for oversight only"
+      }
+    }
+  },
+  "aurelia_group_movement": {
+    "opening_net_gbp": "-285430.07",
+    "contributions_gbp": "3224137.93",
+    "ctr_gbp": "119356.00",
+    "closing_net_gbp": "802695.65",
+    "ace_opening_gbp": "3082042.76",
+    "ace_closing_gbp": "2952695.65"
+  },
+  "groups": {
+    "MERCIA": [
+      "PLAN_A",
+      "MLDB"
+    ],
+    "AURELIA": [
+      "AUK",
+      "ACE"
+    ],
+    "NORTHBRIDGE": [
+      "NB_DC"
+    ]
+  }
+}

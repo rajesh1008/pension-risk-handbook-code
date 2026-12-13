@@ -1,0 +1,345 @@
+[
+ {
+  "id": "PA.UK.TP",
+  "plan": "Plan A",
+  "design": "PLAN_A_DESIGN",
+  "jurisdiction": "UK",
+  "regime": "UK_PA2004_TP",
+  "purpose": "FUNDING",
+  "actors": [
+   "UK_TRUSTEES",
+   "UK_EMPLOYER",
+   "UK_SCHEME_ACTUARY"
+  ],
+  "instant": "2026-03-31/close",
+  "currency": "GBP",
+  "plan_type": "DB",
+  "asset_measure": "FAIR_VALUE",
+  "benefit_scope": "FULL",
+  "protection": "PPF",
+  "spec": {
+   "cf": "PRUDENT",
+   "scale": "1",
+   "scope": "1",
+   "disc": {
+    "type": "CH10",
+    "basis": "TECHNICAL_PROVISIONS"
+   },
+   "assets": "UK_FV"
+  },
+  "label": "Technical provisions funding level (trustees' funding decision)"
+ },
+ {
+  "id": "PA.UK.IAS19",
+  "plan": "Plan A",
+  "design": "PLAN_A_DESIGN",
+  "jurisdiction": "UK",
+  "regime": "IFRS_IAS19",
+  "purpose": "ACCOUNTING",
+  "actors": [
+   "UK_SPONSOR_DIRECTORS"
+  ],
+  "instant": "2026-03-31/close",
+  "currency": "GBP",
+  "plan_type": "DB",
+  "asset_measure": "FAIR_VALUE",
+  "benefit_scope": "FULL",
+  "protection": "PPF",
+  "spec": {
+   "cf": "BE",
+   "scale": "1",
+   "scope": "1",
+   "disc": {
+    "type": "CH10",
+    "basis": "ACCOUNTING_IAS19"
+   },
+   "assets": "UK_FV"
+  },
+  "label": "IAS 19 funded status (sponsor view)"
+ },
+ {
+  "id": "PA.UK.LOWDEP",
+  "plan": "Plan A",
+  "design": "PLAN_A_DESIGN",
+  "jurisdiction": "UK",
+  "regime": "UK_TPR_LDFB",
+  "purpose": "FUNDING_LONG_TERM",
+  "actors": [
+   "UK_TRUSTEES",
+   "UK_SCHEME_ACTUARY"
+  ],
+  "instant": "2026-03-31/close",
+  "currency": "GBP",
+  "plan_type": "DB",
+  "asset_measure": "FAIR_VALUE",
+  "benefit_scope": "FULL",
+  "protection": "PPF",
+  "ch10_basis": "LOW_DEPENDENCY",
+  "label": "Low dependency funding basis"
+ },
+ {
+  "id": "PA.UK.S179",
+  "plan": "Plan A",
+  "design": "PLAN_A_DESIGN",
+  "jurisdiction": "UK",
+  "regime": "UK_PPF_S179",
+  "purpose": "PROTECTION_LEVY",
+  "actors": [
+   "UK_SCHEME_ACTUARY",
+   "UK_PPF"
+  ],
+  "instant": "2026-03-31/close",
+  "currency": "GBP",
+  "plan_type": "DB",
+  "asset_measure": "FAIR_VALUE",
+  "benefit_scope": "PPF_COMPENSATION",
+  "protection": "PPF",
+  "ch10_basis": "PPF_S179_SYN",
+  "label": "Section 179-style measure (synthetic)"
+ },
+ {
+  "id": "PA.UK.BUYOUT",
+  "plan": "Plan A",
+  "design": "PLAN_A_DESIGN",
+  "jurisdiction": "UK",
+  "regime": "UK_INSURER_PRICING",
+  "purpose": "SETTLEMENT",
+  "actors": [
+   "UK_TRUSTEES"
+  ],
+  "instant": "2026-03-31/close",
+  "currency": "GBP",
+  "plan_type": "DB",
+  "asset_measure": "FAIR_VALUE",
+  "benefit_scope": "FULL",
+  "protection": "PPF",
+  "ch10_basis": "BUYOUT_SYN",
+  "label": "Buy-out estimate (synthetic insurer pricing)"
+ },
+ {
+  "id": "TW.US.FT",
+  "plan": "US twin",
+  "design": "PLAN_A_DESIGN",
+  "jurisdiction": "US",
+  "regime": "US_IRC430",
+  "purpose": "FUNDING",
+  "actors": [
+   "US_PLAN_SPONSOR",
+   "US_ENROLLED_ACTUARY"
+  ],
+  "instant": "2026-04-01/open",
+  "currency": "USD",
+  "plan_type": "DB",
+  "asset_measure": "ACTUARIAL_VALUE_LESS_BALANCES",
+  "benefit_scope": "FULL",
+  "protection": "PBGC",
+  "spec": {
+   "cf": "BE",
+   "scale": "DESIGN",
+   "scope": "1",
+   "disc": {
+    "type": "BANDS",
+    "rates": "IRC430_STABILISED"
+   },
+   "assets": "US_AVA_LESS_BALANCES"
+  },
+  "label": "Funding target attainment percentage (IRC s430(d)(2))"
+ },
+ {
+  "id": "TW.US.AFTAP",
+  "plan": "US twin",
+  "design": "PLAN_A_DESIGN",
+  "jurisdiction": "US",
+  "regime": "US_IRC436",
+  "purpose": "BENEFIT_RESTRICTION",
+  "actors": [
+   "US_ENROLLED_ACTUARY",
+   "US_PLAN_ADMINISTRATOR"
+  ],
+  "instant": "2026-04-01/open",
+  "currency": "USD",
+  "plan_type": "DB",
+  "asset_measure": "ACTUARIAL_VALUE_AFTAP",
+  "benefit_scope": "FULL",
+  "protection": "PBGC",
+  "spec": {
+   "cf": "BE",
+   "scale": "DESIGN",
+   "scope": "1",
+   "disc": {
+    "type": "BANDS",
+    "rates": "IRC430_STABILISED"
+   },
+   "assets": "US_AFTAP"
+  },
+  "label": "Adjusted funding target attainment percentage (IRC s436(j))"
+ },
+ {
+  "id": "TW.US.UVB",
+  "plan": "US twin",
+  "design": "PLAN_A_DESIGN",
+  "jurisdiction": "US",
+  "regime": "US_PBGC_VRP",
+  "purpose": "PROTECTION_PREMIUM",
+  "actors": [
+   "US_PLAN_ADMINISTRATOR",
+   "US_PBGC"
+  ],
+  "instant": "2026-04-01/open",
+  "currency": "USD",
+  "plan_type": "DB",
+  "asset_measure": "FAIR_VALUE",
+  "benefit_scope": "VESTED",
+  "protection": "PBGC",
+  "spec": {
+   "cf": "BE",
+   "scale": "DESIGN",
+   "scope": "VESTED",
+   "disc": {
+    "type": "BANDS",
+    "rates": "PBGC_MONTHLY"
+   },
+   "assets": "US_FMV"
+  },
+  "label": "Vested-benefit funded ratio for the PBGC variable-rate premium (ERISA s4006)"
+ },
+ {
+  "id": "TW.US.ASC715",
+  "plan": "US twin",
+  "design": "PLAN_A_DESIGN",
+  "jurisdiction": "US",
+  "regime": "US_GAAP_ASC715",
+  "purpose": "ACCOUNTING",
+  "actors": [
+   "US_SPONSOR_MANAGEMENT"
+  ],
+  "instant": "2026-04-01/open",
+  "currency": "USD",
+  "plan_type": "DB",
+  "asset_measure": "FAIR_VALUE",
+  "benefit_scope": "FULL",
+  "protection": "PBGC",
+  "spec": {
+   "cf": "BE",
+   "scale": "DESIGN",
+   "scope": "1",
+   "disc": {
+    "type": "BANDS",
+    "rates": "USD_AA"
+   },
+   "assets": "US_FMV"
+  },
+  "label": "ASC 715 funded status (PBO)"
+ },
+ {
+  "id": "TW.US.LDROM",
+  "plan": "US twin",
+  "design": "PLAN_A_DESIGN",
+  "jurisdiction": "US",
+  "regime": "US_ASOP4_LDROM",
+  "purpose": "RISK_DISCLOSURE",
+  "actors": [
+   "US_ENROLLED_ACTUARY"
+  ],
+  "instant": "2026-04-01/open",
+  "currency": "USD",
+  "plan_type": "DB",
+  "asset_measure": "FAIR_VALUE",
+  "benefit_scope": "FULL",
+  "protection": "PBGC",
+  "spec": {
+   "cf": "BE",
+   "scale": "DESIGN",
+   "scope": "1",
+   "disc": {
+    "type": "BANDS",
+    "rates": "LDROM"
+   },
+   "assets": "US_FMV"
+  },
+  "label": "Low-default-risk obligation measure (ASOP No. 4 s3.11)"
+ },
+ {
+  "id": "AU.AUK.IAS19",
+  "plan": "Aurelia AUK",
+  "design": "AUK_DESIGN",
+  "jurisdiction": "UK",
+  "regime": "IFRS_IAS19",
+  "purpose": "ACCOUNTING",
+  "actors": [
+   "UK_SPONSOR_DIRECTORS"
+  ],
+  "instant": "2026-03-31/close",
+  "currency": "GBP",
+  "plan_type": "DB",
+  "asset_measure": "FAIR_VALUE",
+  "benefit_scope": "FULL",
+  "protection": "PPF",
+  "pinned": {
+   "assets": "AUK.ias19_assets",
+   "liability": "AUK.ias19_dbo"
+  },
+  "label": "AUK IAS 19 funded status"
+ },
+ {
+  "id": "AU.ACE.IAS19",
+  "plan": "Aurelia ACE",
+  "design": "ACE_DESIGN",
+  "jurisdiction": "EU",
+  "regime": "IFRS_IAS19",
+  "purpose": "ACCOUNTING",
+  "actors": [
+   "UK_SPONSOR_DIRECTORS"
+  ],
+  "instant": "2025-12-31/close",
+  "currency": "EUR",
+  "plan_type": "DB",
+  "asset_measure": "FAIR_VALUE",
+  "benefit_scope": "FULL",
+  "protection": "NONE_MODELLED",
+  "pinned": {
+   "assets": "ACE.ias19_assets",
+   "liability": "ACE.ias19_dbo"
+  },
+  "label": "ACE IAS 19 funded status (local year end)"
+ },
+ {
+  "id": "AU.ACE.IORP",
+  "plan": "Aurelia ACE",
+  "design": "ACE_DESIGN",
+  "jurisdiction": "EU",
+  "regime": "EU_IORP2_TP",
+  "purpose": "FUNDING",
+  "actors": [
+   "EU_IORP_BOARD",
+   "EU_ACTUARIAL_FUNCTION"
+  ],
+  "instant": "2025-12-31/close",
+  "currency": "EUR",
+  "plan_type": "DB",
+  "asset_measure": "FAIR_VALUE",
+  "benefit_scope": "FULL",
+  "protection": "NONE_MODELLED",
+  "pinned": {
+   "assets": "ACE.iorp_assets",
+   "liability": "ACE.iorp_tp"
+  },
+  "label": "ACE home-state technical provisions cover (synthetic local rule)"
+ },
+ {
+  "id": "NB.DC",
+  "plan": "Northbridge DC",
+  "design": "NB_DC",
+  "jurisdiction": "UK",
+  "regime": "UK_DC",
+  "purpose": "MEMBER_ACCOUNTS",
+  "actors": [],
+  "instant": "2026-10-14/close",
+  "currency": "GBP",
+  "plan_type": "DC",
+  "asset_measure": "UNIT_PRICE",
+  "benefit_scope": "ACCOUNT",
+  "protection": "NONE",
+  "label": "Northbridge DC account values"
+ }
+]

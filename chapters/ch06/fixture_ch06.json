@@ -1,0 +1,1171 @@
+{
+ "fixture_id": "CH6-1.0.0",
+ "created": "2026-12-12",
+ "description": "Synthetic pseudonymised teaching census extract for Mercia Staff Plan A (MSPA), 31 March 2026, plus transfer-in ledger, HR payroll feed, headcount dispute and three institutional settings. No real personal data; no names, national identifiers, dates of birth or contact details. Birth year only.",
+ "evidence_label": "derived under stated assumptions",
+ "plan": {
+  "plan_id": "MSPA",
+  "name": "Mercia Staff Plan A",
+  "sponsor": "Mercia Clearing Bank plc",
+  "currency": "GBP",
+  "status": "closed_to_new",
+  "closed_to_new_entrants_from": "2012-04-01",
+  "accrual_denominator": 60
+ },
+ "valuation_date": "2026-03-31",
+ "known_at_cutoff": "2026-04-30",
+ "min_entry_age_years": 16,
+ "capitalisation_factors": {
+  "ACTIVE": 22,
+  "DEFERRED": 20,
+  "RETIRED": 14,
+  "note": "illustrative capitalisation factors per pound of annual pension: a stated teaching assumption, not a valuation basis (Chapters 8-9 replace them)"
+ },
+ "age_bands": [
+  [
+   "<40",
+   0,
+   39
+  ],
+  [
+   "40-49",
+   40,
+   49
+  ],
+  [
+   "50-59",
+   50,
+   59
+  ],
+  [
+   "60-69",
+   60,
+   69
+  ],
+  [
+   "70+",
+   70,
+   200
+  ]
+ ],
+ "small_cell_threshold": 5,
+ "pii_fields": [
+  "name",
+  "surname",
+  "forename",
+  "initials",
+  "full_name",
+  "ni_number",
+  "national_insurance_number",
+  "national_id",
+  "date_of_birth",
+  "dob",
+  "email",
+  "address",
+  "postcode",
+  "phone",
+  "telephone"
+ ],
+ "census_rows": [
+  {
+   "row_id": "C-001",
+   "member_token": "M-1001",
+   "status": "ACTIVE",
+   "birth_year": 1970,
+   "service_start": "1995-03-31",
+   "status_date": null,
+   "pensionable_salary": 60000,
+   "preserved_pension": null,
+   "pension_in_payment": null,
+   "effective_from": "1995-03-31",
+   "known_at": "2026-03-15",
+   "dependant_data": null
+  },
+  {
+   "row_id": "C-002",
+   "member_token": "M-1002",
+   "status": "ACTIVE",
+   "birth_year": 1975,
+   "service_start": "2000-03-31",
+   "status_date": null,
+   "pensionable_salary": 54000,
+   "preserved_pension": null,
+   "pension_in_payment": null,
+   "effective_from": "2000-03-31",
+   "known_at": "2026-03-15",
+   "dependant_data": null
+  },
+  {
+   "row_id": "C-003",
+   "member_token": "M-1003",
+   "status": "ACTIVE",
+   "birth_year": 1980,
+   "service_start": "2005-03-31",
+   "status_date": null,
+   "pensionable_salary": 48000,
+   "preserved_pension": null,
+   "pension_in_payment": null,
+   "effective_from": "2005-03-31",
+   "known_at": "2026-03-15",
+   "dependant_data": null
+  },
+  {
+   "row_id": "C-004",
+   "member_token": "M-1004",
+   "status": "ACTIVE",
+   "birth_year": 1982,
+   "service_start": "2008-03-31",
+   "status_date": null,
+   "pensionable_salary": 45000,
+   "preserved_pension": null,
+   "pension_in_payment": null,
+   "effective_from": "2008-03-31",
+   "known_at": "2026-03-15",
+   "dependant_data": null
+  },
+  {
+   "row_id": "C-005",
+   "member_token": "M-1005",
+   "status": "ACTIVE",
+   "birth_year": 1985,
+   "service_start": "2010-03-31",
+   "status_date": null,
+   "pensionable_salary": 42000,
+   "preserved_pension": null,
+   "pension_in_payment": null,
+   "effective_from": "2010-03-31",
+   "known_at": "2026-03-15",
+   "dependant_data": null
+  },
+  {
+   "row_id": "C-006",
+   "member_token": "M-1006",
+   "status": "ACTIVE",
+   "birth_year": 1978,
+   "service_start": "2002-03-31",
+   "status_date": null,
+   "pensionable_salary": 51000,
+   "preserved_pension": null,
+   "pension_in_payment": null,
+   "effective_from": "2002-03-31",
+   "known_at": "2026-03-15",
+   "dependant_data": null
+  },
+  {
+   "row_id": "C-007",
+   "member_token": "M-1007",
+   "status": "ACTIVE",
+   "birth_year": 1990,
+   "service_start": "2011-03-31",
+   "status_date": null,
+   "pensionable_salary": 36000,
+   "preserved_pension": null,
+   "pension_in_payment": null,
+   "effective_from": "2011-03-31",
+   "known_at": "2026-03-15",
+   "dependant_data": null
+  },
+  {
+   "row_id": "C-008",
+   "member_token": "M-1008",
+   "status": "ACTIVE",
+   "birth_year": 1972,
+   "service_start": "1998-03-31",
+   "status_date": null,
+   "pensionable_salary": 57000,
+   "preserved_pension": null,
+   "pension_in_payment": null,
+   "effective_from": "1998-03-31",
+   "known_at": "2026-03-15",
+   "dependant_data": null
+  },
+  {
+   "row_id": "C-009",
+   "member_token": "M-1009",
+   "status": "ACTIVE",
+   "birth_year": 1994,
+   "service_start": "2024-06-01",
+   "status_date": null,
+   "pensionable_salary": 30000,
+   "preserved_pension": null,
+   "pension_in_payment": null,
+   "effective_from": "2024-06-01",
+   "known_at": "2026-03-15",
+   "dependant_data": null
+  },
+  {
+   "row_id": "C-010",
+   "member_token": "M-1010",
+   "status": "ACTIVE",
+   "birth_year": 1983,
+   "service_start": "2007-03-31",
+   "status_date": null,
+   "pensionable_salary": 48000,
+   "preserved_pension": null,
+   "pension_in_payment": null,
+   "effective_from": "2007-03-31",
+   "known_at": "2026-03-15",
+   "dependant_data": null
+  },
+  {
+   "row_id": "C-011",
+   "member_token": "M-1011",
+   "status": "ACTIVE",
+   "birth_year": 1979,
+   "service_start": "2003-03-31",
+   "status_date": null,
+   "pensionable_salary": 50000,
+   "preserved_pension": null,
+   "pension_in_payment": 12000,
+   "effective_from": "2003-03-31",
+   "known_at": "2026-03-15",
+   "dependant_data": null
+  },
+  {
+   "row_id": "C-012",
+   "member_token": "M-1012",
+   "status": "ACTIVE",
+   "birth_year": 1986,
+   "service_start": "2009-03-31",
+   "status_date": null,
+   "pensionable_salary": null,
+   "preserved_pension": null,
+   "pension_in_payment": null,
+   "effective_from": "2009-03-31",
+   "known_at": "2026-03-15",
+   "dependant_data": null
+  },
+  {
+   "row_id": "C-013",
+   "member_token": "M-1013",
+   "status": "ACTIVE",
+   "birth_year": 1999,
+   "service_start": "2005-03-31",
+   "status_date": null,
+   "pensionable_salary": 33000,
+   "preserved_pension": null,
+   "pension_in_payment": null,
+   "effective_from": "2005-03-31",
+   "known_at": "2026-03-15",
+   "dependant_data": null
+  },
+  {
+   "row_id": "C-014",
+   "member_token": "M-1014",
+   "status": "DEFERRED",
+   "birth_year": 1965,
+   "service_start": "1990-01-15",
+   "status_date": "2010-06-30",
+   "pensionable_salary": null,
+   "preserved_pension": 9600,
+   "pension_in_payment": null,
+   "effective_from": "2010-06-30",
+   "known_at": "2026-03-15",
+   "dependant_data": "KNOWN"
+  },
+  {
+   "row_id": "C-015",
+   "member_token": "M-1015",
+   "status": "DEFERRED",
+   "birth_year": 1968,
+   "service_start": "1992-05-01",
+   "status_date": "2015-09-30",
+   "pensionable_salary": null,
+   "preserved_pension": 12300,
+   "pension_in_payment": null,
+   "effective_from": "2015-09-30",
+   "known_at": "2026-03-15",
+   "dependant_data": "MISSING"
+  },
+  {
+   "row_id": "C-016",
+   "member_token": "M-1016",
+   "status": "DEFERRED",
+   "birth_year": 1970,
+   "service_start": "1996-07-01",
+   "status_date": "2018-12-31",
+   "pensionable_salary": null,
+   "preserved_pension": 8400,
+   "pension_in_payment": null,
+   "effective_from": "2018-12-31",
+   "known_at": "2026-03-15",
+   "dependant_data": "KNOWN"
+  },
+  {
+   "row_id": "C-017",
+   "member_token": "M-1017",
+   "status": "DEFERRED",
+   "birth_year": 1974,
+   "service_start": "1999-02-01",
+   "status_date": "2020-03-31",
+   "pensionable_salary": null,
+   "preserved_pension": 7500,
+   "pension_in_payment": null,
+   "effective_from": "2020-03-31",
+   "known_at": "2026-03-15",
+   "dependant_data": "KNOWN"
+  },
+  {
+   "row_id": "C-018",
+   "member_token": "M-1018",
+   "status": "DEFERRED",
+   "birth_year": 1976,
+   "service_start": "2001-09-01",
+   "status_date": "2021-08-31",
+   "pensionable_salary": null,
+   "preserved_pension": 6900,
+   "pension_in_payment": null,
+   "effective_from": "2021-08-31",
+   "known_at": "2026-03-15",
+   "dependant_data": "KNOWN"
+  },
+  {
+   "row_id": "C-019",
+   "member_token": "M-1019",
+   "status": "DEFERRED",
+   "birth_year": 1981,
+   "service_start": "2003-04-01",
+   "status_date": "2022-04-30",
+   "pensionable_salary": null,
+   "preserved_pension": 5400,
+   "pension_in_payment": null,
+   "effective_from": "2022-04-30",
+   "known_at": "2026-03-15",
+   "dependant_data": "MISSING"
+  },
+  {
+   "row_id": "C-020",
+   "member_token": "M-1020",
+   "status": "DEFERRED",
+   "birth_year": 1966,
+   "service_start": "1994-03-01",
+   "status_date": "1993-11-30",
+   "pensionable_salary": null,
+   "preserved_pension": 10000,
+   "pension_in_payment": null,
+   "effective_from": "1993-11-30",
+   "known_at": "2026-03-15",
+   "dependant_data": "KNOWN"
+  },
+  {
+   "row_id": "C-021",
+   "member_token": "M-1021",
+   "status": "DEFERRED",
+   "birth_year": 1969,
+   "service_start": "1993-06-01",
+   "status_date": "2016-05-31",
+   "pensionable_salary": null,
+   "preserved_pension": -4200,
+   "pension_in_payment": null,
+   "effective_from": "2016-05-31",
+   "known_at": "2026-03-15",
+   "dependant_data": "KNOWN"
+  },
+  {
+   "row_id": "C-022",
+   "member_token": "M-1022",
+   "status": "DEFERRED",
+   "birth_year": 1977,
+   "service_start": "2007-09-01",
+   "status_date": "2028-05-31",
+   "pensionable_salary": null,
+   "preserved_pension": 6000,
+   "pension_in_payment": null,
+   "effective_from": "2007-09-01",
+   "known_at": "2026-03-15",
+   "dependant_data": "KNOWN"
+  },
+  {
+   "row_id": "C-023",
+   "member_token": "M-1023",
+   "status": "DEFERRED",
+   "birth_year": 1978,
+   "service_start": "2019-07-15",
+   "status_date": "2019-07-15",
+   "pensionable_salary": null,
+   "preserved_pension": 0,
+   "pension_in_payment": null,
+   "effective_from": "2019-07-15",
+   "known_at": "2026-03-15",
+   "dependant_data": "MISSING"
+  },
+  {
+   "row_id": "C-024",
+   "member_token": "M-1024",
+   "status": "RETIRED",
+   "birth_year": 1950,
+   "service_start": "1975-04-01",
+   "status_date": "2010-04-01",
+   "pensionable_salary": null,
+   "preserved_pension": null,
+   "pension_in_payment": 14400,
+   "effective_from": "2010-04-01",
+   "known_at": "2026-03-15",
+   "dependant_data": "KNOWN"
+  },
+  {
+   "row_id": "C-025",
+   "member_token": "M-1025",
+   "status": "RETIRED",
+   "birth_year": 1952,
+   "service_start": "1978-01-01",
+   "status_date": "2012-06-30",
+   "pensionable_salary": null,
+   "preserved_pension": null,
+   "pension_in_payment": 11700,
+   "effective_from": "2012-06-30",
+   "known_at": "2026-03-15",
+   "dependant_data": "KNOWN"
+  },
+  {
+   "row_id": "C-026",
+   "member_token": "M-1026",
+   "status": "RETIRED",
+   "birth_year": 1955,
+   "service_start": "1980-09-01",
+   "status_date": "2015-09-30",
+   "pensionable_salary": null,
+   "preserved_pension": null,
+   "pension_in_payment": 16200,
+   "effective_from": "2015-09-30",
+   "known_at": "2026-03-15",
+   "dependant_data": "MISSING"
+  },
+  {
+   "row_id": "C-027",
+   "member_token": "M-1027",
+   "status": "RETIRED",
+   "birth_year": 1957,
+   "service_start": "1983-03-01",
+   "status_date": "2017-03-31",
+   "pensionable_salary": null,
+   "preserved_pension": null,
+   "pension_in_payment": 9900,
+   "effective_from": "2017-03-31",
+   "known_at": "2026-03-15",
+   "dependant_data": "KNOWN"
+  },
+  {
+   "row_id": "C-028",
+   "member_token": "M-1028",
+   "status": "RETIRED",
+   "birth_year": 1959,
+   "service_start": "1985-06-01",
+   "status_date": "2019-06-30",
+   "pensionable_salary": null,
+   "preserved_pension": null,
+   "pension_in_payment": 13500,
+   "effective_from": "2019-06-30",
+   "known_at": "2026-03-15",
+   "dependant_data": "KNOWN"
+  },
+  {
+   "row_id": "C-029",
+   "member_token": "M-1029",
+   "status": "RETIRED",
+   "birth_year": 1960,
+   "service_start": "1986-10-01",
+   "status_date": "2020-10-31",
+   "pensionable_salary": null,
+   "preserved_pension": null,
+   "pension_in_payment": 18000,
+   "effective_from": "2020-10-31",
+   "known_at": "2026-03-15",
+   "dependant_data": "MISSING"
+  },
+  {
+   "row_id": "C-030",
+   "member_token": "M-1030",
+   "status": "RETIRED",
+   "birth_year": 1961,
+   "service_start": "1988-01-04",
+   "status_date": "2021-12-31",
+   "pensionable_salary": null,
+   "preserved_pension": null,
+   "pension_in_payment": 12600,
+   "effective_from": "2021-12-31",
+   "known_at": "2026-03-15",
+   "dependant_data": "KNOWN"
+  },
+  {
+   "row_id": "C-031",
+   "member_token": "M-1031",
+   "status": "RETIRED",
+   "birth_year": 1958,
+   "service_start": "1984-02-01",
+   "status_date": "1982-05-31",
+   "pensionable_salary": null,
+   "preserved_pension": null,
+   "pension_in_payment": 10800,
+   "effective_from": "1982-05-31",
+   "known_at": "2026-03-15",
+   "dependant_data": "KNOWN"
+  },
+  {
+   "row_id": "C-032",
+   "member_token": "M-1032",
+   "status": "RETIRED",
+   "birth_year": 1956,
+   "service_start": "1981-04-01",
+   "status_date": "2016-04-30",
+   "pensionable_salary": null,
+   "preserved_pension": null,
+   "pension_in_payment": null,
+   "effective_from": "2016-04-30",
+   "known_at": "2026-03-15",
+   "dependant_data": "KNOWN"
+  },
+  {
+   "row_id": "C-033",
+   "member_token": "M-1033",
+   "status": "ACTIVE",
+   "birth_year": 1961,
+   "service_start": "1987-03-31",
+   "status_date": null,
+   "pensionable_salary": 24000,
+   "preserved_pension": null,
+   "pension_in_payment": null,
+   "effective_from": "1987-03-31",
+   "known_at": "2025-04-10",
+   "dependant_data": null
+  },
+  {
+   "row_id": "C-034",
+   "member_token": "M-1033",
+   "status": "RETIRED",
+   "birth_year": 1961,
+   "service_start": "1987-03-31",
+   "status_date": "2026-03-01",
+   "pensionable_salary": null,
+   "preserved_pension": null,
+   "pension_in_payment": 15000,
+   "effective_from": "2026-03-01",
+   "known_at": "2026-03-20",
+   "dependant_data": "KNOWN"
+  },
+  {
+   "row_id": "C-035",
+   "member_token": "M-1002",
+   "status": "DEFERRED",
+   "birth_year": 1975,
+   "service_start": "2000-03-31",
+   "status_date": "2026-06-30",
+   "pensionable_salary": null,
+   "preserved_pension": 23400,
+   "pension_in_payment": null,
+   "effective_from": "2026-06-30",
+   "known_at": "2026-04-10",
+   "dependant_data": "KNOWN"
+  },
+  {
+   "row_id": "C-036",
+   "member_token": "M-1008",
+   "status": "DEFERRED",
+   "birth_year": 1972,
+   "service_start": "1998-03-31",
+   "status_date": "2026-02-28",
+   "pensionable_salary": null,
+   "preserved_pension": 25650,
+   "pension_in_payment": null,
+   "effective_from": "2026-02-28",
+   "known_at": "2026-05-15",
+   "dependant_data": "KNOWN"
+  }
+ ],
+ "transfers_in": [
+  {
+   "transfer_id": "T-201",
+   "member_token": "M-1006",
+   "source_ref": "TV-SRC-31",
+   "received_date": "2019-07-15",
+   "amount_gbp": 48000,
+   "credited_pension_pa": 2400,
+   "known_at": "2019-08-01"
+  },
+  {
+   "transfer_id": "T-202",
+   "member_token": "M-1006",
+   "source_ref": "TV-SRC-31",
+   "received_date": "2019-07-15",
+   "amount_gbp": 48000,
+   "credited_pension_pa": 2400,
+   "known_at": "2019-08-01"
+  },
+  {
+   "transfer_id": "T-203",
+   "member_token": "M-1023",
+   "source_ref": "TV-SRC-31",
+   "received_date": "2019-07-15",
+   "amount_gbp": 48000,
+   "credited_pension_pa": 2400,
+   "known_at": "2019-08-01"
+  },
+  {
+   "transfer_id": "T-204",
+   "member_token": "M-1018",
+   "source_ref": "TV-SRC-52",
+   "received_date": "2015-02-20",
+   "amount_gbp": 24000,
+   "credited_pension_pa": 1200,
+   "known_at": "2019-08-01"
+  },
+  {
+   "transfer_id": "T-205",
+   "member_token": "M-1010",
+   "source_ref": "TV-SRC-44",
+   "received_date": "2012-11-05",
+   "amount_gbp": 30000,
+   "credited_pension_pa": 1500,
+   "known_at": "2019-08-01"
+  },
+  {
+   "transfer_id": "T-206",
+   "member_token": "M-1010",
+   "source_ref": "TV-SRC-44",
+   "received_date": "2012-11-05",
+   "amount_gbp": 30600,
+   "credited_pension_pa": 1530,
+   "known_at": "2019-08-01"
+  },
+  {
+   "transfer_id": "T-207",
+   "member_token": "M-1003",
+   "source_ref": "TV-SRC-60",
+   "received_date": "2009-05-12",
+   "amount_gbp": 18000,
+   "credited_pension_pa": 900,
+   "known_at": "2019-08-01"
+  },
+  {
+   "transfer_id": "T-208",
+   "member_token": "M-1003",
+   "source_ref": "TV-SRC-61",
+   "received_date": "2009-05-12",
+   "amount_gbp": 18000,
+   "credited_pension_pa": 900,
+   "known_at": "2019-08-01"
+  }
+ ],
+ "payroll_feed": {
+  "as_at": "2026-03-31",
+  "source": "HR payroll, pension flag MSPA",
+  "rows": [
+   {
+    "member_token": "M-1001",
+    "pensionable_salary": 60000
+   },
+   {
+    "member_token": "M-1002",
+    "pensionable_salary": 54000
+   },
+   {
+    "member_token": "M-1003",
+    "pensionable_salary": 48000
+   },
+   {
+    "member_token": "M-1004",
+    "pensionable_salary": 45000
+   },
+   {
+    "member_token": "M-1005",
+    "pensionable_salary": 42600
+   },
+   {
+    "member_token": "M-1006",
+    "pensionable_salary": 51000
+   },
+   {
+    "member_token": "M-1007",
+    "pensionable_salary": 36000
+   },
+   {
+    "member_token": "M-1009",
+    "pensionable_salary": 30000
+   },
+   {
+    "member_token": "M-1010",
+    "pensionable_salary": 48000
+   },
+   {
+    "member_token": "M-1011",
+    "pensionable_salary": 50000
+   },
+   {
+    "member_token": "M-1012",
+    "pensionable_salary": 39000
+   },
+   {
+    "member_token": "M-1013",
+    "pensionable_salary": 33000
+   },
+   {
+    "member_token": "M-1034",
+    "pensionable_salary": 41000
+   }
+  ]
+ },
+ "headcount_dispute": {
+  "plan_id": "MSPA",
+  "as_at": "2026-03-31",
+  "hr_active_headcount": 1262,
+  "admin_active_count": 1248,
+  "components": [
+   {
+    "id": "HD-1",
+    "effect_on_hr_minus_admin": 9,
+    "explanation": "leavers with March effective dates, recorded as deferred by the administrator; still on HR's pension-flag list until the April final pay run"
+   },
+   {
+    "id": "HD-2",
+    "effect_on_hr_minus_admin": 6,
+    "explanation": "opted out during 2025-26; administrator processed the opt-outs; HR pension flag never cleared"
+   },
+   {
+    "id": "HD-3",
+    "effect_on_hr_minus_admin": -1,
+    "explanation": "administrator extract contains one phantom record created by a re-keyed transfer-in"
+   }
+  ]
+ },
+ "institutions": {
+  "mercia_mldb": {
+   "plan_id": "MLDB",
+   "currency": "GBP",
+   "closed_to_accrual": true,
+   "small_cell_threshold": 5,
+   "rows": [
+    {
+     "row_id": "L-01",
+     "member_token": "M-2001",
+     "status": "DEFERRED",
+     "birth_year": 1964,
+     "service_start": "1988-04-01",
+     "status_date": "2009-03-31",
+     "pensionable_salary": null,
+     "preserved_pension": 8800,
+     "pension_in_payment": null,
+     "effective_from": "2009-03-31",
+     "known_at": "2026-03-15",
+     "dependant_data": "KNOWN"
+    },
+    {
+     "row_id": "L-02",
+     "member_token": "M-2002",
+     "status": "DEFERRED",
+     "birth_year": 1967,
+     "service_start": "1991-09-01",
+     "status_date": "2014-08-31",
+     "pensionable_salary": null,
+     "preserved_pension": 7200,
+     "pension_in_payment": null,
+     "effective_from": "2014-08-31",
+     "known_at": "2026-03-15",
+     "dependant_data": "KNOWN"
+    },
+    {
+     "row_id": "L-03",
+     "member_token": "M-2003",
+     "status": "DEFERRED",
+     "birth_year": 1971,
+     "service_start": "1995-01-09",
+     "status_date": "2017-12-31",
+     "pensionable_salary": null,
+     "preserved_pension": 6100,
+     "pension_in_payment": null,
+     "effective_from": "2017-12-31",
+     "known_at": "2026-03-15",
+     "dependant_data": "MISSING"
+    },
+    {
+     "row_id": "L-04",
+     "member_token": "M-2004",
+     "status": "RETIRED",
+     "birth_year": 1953,
+     "service_start": "1976-06-01",
+     "status_date": "2013-06-30",
+     "pensionable_salary": null,
+     "preserved_pension": null,
+     "pension_in_payment": 15600,
+     "effective_from": "2013-06-30",
+     "known_at": "2026-03-15",
+     "dependant_data": "KNOWN"
+    },
+    {
+     "row_id": "L-05",
+     "member_token": "M-2005",
+     "status": "RETIRED",
+     "birth_year": 1956,
+     "service_start": "1979-10-01",
+     "status_date": "2016-10-31",
+     "pensionable_salary": null,
+     "preserved_pension": null,
+     "pension_in_payment": 12900,
+     "effective_from": "2016-10-31",
+     "known_at": "2026-03-15",
+     "dependant_data": "KNOWN"
+    },
+    {
+     "row_id": "L-06",
+     "member_token": "M-2006",
+     "status": "ACTIVE",
+     "birth_year": 1980,
+     "service_start": "2004-03-31",
+     "status_date": null,
+     "pensionable_salary": 47000,
+     "preserved_pension": null,
+     "pension_in_payment": null,
+     "effective_from": "2004-03-31",
+     "known_at": "2026-03-15",
+     "dependant_data": null
+    }
+   ]
+  },
+  "aurelia": {
+   "plans": [
+    {
+     "plan_id": "AUK",
+     "currency": "GBP",
+     "small_cell_threshold": 5,
+     "statutory_id_type": "UK national insurance number (held by administrator only)",
+     "rule_label": "UK GDPR Art. 5(1)(c) observed in a named source; threshold is a synthetic internal policy",
+     "rows": [
+      {
+       "row_id": "A-01",
+       "member_token": "M-3001",
+       "status": "DEFERRED",
+       "birth_year": 1966,
+       "service_start": "1990-04-01",
+       "status_date": "2012-03-31",
+       "pensionable_salary": null,
+       "preserved_pension": 9000,
+       "pension_in_payment": null,
+       "effective_from": "2012-03-31",
+       "known_at": "2026-03-15",
+       "dependant_data": "KNOWN"
+      },
+      {
+       "row_id": "A-02",
+       "member_token": "M-3002",
+       "status": "DEFERRED",
+       "birth_year": 1969,
+       "service_start": "1993-04-01",
+       "status_date": "2015-03-31",
+       "pensionable_salary": null,
+       "preserved_pension": 7800,
+       "pension_in_payment": null,
+       "effective_from": "2015-03-31",
+       "known_at": "2026-03-15",
+       "dependant_data": "KNOWN"
+      },
+      {
+       "row_id": "A-03",
+       "member_token": "M-3003",
+       "status": "DEFERRED",
+       "birth_year": 1972,
+       "service_start": "1996-04-01",
+       "status_date": "2018-03-31",
+       "pensionable_salary": null,
+       "preserved_pension": 6600,
+       "pension_in_payment": null,
+       "effective_from": "2018-03-31",
+       "known_at": "2026-03-15",
+       "dependant_data": "KNOWN"
+      },
+      {
+       "row_id": "A-04",
+       "member_token": "M-3004",
+       "status": "RETIRED",
+       "birth_year": 1954,
+       "service_start": "1978-04-01",
+       "status_date": "2014-04-30",
+       "pensionable_salary": null,
+       "preserved_pension": null,
+       "pension_in_payment": 13200,
+       "effective_from": "2014-04-30",
+       "known_at": "2026-03-15",
+       "dependant_data": "KNOWN"
+      },
+      {
+       "row_id": "A-05",
+       "member_token": "M-3005",
+       "status": "RETIRED",
+       "birth_year": 1957,
+       "service_start": "1981-04-01",
+       "status_date": "2017-04-30",
+       "pensionable_salary": null,
+       "preserved_pension": null,
+       "pension_in_payment": 11400,
+       "effective_from": "2017-04-30",
+       "known_at": "2026-03-15",
+       "dependant_data": "KNOWN"
+      },
+      {
+       "row_id": "A-06",
+       "member_token": "M-3006",
+       "status": "RETIRED",
+       "birth_year": 1959,
+       "service_start": "1983-04-01",
+       "status_date": "2019-04-30",
+       "pensionable_salary": null,
+       "preserved_pension": null,
+       "pension_in_payment": 10200,
+       "effective_from": "2019-04-30",
+       "known_at": "2026-03-15",
+       "dependant_data": "KNOWN"
+      }
+     ]
+    },
+    {
+     "plan_id": "ACE",
+     "currency": "EUR",
+     "small_cell_threshold": 10,
+     "statutory_id_type": "continental national identifier (held by local administrator only)",
+     "rule_label": "synthetic local rule; owner confirmation needed",
+     "rows": [
+      {
+       "row_id": "E-01",
+       "member_token": "M-4001",
+       "status": "ACTIVE",
+       "birth_year": 1972,
+       "service_start": "1998-01-01",
+       "status_date": null,
+       "pensionable_salary": 66000,
+       "preserved_pension": null,
+       "pension_in_payment": null,
+       "effective_from": "1998-01-01",
+       "known_at": "2026-03-15",
+       "dependant_data": null
+      },
+      {
+       "row_id": "E-02",
+       "member_token": "M-4002",
+       "status": "ACTIVE",
+       "birth_year": 1975,
+       "service_start": "2000-01-01",
+       "status_date": null,
+       "pensionable_salary": 61200,
+       "preserved_pension": null,
+       "pension_in_payment": null,
+       "effective_from": "2000-01-01",
+       "known_at": "2026-03-15",
+       "dependant_data": null
+      },
+      {
+       "row_id": "E-03",
+       "member_token": "M-4003",
+       "status": "ACTIVE",
+       "birth_year": 1978,
+       "service_start": "2002-01-01",
+       "status_date": null,
+       "pensionable_salary": 57600,
+       "preserved_pension": null,
+       "pension_in_payment": null,
+       "effective_from": "2002-01-01",
+       "known_at": "2026-03-15",
+       "dependant_data": null
+      },
+      {
+       "row_id": "E-04",
+       "member_token": "M-4004",
+       "status": "ACTIVE",
+       "birth_year": 1980,
+       "service_start": "2004-01-01",
+       "status_date": null,
+       "pensionable_salary": 54000,
+       "preserved_pension": null,
+       "pension_in_payment": null,
+       "effective_from": "2004-01-01",
+       "known_at": "2026-03-15",
+       "dependant_data": null
+      },
+      {
+       "row_id": "E-05",
+       "member_token": "M-4005",
+       "status": "ACTIVE",
+       "birth_year": 1981,
+       "service_start": "2006-01-01",
+       "status_date": null,
+       "pensionable_salary": 51600,
+       "preserved_pension": null,
+       "pension_in_payment": null,
+       "effective_from": "2006-01-01",
+       "known_at": "2026-03-15",
+       "dependant_data": null
+      },
+      {
+       "row_id": "E-06",
+       "member_token": "M-4006",
+       "status": "ACTIVE",
+       "birth_year": 1983,
+       "service_start": "2008-01-01",
+       "status_date": null,
+       "pensionable_salary": 49200,
+       "preserved_pension": null,
+       "pension_in_payment": null,
+       "effective_from": "2008-01-01",
+       "known_at": "2026-03-15",
+       "dependant_data": null
+      },
+      {
+       "row_id": "E-07",
+       "member_token": "M-4007",
+       "status": "ACTIVE",
+       "birth_year": 1985,
+       "service_start": "2010-01-01",
+       "status_date": null,
+       "pensionable_salary": 46800,
+       "preserved_pension": null,
+       "pension_in_payment": null,
+       "effective_from": "2010-01-01",
+       "known_at": "2026-03-15",
+       "dependant_data": null
+      },
+      {
+       "row_id": "E-08",
+       "member_token": "M-4008",
+       "status": "ACTIVE",
+       "birth_year": 1986,
+       "service_start": "2011-01-01",
+       "status_date": null,
+       "pensionable_salary": 45600,
+       "preserved_pension": null,
+       "pension_in_payment": null,
+       "effective_from": "2011-01-01",
+       "known_at": "2026-03-15",
+       "dependant_data": null
+      },
+      {
+       "row_id": "E-09",
+       "member_token": "M-4009",
+       "status": "ACTIVE",
+       "birth_year": 1988,
+       "service_start": "2013-01-01",
+       "status_date": null,
+       "pensionable_salary": 43200,
+       "preserved_pension": null,
+       "pension_in_payment": null,
+       "effective_from": "2013-01-01",
+       "known_at": "2026-03-15",
+       "dependant_data": null
+      },
+      {
+       "row_id": "E-10",
+       "member_token": "M-4010",
+       "status": "ACTIVE",
+       "birth_year": 1990,
+       "service_start": "2015-01-01",
+       "status_date": null,
+       "pensionable_salary": 40800,
+       "preserved_pension": null,
+       "pension_in_payment": null,
+       "effective_from": "2015-01-01",
+       "known_at": "2026-03-15",
+       "dependant_data": null
+      },
+      {
+       "row_id": "E-11",
+       "member_token": "M-4011",
+       "status": "ACTIVE",
+       "birth_year": 1992,
+       "service_start": "2017-01-01",
+       "status_date": null,
+       "pensionable_salary": 38400,
+       "preserved_pension": null,
+       "pension_in_payment": null,
+       "effective_from": "2017-01-01",
+       "known_at": "2026-03-15",
+       "dependant_data": null
+      },
+      {
+       "row_id": "E-12",
+       "member_token": "M-4012",
+       "status": "ACTIVE",
+       "birth_year": 1995,
+       "service_start": "2019-01-01",
+       "status_date": null,
+       "pensionable_salary": 36000,
+       "preserved_pension": null,
+       "pension_in_payment": null,
+       "effective_from": "2019-01-01",
+       "known_at": "2026-03-15",
+       "dependant_data": null
+      }
+     ]
+    }
+   ]
+  },
+  "northbridge": {
+   "plan_id": "NBDC",
+   "currency": "GBP",
+   "plan_type": "DC",
+   "small_cell_threshold": 5,
+   "month": "2026-03",
+   "rows": [
+    {
+     "member_token": "M-5001",
+     "status": "ACTIVE_CONTRIBUTING",
+     "employee_contribution": 250,
+     "employer_contribution": 400,
+     "due_date": "2026-04-22",
+     "received_date": "2026-04-15"
+    },
+    {
+     "member_token": "M-5002",
+     "status": "ACTIVE_CONTRIBUTING",
+     "employee_contribution": 210,
+     "employer_contribution": 336,
+     "due_date": "2026-04-22",
+     "received_date": "2026-04-15"
+    },
+    {
+     "member_token": "M-5003",
+     "status": "ACTIVE_CONTRIBUTING",
+     "employee_contribution": 180,
+     "employer_contribution": 288,
+     "due_date": "2026-04-22",
+     "received_date": "2026-04-15"
+    },
+    {
+     "member_token": "M-5004",
+     "status": "ACTIVE_CONTRIBUTING",
+     "employee_contribution": 300,
+     "employer_contribution": 480,
+     "due_date": "2026-04-22",
+     "received_date": "2026-04-29"
+    },
+    {
+     "member_token": "M-5005",
+     "status": "ACTIVE_CONTRIBUTING",
+     "employee_contribution": 150,
+     "employer_contribution": 240,
+     "due_date": "2026-04-22",
+     "received_date": "2026-04-15"
+    },
+    {
+     "member_token": "M-5006",
+     "status": "ACTIVE_CONTRIBUTING",
+     "employee_contribution": 275,
+     "employer_contribution": 440,
+     "due_date": "2026-04-22",
+     "received_date": null
+    },
+    {
+     "member_token": "M-5007",
+     "status": "ACTIVE_NOT_CONTRIBUTING",
+     "employee_contribution": 0,
+     "employer_contribution": 0,
+     "due_date": null,
+     "received_date": null
+    },
+    {
+     "member_token": "M-5008",
+     "status": "DEFERRED_POT",
+     "employee_contribution": 0,
+     "employer_contribution": 0,
+     "due_date": null,
+     "received_date": null
+    }
+   ]
+  }
+ }
+}
